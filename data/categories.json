@@ -1,0 +1,191 @@
+[
+  {
+    "slug": "mejor-marca",
+    "name": "Mejores Marcas y Comparativas",
+    "shortName": "Marcas y Comparativas",
+    "description": "Comparativas técnicas entre DeWalt, Makita, Bosch, Milwaukee, Einhell y Black+Decker para elegir la mejor herramienta eléctrica según tu presupuesto y trabajo.",
+    "cluster": "taladros",
+    "icon": "trophy",
+    "legacyWp": true
+  },
+  {
+    "slug": "voltaje",
+    "name": "Voltaje, Potencia y Torque",
+    "shortName": "Voltaje y Potencia",
+    "description": "Guías técnicas sobre 12V, 18V y 20V MAX, par de apriete en Nm, motor brushless, amperaje y cómo calcular la potencia real de un taladro o atornillador.",
+    "cluster": "taladros",
+    "icon": "bolt",
+    "legacyWp": true
+  },
+  {
+    "slug": "bateria",
+    "name": "Baterías y Cargadores Li-Ion",
+    "shortName": "Baterías Li-Ion",
+    "description": "Compatibilidad de baterías de litio, tiempos de carga, mantenimiento de celdas, cargadores rápidos y ecosistemas M18, LXT, XR y ProCORE.",
+    "cluster": "baterias-accesorios",
+    "icon": "battery",
+    "legacyWp": true
+  },
+  {
+    "slug": "consejos",
+    "name": "Guías Técnicas y Consejos de Uso",
+    "shortName": "Guías y Consejos",
+    "description": "Técnicas de perforación, brocas para concreto, metal y madera, mantenimiento de herramientas eléctricas y solución de fallos en taller y obra.",
+    "cluster": "baterias-accesorios",
+    "icon": "wrench",
+    "legacyWp": true
+  },
+  {
+    "slug": "rotomartillos",
+    "name": "Rotomartillos y Demolición",
+    "shortName": "Rotomartillos",
+    "description": "Comparativas de rotomartillos SDS-Plus y SDS-Max, martillos demoledores, julios de impacto, coronas diamantadas y perforación en hormigón armado.",
+    "cluster": "rotomartillos",
+    "icon": "hammer",
+    "legacyWp": false
+  },
+  {
+    "slug": "sierras-y-corte",
+    "name": "Sierras y Corte Eléctrico",
+    "shortName": "Sierras y Corte",
+    "description": "Sierras circulares, ingletadoras telescópicas, caladoras, sierras sable, sierras de mesa y elección de discos y hojas por material.",
+    "cluster": "sierras-y-corte",
+    "icon": "saw",
+    "legacyWp": false
+  },
+  {
+    "slug": "carpinteria-y-acabados",
+    "name": "Amoladoras, Lijado y Carpintería",
+    "shortName": "Amoladoras y Carpintería",
+    "description": "Amoladoras angulares, fresadoras de madera, lijadoras rotoorbitales, cepillos eléctricos, discos abrasivos y técnicas de acabado profesional.",
+    "cluster": "carpinteria-y-acabados",
+    "icon": "spark",
+    "legacyWp": false
+  },
+  {
+    "slug": "medicion-y-nivelacion",
+    "name": "Medición Láser y Diagnóstico",
+    "shortName": "Medición Láser",
+    "description": "Niveles láser verdes 360°, medidores de distancia láser, detectores de vigas y cables en pared, multímetros y herramientas de trazado.",
+    "cluster": "medicion-y-nivelacion",
+    "icon": "ruler",
+    "legacyWp": false
+  },
+  {
+    "slug": "soldadura-y-taller",
+    "name": "Soldadura, Compresores y Taller",
+    "shortName": "Soldadura y Taller",
+    "description": "Soldadoras inverter MMA/MIG/TIG, compresores silenciosos, clavadoras, bancos de trabajo y sistemas modulares de organización de herramientas.",
+    "cluster": "soldadura-y-taller",
+    "icon": "shield",
+    "legacyWp": false
+  },
+  {
+    "slug": "bricolaje",
+    "name": "Bricolaje y Proyectos en Casa",
+    "shortName": "Bricolaje",
+    "description": "Proyectos paso a paso de bricolaje doméstico, fijaciones en concreto y drywall, restauración de muebles, estanterías y equipamiento de taller casero.",
+    "cluster": "bricolaje",
+    "icon": "drill",
+    "legacyWp": true
+  },
+  {
+    "slug": "casa",
+    "name": "Construcción y Remodelación de Casa",
+    "shortName": "Construcción",
+    "description": "Guías prácticas de albañilería, presupuestos de obra, obra seca (drywall/pladur), impermeabilización, aislamiento acústico y reforma integral.",
+    "cluster": "albanileria-pisos",
+    "icon": "home",
+    "legacyWp": true
+  },
+  {
+    "slug": "piso",
+    "name": "Pisos, Cerámica y Nivelación",
+    "shortName": "Pisos y Cerámica",
+    "description": "Instalación y nivelación de pisos cerámicos, porcelanato, pisos flotantes laminados y vinílicos, adhesivos, selladores de juntas y zócalos.",
+    "cluster": "albanileria-pisos",
+    "icon": "grid",
+    "legacyWp": true
+  },
+  {
+    "slug": "puerta",
+    "name": "Puertas, Herrajes y Cerraduras",
+    "shortName": "Puertas",
+    "description": "Instalación, calibrado y materiales para puertas de madera, acero y PVC, calibres de lámina, cerraduras de seguridad y protección exterior.",
+    "cluster": "puertas-ventanas",
+    "icon": "door",
+    "legacyWp": true
+  },
+  {
+    "slug": "ventana",
+    "name": "Ventanas de Aluminio y PVC",
+    "shortName": "Ventanas",
+    "description": "Medición precisa de vanos, perfiles de aluminio y PVC, ventanas térmicas, sellado contra filtraciones, mosquiteros y ajuste de cerramientos.",
+    "cluster": "puertas-ventanas",
+    "icon": "window",
+    "legacyWp": true
+  },
+  {
+    "slug": "exterior-y-remodelacion",
+    "name": "Hidrolavadoras, Pintura y Exterior",
+    "shortName": "Pintura y Exterior",
+    "description": "Pistolas de pintar HVLP y airless, hidrolavadoras por presión, generadores inverter, bombas de agua, seguridad EPI y mantenimiento de exteriores.",
+    "cluster": "exterior-y-remodelacion",
+    "icon": "paint",
+    "legacyWp": false
+  },
+  {
+    "slug": "dewalt",
+    "name": "Herramientas DeWalt",
+    "shortName": "DeWalt",
+    "description": "Reseñas técnicas, análisis de modelos 20V MAX XR y baterías compatibles de la gama DeWalt para obra y taller.",
+    "cluster": "taladros",
+    "icon": "brand",
+    "legacyWp": true
+  },
+  {
+    "slug": "makita",
+    "name": "Herramientas Makita",
+    "shortName": "Makita",
+    "description": "Análisis en profundidad de taladros, atornilladores de impacto y plataformas 18V LXT y 40V XGT de Makita.",
+    "cluster": "taladros",
+    "icon": "brand",
+    "legacyWp": true
+  },
+  {
+    "slug": "bosch",
+    "name": "Herramientas Bosch",
+    "shortName": "Bosch",
+    "description": "Reseñas de kits y herramientas Bosch Professional 12V y 18V, ergonomía, precisión alemana y baterías ProCORE.",
+    "cluster": "taladros",
+    "icon": "brand",
+    "legacyWp": true
+  },
+  {
+    "slug": "milwaukee",
+    "name": "Herramientas Milwaukee",
+    "shortName": "Milwaukee",
+    "description": "Pruebas de herramientas Milwaukee M12 y M18 FUEL para trabajo pesado, atornilladores de impacto y torque industrial.",
+    "cluster": "taladros",
+    "icon": "brand",
+    "legacyWp": true
+  },
+  {
+    "slug": "black-and-decker",
+    "name": "Herramientas Black+Decker",
+    "shortName": "Black+Decker",
+    "description": "Evaluación de taladros inalámbricos 20V MAX y herramientas domésticas Black+Decker para bricolaje y mantenimiento del hogar.",
+    "cluster": "taladros",
+    "icon": "brand",
+    "legacyWp": true
+  },
+  {
+    "slug": "einhell",
+    "name": "Herramientas Einhell",
+    "shortName": "Einhell",
+    "description": "Análisis de la gama Power X-Change 18V de Einhell en relación calidad-precio para bricolaje avanzado y taller doméstico.",
+    "cluster": "taladros",
+    "icon": "brand",
+    "legacyWp": true
+  }
+]

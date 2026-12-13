@@ -1,0 +1,138 @@
+{
+  "source": "wp",
+  "wpId": "269",
+  "wpAction": "keep_and_boost",
+  "oldPath": "/voltaje/como-saber-si-tu-taladro-inalambrico-es-adecuado-para-concreto/",
+  "mergedFrom": [
+    {
+      "oldPath": "/voltaje/que-potencia-debe-tener-un-taladro-inalambrico-para-perforar-concreto/",
+      "title": "¿Qué Potencia Debe Tener un Taladro Inalámbrico para Perforar Concreto?"
+    },
+    {
+      "oldPath": "/piso/como-saber-si-mi-taladro-es-para-concreto/",
+      "title": "Guía Definitiva: Cómo Saber si Mi Taladro es para Concreto"
+    },
+    {
+      "oldPath": "/piso/que-potencia-debe-tener-un-taladro-para-concreto/",
+      "title": "¿Qué Potencia Debe Tener un Taladro para Concreto? Guía Definitiva"
+    },
+    {
+      "oldPath": "/piso/que-potencia-debe-tener-un-taladro-para-perforar-concreto/",
+      "title": "Guía Definitiva: ¿Qué Potencia Debe Tener un Taladro para Perforar Concreto Eficazmente?"
+    }
+  ],
+  "type": "informational",
+  "slug": "como-saber-si-tu-taladro-inalambrico-es-adecuado-para-concreto",
+  "category": "voltaje",
+  "path": "/voltaje/como-saber-si-tu-taladro-inalambrico-es-adecuado-para-concreto/",
+  "primaryKeyword": "como saber si tu taladro inalambrico es adecuado para concreto",
+  "title": "Cómo Saber si tu Taladro Inalámbrico Sirve para Concreto y Qué Potencia Necesita",
+  "seoTitle": "Cómo Saber si tu Taladro Sirve para Concreto y Potencia",
+  "metaDescription": "Comprueba si tu taladro inalámbrico sirve para concreto: selector de martillo, voltaje de 18V/20V, par en Nm, impactos por minuto y límites frente a SDS.",
+  "quickAnswer": "Tu taladro inalámbrico sirve para concreto ligero y mampostería únicamente si incorpora selector de percusión (icono de martillo), batería de 18V o 20V MAX con al menos 50–60 Nm de par, más de 22,000 impactos por minuto (IPM) y portabrocas de 13 mm para brocas de carburo. Si el hormigón es armado o el agujero supera los 10 mm, necesitas un rotomartillo SDS-Plus.",
+  "keyPoints": [
+    "Busca el icono de martillo en el collarín de ajuste: sin modo percutor mecánico o neumático, un taladro atornillador no rompe el concreto.",
+    "La potencia mínima recomendable en modelos a batería es 18V/20V MAX (≥ 50 Nm y ≥ 22,000 IPM); en equipos con cable, al menos 650–800 W.",
+    "Un taladro percutor convencional cubre brocas de 5 a 10 mm en ladrillo y concreto doméstico; para diámetros mayores se mide en julios (≥ 1.8 J en SDS-Plus).",
+    "Comprueba la capacidad máxima de perforación en hormigón declarada en la placa técnica o el manual de tu máquina antes de forzar el motor."
+  ],
+  "html": "<p>Intentar perforar una pared o losa de concreto con un taladro atornillador inadecuado termina en brocas quemadas, engranajes recalentados y baterías descargadas en minutos. Muchas máquinas inalámbricas parecen idénticas por fuera, pero solo una parte integra el mecanismo de impacto y la potencia necesaria para fracturar áridos minerales. Aquí tienes el método práctico para comprobar si tu taladro actual sirve para concreto y qué especificaciones mínimas exige cada tipo de hormigón.</p>\n\n<h2 id=\"inspeccion-rapida-como-saber-si-es-para-concreto\">Inspección en 4 pasos para saber si tu taladro es para concreto</h2>\n<p>Revisa físicamente tu herramienta durante treinta segundos siguiendo esta lista de verificación:</p>\n<ol>\n<li><strong>Selector con icono de martillo:</strong> Mira el anillo giratorio situado detrás del portabrocas. Un atornillador básico solo muestra un dibujo de broca y números de par (1–20). Un <strong>taladro percutor</strong> añade una tercera posición —o un segundo anillo independiente— con el símbolo de un <strong>martillo</strong>. Sin ese icono, la máquina no golpea hacia adelante y no sirve para concreto.</li>\n<li><strong>Mandril o encastre compatible:</strong> Para mampostería y concreto ligero necesitas un portabrocas de al menos 10 mm (preferible 13 mm metálico) capaz de sujetar brocas con punta de carburo de tungsteno, o bien un cabezal acanalado <strong>SDS-Plus</strong> en el caso de rotomartillos.</li>\n<li><strong>Placa de características e IPM:</strong> Lee la etiqueta lateral del cuerpo. Busca las siglas <strong>IPM / BPM / GPM</strong> (impactos o golpes por minuto) o una cifra en <strong>Julios (J)</strong>. Si solo indica RPM (revoluciones por minuto), es un taladro rotativo para madera y metal.</li>\n<li><strong>Capacidad máxima declarada en hormigón:</strong> Las fichas técnicas serias especifican tres diámetros límite (por ejemplo: madera 35 mm / acero 13 mm / hormigón 13 mm). Si el manual omite la cifra de hormigón o mampostería, el fabricante no certifica el equipo para ese material.</li>\n</ol>\n\n<h2 id=\"que-potencia-debe-tener-un-taladro-para-concreto\">Qué potencia debe tener un taladro inalámbrico (o con cable) para perforar concreto</h2>\n<p>La potencia necesaria depende tanto de la fuente de alimentación como del diámetro de la broca y la dureza del hormigón. Conviene evitar confusiones habituales entre voltaje, par de giro y energía de impacto:</p>\n\n<h3 id=\"voltaje-par-y-bateria-en-inalambricos\">Voltaje, par (Nm) e impactos por minuto en inalámbricos</h3>\n<p>Los taladros compactos de <strong>12V</strong> con función percutora alcanzan unos 30–40 Nm y sirven para ladrillo hueco, revoque o anclajes ocasionales de 5–6 mm, pero sufren en concreto macizo. El punto de partida real para perforar concreto con solvencia es un equipo de <strong>18V o 20V MAX</strong> con motor sin escobillas, un par mínimo de <strong>50 a 65 Nm</strong> y una cadencia de <strong>22,000 a 32,000 IPM</strong>.</p>\n<p>También importa la batería: una celda de 1.5 Ah cae de tensión rápido bajo carga alta; montar una batería de <strong>4.0 Ah o 5.0 Ah</strong> entrega mayor corriente continua (amperios) y permite completar series seguidas de orificios de 8 mm sin que la electrónica corte por sobrecorriente. En modelos de gama alta, las baterías con celdas 21700 reducen aún más la caída de tensión bajo esfuerzo prolongado.</p>\n\n<h3 id=\"potencia-en-vatios-y-julios\">Potencia en vatios (W) y energía en julios (J) para concreto duro</h3>\n<p>Si comparas un taladro con cable, busca al menos <strong>650 W a 850 W</strong> para percutores mecánicos de mampostería. No obstante, cuando el concreto es estructural (hormigón armado con grava de cuarzo o granito), la potencia eléctrica en vatios o voltios deja de ser el dato determinante: lo que manda es la <strong>energía de impacto en Julios</strong> de un rotomartillo neumático. A partir de <strong>1.8 a 2.7 J</strong> (ya sea a cable o a batería de 18V/36V), una broca SDS-Plus avanza cinco veces más rápido que un percutor de 90 Nm con trinquete dentado.</p>\n\n<h2 id=\"tabla-comparativa-taladros-para-concreto\">Tabla comparativa: qué taladro elegir según la dureza del concreto</h2>\n<p>Esta tabla relaciona las especificaciones reales de tu taladro con el tipo de pared y el diámetro máximo recomendable sin dañar la herramienta.</p>\n<table>\n<thead>\n<tr>\n<th>Tipo de máquina</th>\n<th>Voltaje / Potencia</th>\n<th>Par / Energía de impacto</th>\n<th>Diámetro seguro en concreto</th>\n<th>Nivel de idoneidad</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Taladro atornillador sin percutor</td>\n<td>12V – 18V</td>\n<td>25 – 60 Nm / 0 IPM</td>\n<td>No apto (0 mm)</td>\n<td>Inadecuado; quema la broca</td>\n</tr>\n<tr>\n<td>Percutor compacto ligero</td>\n<td>12V</td>\n<td>30 – 45 Nm / ~22,000 IPM</td>\n<td>5 – 6 mm (ladrillo / mortero)</td>\n<td>Limitado a fijaciones suaves</td>\n</tr>\n<tr>\n<td>Taladro percutor brushless</td>\n<td>18V / 20V MAX (≥ 4.0 Ah)</td>\n<td>55 – 95 Nm / 27,000–34,000 IPM</td>\n<td>6 – 10 mm en concreto</td>\n<td>Adecuado para uso doméstico y obra ligera</td>\n</tr>\n<tr>\n<td>Taladro percutor con cable</td>\n<td>700 – 1,050 W</td>\n<td>45,000+ IPM mecánicos</td>\n<td>6 – 12 mm en concreto</td>\n<td>Adecuado para series medias en muro</td>\n</tr>\n<tr>\n<td>Rotomartillo SDS-Plus (batería o cable)</td>\n<td>18V–36V / 750–900 W</td>\n<td>1.8 – 3.2 Julios neumáticos</td>\n<td>6 – 24 mm en hormigón armado</td>\n<td>Óptimo para vigas, losas y uso intensivo</td>\n</tr>\n</tbody>\n</table>\n\n<h2 id=\"diferencia-entre-percutor-y-rotomartillo\">Taladro percutor vs. rotomartillo SDS-Plus: por qué importa la diferencia</h2>\n<p>Muchos usuarios creen que su taladro percutor de 18V está averiado cuando tarda varios minutos en hacer un solo agujero de 10 mm en un pilar de hormigón. En realidad, el percutor convencional genera los golpes mediante dos discos estriados que rozan entre sí: requiere que tú empujes fuerte contra la pared y su recorrido axial es de apenas unas décimas de milímetro.</p>\n<p>Por el contrario, un <strong>rotomartillo SDS-Plus</strong> comprime aire con un pistón interno que lanza un martillo volante contra la cola de la broca. Eso multiplica por diez la energía de cada impacto y evita que la broca patine sobre la superficie pulida del árido. Si tu vivienda tiene muros de hormigón vibrado o necesitas instalar soportes pesados con pernos de 10 o 12 mm, elegir un rotomartillo SDS-Plus de 18V o con cable ahorra tiempo, esfuerzo físico y consumo de brocas.</p>\n\n<h2 id=\"senales-de-que-estas-forzando-tu-taladro\">Señales de alerta al perforar concreto y cuidados de seguridad</h2>\n<p>Incluso con un equipo compatible, respeta los límites térmicos de la máquina para evitar averías en el motor o la batería:</p>\n<ul>\n<li><strong>Olor a barniz o calor excesivo en la carcasa:</strong> Detén el trabajo de inmediato y deja girar el taladro en vacío a velocidad máxima durante 20 segundos para que el ventilador interno refrigere el bobinado.</li>\n<li><strong>Corte intermitente de la batería:</strong> Indica activación de la protección electrónica por sobrecarga o alta temperatura de celdas; cambia a una batería de mayor amperaje (4.0–5.0 Ah) o reduce el diámetro de la broca haciendo un paso previo con 6 mm.</li>\n<li><strong>Protección obligatoria:</strong> Utiliza gafas cerradas, mascarilla FFP2 contra polvo de sílice, protectores auditivos y empuñadura auxiliar lateral bien apretada para absorber cualquier bloqueo súbito si la broca muerde ferralla.</li>\n</ul>",
+  "toc": [
+    {
+      "id": "inspeccion-rapida-como-saber-si-es-para-concreto",
+      "text": "Inspección en 4 pasos para saber si tu taladro es para concreto"
+    },
+    {
+      "id": "que-potencia-debe-tener-un-taladro-para-concreto",
+      "text": "Qué potencia debe tener un taladro inalámbrico (o con cable) para perforar concreto"
+    },
+    {
+      "id": "tabla-comparativa-taladros-para-concreto",
+      "text": "Tabla comparativa: qué taladro elegir según la dureza del concreto"
+    },
+    {
+      "id": "diferencia-entre-percutor-y-rotomartillo",
+      "text": "Taladro percutor vs. rotomartillo SDS-Plus: por qué importa la diferencia"
+    },
+    {
+      "id": "senales-de-que-estas-forzando-tu-taladro",
+      "text": "Señales de alerta al perforar concreto y cuidados de seguridad"
+    }
+  ],
+  "products": [
+    {
+      "name": "Makita DHP484Z / DHP486Z 18V LXT Brushless Taladro Percutor",
+      "query": "Makita DHP484 DHP486 taladro percutor 18v brushless",
+      "badge": "Alto par en 18V",
+      "specs": {
+        "Voltaje": "18V LXT Ion de Litio",
+        "Par máximo": "54 Nm (DHP484) / 130 Nm (DHP486)",
+        "Impactos": "Hasta 30,000 – 31,500 IPM",
+        "Portabrocas": "13 mm metálico sin llave"
+      },
+      "idealFor": "Alternar atornillado estructural y perforación de hasta 10 mm en mampostería y concreto",
+      "pros": [
+        "Caja de engranajes totalmente metálica diseñada para soportar vibración de percusión",
+        "Ecosistema LXT muy extendido con repuestos y baterías de 4.0–5.0 Ah"
+      ],
+      "cons": [
+        "En versiones solo máquina (Z) hay que añadir batería y cargador aparte"
+      ],
+      "summary": "Ejemplo claro de taladro percutor inalámbrico con par y cadencia suficientes para concreto doméstico."
+    },
+    {
+      "name": "Bosch Professional GBH 18V-22 / DeWalt DCH133 Rotomartillo SDS-Plus 18V",
+      "query": "DeWalt DCH133 Bosch GBH 18V-22 rotomartillo inalambrico SDS Plus",
+      "badge": "Para hormigón armado",
+      "specs": {
+        "Voltaje": "18V / 20V MAX Brushless",
+        "Energía de impacto": "1.9 Julios (GBH 18V-22) / 2.6 Julios (DCH133)",
+        "Encastre": "SDS-Plus",
+        "Capacidad hormigón": "Hasta 22–26 mm"
+      },
+      "idealFor": "Perforaciones frecuentes en vigas, losas de piso y anclajes pesados sin cable",
+      "pros": [
+        "Avance muchísimo más rápido y con menos vibración que cualquier percutor estándar",
+        "Incluye modo cincelado ligero para regatas y ajustes de obra"
+      ],
+      "cons": [
+        "No sirve para atornillar madera con precisión ni acepta brocas cilíndricas sin adaptador"
+      ],
+      "summary": "El salto técnico imprescindible cuando el concreto estructural supera a un percutor de 13 mm."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuántos voltios y Nm necesita un taladro inalámbrico para perforar concreto sin quemarse?",
+      "a": "Lo mínimo recomendable es un taladro percutor de 18V o 20V MAX con al menos 50–60 Nm de par y 22,000 IPM, acompañado de una batería de 4.0 Ah o superior para evitar caídas de corriente bajo esfuerzo continuo."
+    },
+    {
+      "q": "¿Sirve un taladro de 12V para hacer agujeros en paredes de concreto?",
+      "a": "Un modelo percutor de 12V solo resuelve perforaciones puntuales pequeñas (5 o 6 mm) en ladrillo hueco, bloque blando o revoque. En concreto macizo o losa vibrada avanza muy lento y recalienta el motor en pocos minutos."
+    },
+    {
+      "q": "¿Cómo distingo a simple vista un taladro percutor de un atornillador normal?",
+      "a": "Revisa el collarín detrás del portabrocas o el selector superior: el percutor incluye siempre el icono de un martillo junto al de la broca y el tornillo. Si solo ves broca y números de embrague, es un taladro rotativo no apto para concreto."
+    },
+    {
+      "q": "¿Cuándo debo dejar el taladro percutor y pasar a un rotomartillo SDS-Plus?",
+      "a": "Cambia a un rotomartillo SDS-Plus siempre que debas perforar hormigón armado estructural, losas de piso, vigas o pilares con brocas de 10 mm en adelante, o cuando necesites hacer más de cinco o seis anclajes seguidos en muro duro."
+    }
+  ],
+  "image": {
+    "src": "/img/wp/como-saber-si-tu-taladro-inalambrico-es-adecuado-para-concreto.webp",
+    "alt": "Cómo Saber si tu Taladro Inalámbrico Sirve para Concreto y Qué Potencia Necesita",
+    "width": 1200,
+    "height": 675
+  },
+  "wpThumbUrl": "https://construyefacil.net/wp-content/uploads/2024/05/¿Como-saber-si-el-taladro-es-para-concreto.jpg",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-12",
+  "datePublished": "2024-05-08",
+  "dateModified": "2026-12-12",
+  "words": 1070,
+  "needsBoost": false,
+  "gscClicks": 0,
+  "gscImpressions": 11,
+  "status": "published"
+}

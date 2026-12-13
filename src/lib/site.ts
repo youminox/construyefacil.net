@@ -1,0 +1,56 @@
+export const SITE_URL = "https://construyefacil.net";
+export const SITE_NAME = "ConstruyeFácil";
+export const SITE_TAGLINE =
+  "Guías técnicas, comparativas reales de herramientas eléctricas, taladros y construcción fácil";
+
+export const OWNER_NAME = "CARLOS LINGAN BORJA";
+export const OWNER_SHORT = "Carlos Lingan Borja";
+export const OWNER_LOCATION = "Lima, Perú";
+export const OWNER_EMAIL = "info@charlielingan.com";
+
+export const ADSENSE_CLIENT = "ca-pub-1070738569472471";
+
+export const AMAZON_TAG_US = "charlielingan-20";
+export const AMAZON_TAG_ES = "charlielingan-21";
+export const AMAZON_DISCLOSURE =
+  "Como afiliado de Amazon, ConstruyeFácil obtiene ingresos por las compras adscritas que cumplen los requisitos aplicables, sin coste adicional para ti.";
+
+export const PER_PAGE = 24;
+
+export const CHAT_FUNCTION_URL =
+  "https://ehwjvuhbimqakvzqbvvg.supabase.co/functions/v1/construyefacil-chat";
+
+export const HEADER_MAIN_LINKS = [
+  { href: "/category/mejor-marca/", label: "Taladros y Marcas" },
+  { href: "/category/rotomartillos/", label: "Rotomartillos" },
+  { href: "/category/sierras-y-corte/", label: "Sierras y Corte" },
+  { href: "/category/bateria/", label: "Baterías" },
+  { href: "/category/medicion-y-nivelacion/", label: "Medición Láser" },
+  { href: "/herramientas/", label: "Calculadoras" },
+];
+
+export const TOOL_LINKS = [
+  {
+    href: "/herramientas/selector-de-taladro-y-broca/",
+    name: "Selector de taladro y broca ideal",
+    short:
+      "Indica el material (hormigón armado, ladrillo, porcelanato, acero, madera o drywall) y obtén voltaje, torque Nm/julios y la broca exacta.",
+    badge: "Herramientas",
+  },
+  {
+    href: "/herramientas/calculadora-materiales-construccion/",
+    name: "Calculadora de materiales de obra por m²",
+    short:
+      "Calcula sacos de cemento, arena, ladrillos, cajas de porcelanato/pegamento y litros de pintura con margen técnico de merma.",
+    badge: "Obra y Reforma",
+  },
+];
+
+export const LEGAL_LINKS = [
+  { href: "/sobre-nosotros/", label: "Sobre nosotros y metodología" },
+  { href: "/aviso-afiliados/", label: "Aviso de afiliados" },
+  { href: "/aviso-legal/", label: "Aviso legal" },
+  { href: "/politica-de-privacidad/", label: "Política de privacidad" },
+  { href: "/politica-de-cookies/", label: "Política de cookies" },
+  { href: "/terminos-y-condiciones/", label: "Términos y condiciones" },
+];

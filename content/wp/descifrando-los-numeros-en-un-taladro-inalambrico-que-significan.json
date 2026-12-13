@@ -1,0 +1,165 @@
+{
+  "source": "wp",
+  "wpId": "315",
+  "wpAction": "keep_and_boost",
+  "oldPath": "/mejor-marca/descifrando-los-numeros-en-un-taladro-inalambrico-que-significan/",
+  "mergedFrom": [],
+  "type": "transactional",
+  "slug": "descifrando-los-numeros-en-un-taladro-inalambrico-que-significan",
+  "category": "mejor-marca",
+  "path": "/mejor-marca/descifrando-los-numeros-en-un-taladro-inalambrico-que-significan/",
+  "primaryKeyword": "descifrando los numeros en un taladro inalambrico que significan",
+  "title": "Descifrando los Números en un Taladro Inalámbrico: Qué Significa Cada Dato",
+  "seoTitle": "Qué Significan los Números de un Taladro Inalámbrico: Guía",
+  "metaDescription": "Aprende a leer el collarín de torque (1-20), selector 1-2 de RPM, V, Ah, Nm, IPM y UWO en cualquier taladro inalámbrico, con 4 modelos recomendados.",
+  "quickAnswer": "Los números de un taladro inalámbrico se dividen en controles mecánicos y cifras de ficha técnica. El anillo del 1 al 20 regula el embrague para no pasar tornillos y el selector 1-2 cambia la marcha de RPM, mientras que V, Ah, Nm e IPM indican potencia, autonomía, fuerza de giro e impactos por minuto.",
+  "keyPoints": [
+    "El collarín numerado (1 al 15, 20 o 24) limita la fuerza del embrague al atornillar; el icono de broca lo bloquea para perforar.",
+    "El interruptor superior 1-2 selecciona velocidad lenta con máximo par (1) o giro rápido para brocas finas (2).",
+    "En la placa técnica, V marca tensión, Ah autonomía, Nm fuerza de giro, IPM golpes por minuto y mm el diámetro máximo del mandril.",
+    "Entender estas cifras evita romper cabezas de tornillos, quemar brocas en acero o pagar de más por voltajes inflados."
+  ],
+  "html": "<p>Cuando coges un taladro inalámbrico por primera vez —o comparas cajas en una ferretería—, encuentras dos grupos de números distintos: los <strong>grabados físicamente en los diales de la carcasa</strong> (del 1 al 20 en el cuello, y un 1 o 2 encima) y los <strong>parámetros impresos en la etiqueta técnica</strong> (18V, 5.0 Ah, 65 Nm, 1,900 RPM, 28,500 IPM, 13 mm). Saber qué controla cada número te permite trabajar con precisión y elegir el modelo adecuado sin dejarte engañar por cifras de marketing.</p>\n\n<h2 id=\"numeros-fisicos-en-el-cuerpo-del-taladro\">Qué significan los números en el cuerpo del taladro</h2>\n<p>Antes de leer etiquetas comerciales, domina los dos selectores mecánicos que determinan cómo responde el portabrocas en tu mano.</p>\n<h3 id=\"anillo-o-collarin-de-torque-del-1-al-20\">El collarín de embrague (números 1 al 15, 20 o 24)</h3>\n<p>La ruleta giratoria situada justo detrás del portabrocas controla el <strong>embrague mecánico de par</strong>. No regula la velocidad, sino el límite de fuerza al que el mecanismo patina haciendo un sonido de carraca («clac-clac-clac»). En el número 1 aplica muy poca fuerza y detiene el giro ante la mínima resistencia; en el 20 exige mucha más presión antes de patinar. Sirve para dejar todas las cabezas de tornillos exactamente a ras sin hundirlas en la madera ni pasar la rosca.</p>\n<h3 id=\"iconos-de-tornillo-broca-y-martillo\">Los iconos de tornillo, broca y martillo</h3>\n<p>Muchos taladros incluyen un segundo anillo independiente o posiciones extra al final de la escala numérica:</p>\n<ul>\n<li><strong>Tornillo + números:</strong> Activa el embrague ajustable para atornillar con control.</li>\n<li><strong>Broca:</strong> Anula el embrague por completo y entrega el 100 % del par disponible para perforar madera, metal o plástico sin que la carraca salte a mitad del agujero.</li>\n<li><strong>Martillo (en taladros percutores):</strong> Mantiene el embrague bloqueado y acopla dos discos dentados internos que golpean axialmente la broca mientras gira, imprescindible para ladrillo, bloque o mortero.</li>\n</ul>\n<h3 id=\"selector-superior-de-marchas-1-y-2\">El selector superior de velocidad (1 y 2)</h3>\n<p>Este interruptor deslizante cambia los engranajes de la caja reductora. La posición <strong>1</strong> ofrece giro lento (0–500 RPM aprox.) pero entrega el par máximo de la máquina, pensada para atornillar o abrir agujeros grandes. La posición <strong>2</strong> gira rápido (0–1,800 RPM o más) con menor fuerza de arrastre, diseñada para brocas de pequeño diámetro en madera o chapa fina.</p>\n\n<h2 id=\"especificaciones-de-la-placa-tecnica-y-bateria\">Cómo leer las cifras de la ficha técnica y la batería</h2>\n<p>La segunda serie de números define la capacidad real del equipo. La tabla siguiente traduce cada sigla a valores de referencia en gama actual de 18V/20V MAX.</p>\n<table>\n<thead>\n<tr>\n<th>Número / Sigla</th>\n<th>Qué mide exactamente</th>\n<th>Rango típico (18V/20V)</th>\n<th>Utilidad práctica al comprar o trabajar</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>V / V MAX</td>\n<td>Tensión eléctrica de la batería</td>\n<td>12V / 18V (20V MAX)</td>\n<td>Define categoría de potencia y peso (18V = 20V MAX)</td>\n</tr>\n<tr>\n<td>Ah / Wh</td>\n<td>Capacidad y energía almacenada</td>\n<td>2.0 – 5.0 Ah (36–90 Wh)</td>\n<td>Indica cuántos minutos o tornillos rinde cada carga</td>\n</tr>\n<tr>\n<td>Nm (duro/blando)</td>\n<td>Par máximo o torque de giro</td>\n<td>45 – 150 Nm</td>\n<td>Mide la fuerza real para mover tirafondos o brocas anchas</td>\n</tr>\n<tr>\n<td>RPM (min⁻¹)</td>\n<td>Revoluciones por minuto en vacío</td>\n<td>0–550 / 0–2,000 RPM</td>\n<td>Controla la velocidad periférica de corte de la broca</td>\n</tr>\n<tr>\n<td>IPM / GPM</td>\n<td>Impactos o golpes por minuto</td>\n<td>0 – 34,000 IPM</td>\n<td>Velocidad de picado en modo martillo para mampostería</td>\n</tr>\n<tr>\n<td>mm (portabrocas)</td>\n<td>Apertura máxima del mandril</td>\n<td>10 mm o 13 mm</td>\n<td>Acepta vástagos hasta 1/2 pulgada (13 mm) en gama seria</td>\n</tr>\n</tbody>\n</table>\n\n<h2 id=\"como-ajustar-el-collarin-segun-material-y-tornillo\">Guía rápida para ajustar el collarín según material y tornillo</h2>\n<p>Aunque la escala exacta cambia entre fabricantes, esta regla orientativa funciona en casi cualquier taladro con dial del 1 al 20:</p>\n<ul>\n<li><strong>Niveles 1 al 4:</strong> Tornillos pequeños en plástico, electrónica, placas de interruptor o herrajes de melamina fina donde un giro extra destruye la rosca.</li>\n<li><strong>Niveles 5 al 9:</strong> Pladur (cartón yeso) con tope de profundidad, muebles de aglomerado y madera blanda (pino, abeto) con tornillos de 3,5 a 4 mm.</li>\n<li><strong>Niveles 10 al 15:</strong> Tornillos de 4,5 a 5 mm en madera semidura, tarimas, listones estructurales y chapa metálica con tornillo autoperforante.</li>\n<li><strong>Niveles 16 al 20:</strong> Tirafondos de 6 mm en maderas densas (roble, haya, iroko) o fijaciones en tacos de pared exigentes. Siempre empieza probando dos puntos por debajo y sube si el tornillo no entra del todo.</li>\n</ul>\n\n<h2 id=\"errores-frecuentes-al-interpretar-los-numeros\">Errores frecuentes al comparar cifras entre marcas</h2>\n<p>Dos trampas comerciales distorsionan la comparación si solo miras el número más grande de la caja:</p>\n<ol>\n<li><strong>Confundir el número de posiciones del collarín con más fuerza:</strong> Un taladro con 24 posiciones en el anillo no es más fuerte que otro con 15; simplemente divide su rango de torque en pasos más pequeños para ajustar con mayor finura.</li>\n<li><strong>Comparar RPM sin fijarse en el par blando:</strong> Un modelo económico puede anunciar 1,500 RPM en vacío, pero si su motor cae a 300 RPM en cuanto la broca toca madera densa por falta de torque (Nm), perforará más lento que un modelo brushless con 65 Nm reales.</li>\n<li><strong>Creer que 20V supera a 18V:</strong> Ambos packs llevan 5 celdas de litio en serie; 18V es la tensión nominal bajo carga y 20V MAX es la lectura pico sin carga.</li>\n</ol>\n\n<h2 id=\"comparativa-de-taladros-por-especificaciones-reales\">Comparativa de modelos reales según sus especificaciones</h2>\n<p>Al analizar taladros consolidados de Amazon, se aprecia cómo cada marca combina estos números según el perfil del usuario:</p>\n<h3 id=\"bosch-professional-gsb-18v-55\">Bosch Professional GSB 18V-55</h3>\n<p>Equilibra <strong>55 Nm de par máximo</strong>, 20+2 niveles de embrague (con modo taladro y percutor), caja de 1,800 RPM y portabrocas metálico Roehm de 13 mm. Es un estándar muy fiable para bricolaje avanzado y montajes profesionales diarios.</p>\n<h3 id=\"dewalt-dcd791-y-makita-ddf485\">DeWalt DCD791 y Makita DDF485</h3>\n<p>Ambos operan en plataforma 18V/20V MAX brushless rondando entre <strong>62 y 70 Nm</strong>, con 15 a 21 posiciones de par muy progresivas y dos marchas hasta 1,900–2,000 RPM. La principal diferencia práctica está en la ergonomía del gatillo progresivo y el sistema de baterías XR frente a LXT.</p>\n<h3 id=\"einhell-te-cd-18-40-para-hogar\">Einhell TE-CD 18/40 Li para uso doméstico</h3>\n<p>Con <strong>40 Nm, 21 niveles de torque</strong> y portabrocas de 13 mm, cubre montaje de mobiliario, estanterías y reparaciones domésticas a un coste mucho menor que las series industriales.</p>\n\n<h2 id=\"consejos-de-seguridad-y-cuidado-del-mandril\">Seguridad al cambiar marchas y mantenimiento del portabrocas</h2>\n<p>Para evitar averías en la caja reductora y accidentes con la broca, respeta tres hábitos básicos de taller:</p>\n<ul>\n<li><strong>Cambia entre marcha 1 y 2 solo con el motor detenido:</strong> Mover el selector superior mientras gira el mandril rasca y redondea los piñones metálicos internos. Si notas resistencia al deslizarlo, gira ligeramente el portabrocas a mano hasta que engrane.</li>\n<li><strong>Usa la posición central del selector de giro como seguro:</strong> Antes de cambiar una broca o guardar el taladro en la bolsa, deja el botón de avance/retroceso en el punto medio para bloquear físicamente el gatillo.</li>\n<li><strong>Aprieta el mandril con clic de bloqueo:</strong> En portabrocas de un solo casquillo de 13 mm, gira hacia la izquierda un pequeño cuarto de vuelta tras apretar si el manual indica bloqueo antirretroceso, o asegúrate de que las tres mordazas muerdan la parte cilíndrica de la broca y nunca las estrías helicoidales.</li>\n</ul>",
+  "toc": [
+    {
+      "id": "numeros-fisicos-en-el-cuerpo-del-taladro",
+      "text": "Qué significan los números en el cuerpo del taladro"
+    },
+    {
+      "id": "especificaciones-de-la-placa-tecnica-y-bateria",
+      "text": "Cómo leer las cifras de la ficha técnica y la batería"
+    },
+    {
+      "id": "como-ajustar-el-collarin-segun-material-y-tornillo",
+      "text": "Guía rápida para ajustar el collarín según material y tornillo"
+    },
+    {
+      "id": "errores-frecuentes-al-interpretar-los-numeros",
+      "text": "Errores frecuentes al comparar cifras entre marcas"
+    },
+    {
+      "id": "comparativa-de-taladros-por-especificaciones-reales",
+      "text": "Comparativa de modelos reales según sus especificaciones"
+    },
+    {
+      "id": "consejos-de-seguridad-y-cuidado-del-mandril",
+      "text": "Seguridad al cambiar marchas y mantenimiento del portabrocas"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bosch Professional GSB 18V-55 Taladro Percutor Brushless",
+      "query": "Bosch Professional GSB 18V-55 taladro percutor brushless",
+      "badge": "Equilibrio profesional",
+      "specs": {
+        "Voltaje": "18V Professional",
+        "Par máximo": "55 Nm (duro) / 28 Nm (blando)",
+        "Niveles de par": "20 + 2 (taladro y percutor)",
+        "Portabrocas": "13 mm metálico Roehm"
+      },
+      "idealFor": "Usuarios exigentes que buscan un percutor 18V robusto con mandril metálico de precisión",
+      "pros": [
+        "Portabrocas Roehm íntegramente metálico que sujeta brocas sin aflojarse",
+        "Motor brushless eficiente con 28,500 IPM para ladrillo y mampostería"
+      ],
+      "cons": [
+        "Conviene adquirir el kit con al menos dos baterías de 4.0 Ah para percusión prolongada"
+      ],
+      "summary": "Uno de los taladros percutores de 18V más fiables por relación entre par real, tamaño y calidad de mandril."
+    },
+    {
+      "name": "DeWalt DCD791D2 Taladro Atornillador XR 18V / 20V MAX Brushless",
+      "query": "DeWalt DCD791D2 taladro atornillador brushless",
+      "badge": "Precisión en carpintería",
+      "specs": {
+        "Voltaje": "18V XR / 20V MAX",
+        "Par máximo": "70 Nm (duro) / 27 Nm (blando)",
+        "Potencia útil": "460 UWO / hasta 2,000 RPM",
+        "Ajustes de par": "15 posiciones de embrague"
+      },
+      "idealFor": "Carpintería, ebanistería, montaje metálico y trabajos de precisión sin necesidad de percusión",
+      "pros": [
+        "Transmisión metálica de 2 velocidades con entrega muy progresiva en el gatillo",
+        "Compacto y equilibrado con clip metálico para cinturón"
+      ],
+      "cons": [
+        "No dispone de modo percutor; si perforas ladrillo a menudo elige el DCD796"
+      ],
+      "summary": "Referencia en atornillado preciso y perforación de madera y acero gracias a sus 70 Nm y 2,000 RPM."
+    },
+    {
+      "name": "Makita DDF485ZJ Taladro Atornillador 18V LXT Brushless",
+      "query": "Makita DDF485ZJ taladro atornillador 18V brushless",
+      "badge": "Ergonomía y control",
+      "specs": {
+        "Voltaje": "18V LXT",
+        "Par máximo": "50 Nm (duro) / 27 Nm (blando)",
+        "Niveles de par": "21 posiciones + taladro",
+        "Velocidad": "0–500 / 0–1,900 RPM"
+      },
+      "idealFor": "Talleres de montaje y usuarios dentro de la plataforma Makita LXT que valoran agarre fino",
+      "pros": [
+        "21 niveles de embrague que permiten graduar con exactitud tornillos delicados",
+        "Protección XPT frente a polvo y salpicaduras en obra"
+      ],
+      "cons": [
+        "La versión ZJ se vende sin baterías ni cargador (solo cuerpo en maletín Makpac)"
+      ],
+      "summary": "Taladro ligero y muy controlable con uno de los embragues más finos de su segmento."
+    },
+    {
+      "name": "Einhell TE-CD 18/40 Li Taladro Atornillador 18V Power X-Change",
+      "query": "Einhell TE-CD 18/40 Li taladro atornillador",
+      "badge": "Mejor compra doméstica",
+      "specs": {
+        "Voltaje": "18V Power X-Change",
+        "Par máximo": "40 Nm",
+        "Niveles de par": "21 posiciones",
+        "Portabrocas": "13 mm de sujeción rápida"
+      },
+      "idealFor": "Bricolaje en casa, armado de muebles y reparaciones ocasionales con presupuesto contenido",
+      "pros": [
+        "Incluye portabrocas de 13 mm en un segmento de precio económico",
+        "Baterías intercambiables con toda la familia Power X-Change de jardín y bricolaje"
+      ],
+      "cons": [
+        "Motor con escobillas y menor par que las gamas profesionales de 60–70 Nm"
+      ],
+      "summary": "Alternativa práctica y económica para quien busca 18V reales en tareas del hogar sin gastar de más."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿En qué número pongo el taladro para taladrar madera o metal?",
+      "a": "No uses ninguno de los números del 1 al 20: gira el collarín hasta alinear la flecha con el icono de la broca. Esa posición bloquea el embrague de seguridad para que la broca reciba toda la fuerza sin patinar."
+    },
+    {
+      "q": "¿Qué significa el 1 y el 2 arriba del taladro?",
+      "a": "Son las dos marchas mecánicas de la caja de engranajes. El 1 es velocidad lenta con máxima fuerza (para tornillos largos y brocas gruesas) y el 2 es velocidad rápida con menos fuerza (para brocas finas y atornillado rápido)."
+    },
+    {
+      "q": "¿Para qué sirve el símbolo del martillo junto a los números?",
+      "a": "Activa la función percutora: añade microgolpes axiales (medidos en IPM) mientras gira la broca. Debes usarlo únicamente con brocas de widia para ladrillo, piedra o mortero, y desactivarlo siempre en madera, metal o azulejo."
+    },
+    {
+      "q": "¿Qué pasa si atornillo en el número 20 un tornillo pequeño?",
+      "a": "En los niveles más altos el embrague requiere demasiada resistencia antes de saltar. En tornillos cortos o maderas blandas puede hundir la cabeza dentro del tablero, partir el tornillo o barrer la cruz de la punta."
+    }
+  ],
+  "image": {
+    "src": "/img/wp/descifrando-los-numeros-en-un-taladro-inalambrico-que-significan.webp",
+    "alt": "Descifrando los Números en un Taladro Inalámbrico: ¿Qué Significan?",
+    "width": 1200,
+    "height": 675
+  },
+  "wpThumbUrl": "https://construyefacil.net/wp-content/uploads/2024/05/¿Cuanto-tiempo-dura-la-bateria-de-un-taladro-inalambrico-1.jpg",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-12",
+  "datePublished": "2024-05-09",
+  "dateModified": "2026-12-12",
+  "words": 1137,
+  "needsBoost": false,
+  "gscClicks": 0,
+  "gscImpressions": 0,
+  "status": "published"
+}

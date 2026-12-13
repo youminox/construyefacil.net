@@ -1,0 +1,6359 @@
+{
+  "total": 1029,
+  "urls": [
+    {
+      "path": "/dewalt/taladro-inalambrico-dewalt-20v-dcd771c2/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/makita/makita-xdt14r-juego-de-taladro-portatil-compacto-con-bateria-de-ion-de-litio/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/bosch/bosch-clpk22-120-kit-combo-de-2-herramientas/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/",
+      "type": "page",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/black-and-decker/taladro-atornillador-black-decker-ldx120c-20-volt-max-lithium-ion-sin-cable/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/einhell/taladro-inalambrico-einhell-te-cd-18-2-li/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/milwaukee/milwaukee-atornillador-hexagonal-de-1-4-pulgadas-m18-18v-2656-20/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/voltaje/diferencia-entre-taladro-de-12v-y-18v-lo-que-necesitas-saber/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/voltaje/cual-es-el-mejor-voltaje-para-un-taladro-inalambrico/",
+      "type": "post",
+      "expect": 301,
+      "target": "/voltaje/cuantos-voltios-debe-tener-un-buen-taladro-inalambrico/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/voltaje/cuantos-voltios-debe-tener-un-buen-taladro-inalambrico/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/voltaje/que-taladro-inalambrico-tiene-mas-potencia/",
+      "type": "post",
+      "expect": 301,
+      "target": "/voltaje/descubre-el-taladro-inalambrico-mas-potente-del-mercado/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/voltaje/que-potencia-debe-tener-un-taladro-inalambrico-para-perforar-concreto/",
+      "type": "post",
+      "expect": 301,
+      "target": "/voltaje/como-saber-si-tu-taladro-inalambrico-es-adecuado-para-concreto/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/voltaje/que-tipo-de-taladros-inalambricos-son-mejores/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/tipos-de-taladros-y-usos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/voltaje/como-saber-si-un-taladro-inalambrico-es-potente/",
+      "type": "post",
+      "expect": 301,
+      "target": "/voltaje/cuantos-watts-debe-tener-un-taladro-inalambrico-para-ser-efectivo/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/voltaje/caracteristicas-esenciales-de-un-buen-taladro-inalambrico/",
+      "type": "post",
+      "expect": 301,
+      "target": "/mejor-marca/guia-para-comprar-un-taladro-inalambrico-factores-clave-a-considerar/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/aviso-legal/",
+      "type": "page",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/politica-de-cookies/",
+      "type": "page",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/politica-de-privacidad/",
+      "type": "page",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/hola-hablamos/",
+      "type": "page",
+      "expect": 301,
+      "target": "/sobre-nosotros/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/voltaje/que-considerar-al-comprar-un-taladro-inalambrico/",
+      "type": "post",
+      "expect": 301,
+      "target": "/mejor-marca/guia-para-comprar-un-taladro-inalambrico-factores-clave-a-considerar/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/voltaje/que-marca-de-taladro-inalambrico-es-la-mejor/",
+      "type": "post",
+      "expect": 301,
+      "target": "/mejor-marca/descubre-las-mejores-marcas-de-taladros-inalambricos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/voltaje/el-mejor-taladro-inalambrico-para-uso-domestico/",
+      "type": "post",
+      "expect": 301,
+      "target": "/mejor-marca/el-mejor-taladro-inalambrico-para-uso-domestico-comparativa-de-marcas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/voltaje/cuanto-tiempo-deberias-cargar-una-bateria-de-18v-para-tu-taladro-inalambrico/",
+      "type": "post",
+      "expect": 301,
+      "target": "/bateria/cuanto-tiempo-tarda-en-cargarse-una-bateria-de-taladro-inalambrico-promedio/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/voltaje/cual-es-mejor-un-taladro-inalambrico-o-con-cable/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/voltaje/que-define-la-fuerza-de-un-taladro-inalambrico/",
+      "type": "post",
+      "expect": 301,
+      "target": "/voltaje/cuantos-watts-debe-tener-un-taladro-inalambrico-para-ser-efectivo/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/voltaje/cual-es-la-diferencia-entre-un-taladro-y-un-atornillador/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/voltaje/descubre-el-taladro-inalambrico-mas-potente-del-mercado/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/voltaje/como-saber-si-tu-taladro-inalambrico-es-adecuado-para-concreto/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/voltaje/cuantos-watts-debe-tener-un-taladro-inalambrico-para-ser-efectivo/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/mejor-marca/descubre-el-taladro-inalambrico-mas-potente-del-mercado-2/",
+      "type": "post",
+      "expect": 301,
+      "target": "/voltaje/descubre-el-taladro-inalambrico-mas-potente-del-mercado/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/mejor-marca/que-taladro-inalambrico-es-mejor-para-atornillar-comparativa-de-marcas/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/mejor-marca/descubre-las-mejores-marcas-de-taladros-inalambricos/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/mejor-marca/de-que-nacionalidad-es-la-marca-makita/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/mejor-marca/descubre-la-mejor-marca-de-taladros-inalambricos-en-el-mercado/",
+      "type": "post",
+      "expect": 301,
+      "target": "/mejor-marca/descubre-las-mejores-marcas-de-taladros-inalambricos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/mejor-marca/descubre-el-taladro-inalambrico-mas-potente-disponible-en-amazon/",
+      "type": "post",
+      "expect": 301,
+      "target": "/voltaje/descubre-el-taladro-inalambrico-mas-potente-del-mercado/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/mejor-marca/descubre-el-mejor-taladro-inalambrico-para-perforar-concreto/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/mejor-marca/dewalt-vs-makita-cual-es-la-mejor-marca-de-taladro-inalambrico/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/mejor-marca/comparativa-taladro-inalambrico-vs-taladro-con-cable-cual-es-mejor/",
+      "type": "post",
+      "expect": 301,
+      "target": "/voltaje/cual-es-mejor-un-taladro-inalambrico-o-con-cable/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/mejor-marca/cuanto-tiempo-dura-la-bateria-de-un-taladro-inalambrico-comparativa-de-marcas/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/mejor-marca/descifrando-los-numeros-en-un-taladro-inalambrico-que-significan/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/mejor-marca/guia-para-comprar-un-taladro-inalambrico-factores-clave-a-considerar/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/mejor-marca/el-mejor-taladro-inalambrico-para-uso-domestico-comparativa-de-marcas/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/mejor-marca/comparativa-de-taladros-inalambricos-dewalt-o-milwaukee/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/opiniones-sobre-el-taladro-inalambrico-dewalt-vs-milwaukee/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/mejor-marca/que-taladro-inalambrico-tiene-mas-potencia-comparativa-de-marcas/",
+      "type": "post",
+      "expect": 301,
+      "target": "/voltaje/descubre-el-taladro-inalambrico-mas-potente-del-mercado/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/consejos/como-elegir-el-mejor-taladro-inalambrico-para-el-hogar/",
+      "type": "post",
+      "expect": 301,
+      "target": "/mejor-marca/el-mejor-taladro-inalambrico-para-uso-domestico-comparativa-de-marcas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/consejos/ventajas-de-usar-un-taladro-inalambrico-en-proyectos-de-bricolaje/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/consejos/guia-de-mantenimiento-para-taladros-inalambricos/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/bateria/guia-completa-sobre-baterias-para-taladros-inalambricos/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/bateria/como-elegir-la-mejor-bateria-para-tu-taladro-bosch/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/bateria/guia-de-compra-baterias-para-taladros-dewalt/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/bateria/guia-de-compra-para-cargadores-de-baterias-universales-para-taladros/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/bateria/guia-completa-sobre-la-reparacion-de-baterias-dewalt/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/bateria/guia-completa-sobre-cargadores-de-baterias-dewalt/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/bateria/todo-sobre-la-bateria-dewalt-10-8v-para-taladros-inalambricos/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/bateria/todo-sobre-baterias-para-taladros-inalambricos-dewalt/",
+      "type": "post",
+      "expect": 301,
+      "target": "/bateria/guia-de-compra-baterias-para-taladros-dewalt/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/bateria/guia-completa-sobre-pilas-para-taladros-inalambricos/",
+      "type": "post",
+      "expect": 301,
+      "target": "/bateria/guia-completa-sobre-baterias-para-taladros-inalambricos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/bateria/guia-completa-sobre-baterias-para-taladros-black-decker/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/bateria/guia-completa-sobre-baterias-de-taladros-18v/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/consejos/comparativa-de-precios-de-taladros-inalambricos-encuentra-el-mejor-para-ti/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/consejos/los-mejores-taladros-inalambricos-con-excelente-relacion-calidad-precio/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/consejos/accesorios-indispensables-para-taladros-inalambricos-una-guia-completa/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/consejos/opiniones-sobre-el-taladro-inalambrico-dewalt-vs-milwaukee/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/consejos/como-maximizar-la-bateria-de-un-taladro-inalambrico-consejos-y-estrategias/",
+      "type": "post",
+      "expect": 301,
+      "target": "/bateria/mejores-practicas-para-extender-la-vida-util-de-la-bateria-de-un-taladro-inalambrico/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/consejos/errores-comunes-al-usar-taladros-inalambricos-y-como-evitarlos/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/consejos/beneficios-de-los-taladros-inalambricos-con-tecnologia-de-motor-sin-escobillas/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/consejos/descubre-el-taladro-inalambrico-mas-ligero-del-mercado/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/consejos/taladros-inalambricos-ideales-para-mujeres-y-principiantes/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/casa/como-se-llama-el-trabajo-de-construir-casas-de-madera-en-estados-unidos/",
+      "type": "post",
+      "expect": 301,
+      "target": "/category/casa/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/cuanto-cuesta-construir-una-casa-de-3-habitaciones-en-estados-unidos/",
+      "type": "post",
+      "expect": 301,
+      "target": "/casa/cuanto-sale-construir-una-casa-de-2-pisos-en-estados-unidos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/casa/cuanto-cuesta-una-casa-sencilla-en-usa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/cuanto-dinero-se-necesita-para-comprar-una-casa-en-estados-unidos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/cuanto-dinero-se-necesita-para-construir-una-casa-en-usa/",
+      "type": "post",
+      "expect": 301,
+      "target": "/casa/cuanto-sale-construir-una-casa-de-2-pisos-en-estados-unidos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/casa/cuanto-dura-una-casa-hecha-de-madera/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/casa/cuanto-gana-un-carpintero-en-estados-unidos-por-hora/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/cuanto-sale-construir-una-casa-de-2-pisos-en-estados-unidos/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/casa/cuanto-ganan-los-que-construccion-casas-en-estados-unidos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/cuanto-se-cobra-por-hacer-una-casa-de-madera/",
+      "type": "post",
+      "expect": 301,
+      "target": "/casa/por-que-construir-con-madera/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/casa/cuanto-gana-un-carpintero-en-miami/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/cuanto-tiempo-dura-la-construccion-de-una-casa-prefabricada/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/casa/cuanto-pagan-en-estados-unidos-por-trabajar-en-construccion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/por-que-en-estados-unidos-todas-las-casas-son-de-madera/",
+      "type": "post",
+      "expect": 301,
+      "target": "/casa/por-que-los-americanos-hacen-las-casas-de-madera/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/casa/cuanto-gana-un-obrero-de-construccion-en-estados-unidos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/cuanto-gana-un-albanil-en-estados-unidos-a-la-semana/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/cuanto-tiempo-se-tarda-en-construir-una-casa-de-madera/",
+      "type": "post",
+      "expect": 301,
+      "target": "/casa/cuanto-se-tarda-en-construir-una-casa-de-100-metros-cuadrados/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/casa/cuantos-anos-puede-durar-una-casa-de-madera-en-estados-unidos/",
+      "type": "post",
+      "expect": 301,
+      "target": "/casa/cuanto-dura-una-casa-hecha-de-madera/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/casa/cuanto-se-tarda-en-construir-una-casa-de-100-metros-cuadrados/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/casa/donde-pagan-mejor-la-construccion-en-estados-unidos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/cuanto-es-la-cuota-inicial-para-una-casa-en-estados-unidos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/cuantos-dolares-gana-un-ayudante-de-construccion-en-estados-unidos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/cuantos-anos-tienes-que-vivir-en-estados-unidos-para-tener-residencia/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/cuanto-se-gasta-para-hacer-una-casa-en-estados-unidos/",
+      "type": "post",
+      "expect": 301,
+      "target": "/casa/cuanto-sale-construir-una-casa-de-2-pisos-en-estados-unidos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/casa/cuantos-anos-debo-vivir-en-una-casa-para-que-sea-mia-en-estados-unidos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/que-es-mejor-madera-o-ladrillo/",
+      "type": "post",
+      "expect": 301,
+      "target": "/casa/que-aisla-mas-madera-o-ladrillo/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/casa/por-que-las-casas-en-usa-son-tan-caras/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/que-es-mas-caro-la-madera-o-el-hormigon/",
+      "type": "post",
+      "expect": 301,
+      "target": "/casa/que-es-mas-barato-una-casa-de-madera-o-de-cemento/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/casa/cuantos-anos-se-paga-una-casa-en-usa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/por-que-en-estados-unidos-no-se-construyen-casas-de-ladrillo/",
+      "type": "post",
+      "expect": 301,
+      "target": "/casa/por-que-los-americanos-hacen-las-casas-de-madera/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/casa/donde-puedo-ahorrar-mi-dinero-y-ganar-intereses-en-estados-unidos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/que-es-mas-economico-madera-o-ladrillo/",
+      "type": "post",
+      "expect": 301,
+      "target": "/casa/que-es-mas-barato-una-casa-de-madera-o-de-cemento/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/casa/como-puedo-tener-una-casa-en-estados-unidos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-se-les-dice-a-los-que-construyen-casas-en-usa/",
+      "type": "post",
+      "expect": 301,
+      "target": "/category/casa/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/por-que-construir-con-madera/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/casa/que-es-mas-barato-una-casa-de-madera-o-de-cemento/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/casa/que-pasa-si-una-persona-vive-mas-de-10-anos-en-una-casa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/que-aisla-mas-madera-o-ladrillo/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/casa/por-que-los-americanos-hacen-las-casas-de-madera/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/ventana/que-herramientas-se-usan-para-hacer-una-ventana/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/que-maquinas-se-necesita-para-hacer-ventanas-de-aluminio/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/ventana/que-materiales-necesito-para-hacer-una-ventana/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/como-hacer-una-ventana-completa/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/ventana/cual-es-el-mejor-material-para-las-ventanas/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/como-se-llama-el-material-para-hacer-una-ventana/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/ventana/como-hacer-la-ventana-mas-pequena/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/como-hacer-la-ventana-pequena/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/puerta/como-se-llama-el-fierro-para-puertas/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/ventana/como-crear-una-ventana/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/como-hacer-una-ventana-completa/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/puerta/como-se-llama-la-lamina-para-hacer-puertas/",
+      "type": "post",
+      "expect": 301,
+      "target": "/puerta/que-calibre-de-lamina-se-usa-para-una-puerta/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/piso/como-es-la-punta-de-taladro-para-concreto/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/como-saber-si-una-broca-es-para-concreto/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/ventana/que-necesito-para-armar-una-ventana-de-aluminio/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/que-maquinas-se-necesita-para-hacer-ventanas-de-aluminio/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/puerta/como-se-llama-la-madera-barata/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-se-llaman-los-perfiles-para-hacer-una-ventana/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/que-perfil-de-aluminio-se-usa-para-ventanas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/piso/como-hacer-un-agujero-en-concreto/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/como-perforar-concreto-con-taladro-paso-a-paso/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/ventana/que-se-usa-para-las-ventanas/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/como-se-llama-el-material-para-hacer-una-ventana/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/puerta/como-se-llama-la-madera-mas-resistente/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/como-saber-cual-es-la-broca-para-concreto/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/como-saber-si-una-broca-es-para-concreto/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/ventana/que-material-es-mas-barato-para-ventanas/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/que-tipo-de-ventana-es-mas-barata/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/puerta/como-se-llama-madera-falsa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/que-dura-mas-ventana-pvc-o-aluminio/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/que-es-mejor-pvc-o-aluminio-para-ventanas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/puerta/como-se-llaman-las-maquinas-para-madera/",
+      "type": "post",
+      "expect": 301,
+      "target": "/puerta/que-es-lo-que-usan-los-carpinteros/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/piso/como-saber-si-la-broca-es-de-concreto/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/como-saber-si-una-broca-es-para-concreto/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/ventana/que-metal-se-utiliza-para-las-ventanas/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/como-se-llama-el-material-para-hacer-una-ventana/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/puerta/como-se-llaman-los-perfiles-para-hacer-una-puerta/",
+      "type": "post",
+      "expect": 301,
+      "target": "/puerta/como-se-llama-el-fierro-para-puertas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/piso/como-saber-si-mi-taladro-es-para-concreto/",
+      "type": "post",
+      "expect": 301,
+      "target": "/voltaje/como-saber-si-tu-taladro-inalambrico-es-adecuado-para-concreto/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/ventana/que-es-mejor-para-una-ventana-pvc-o-aluminio/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/que-es-mejor-pvc-o-aluminio-para-ventanas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/ventana/como-hacer-mas-pequena-una-ventana/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/como-hacer-la-ventana-pequena/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/puerta/cual-es-el-mejor-material-para-una-puerta-exterior/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/piso/como-se-llama-el-taladro-para-atornillar/",
+      "type": "post",
+      "expect": 301,
+      "target": "/voltaje/cual-es-la-diferencia-entre-un-taladro-y-un-atornillador/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/ventana/como-hacer-una-ventana-completa/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/bricolaje/como-se-escribe-la-palabra-bricolaje/",
+      "type": "post",
+      "expect": 301,
+      "target": "/bricolaje/cual-es-el-concepto-de-bricolaje/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/puerta/cual-es-la-madera-mas-cara-del-mundo/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-sacar-las-medidas-para-una-ventana/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/puerta/cual-es-la-madera-mas-fina-para-muebles/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/como-se-llama-el-taladro-para-el-suelo/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/tipos-de-taladros-y-usos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/bricolaje/como-se-llamaba-el-programa-de-bricolaje/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-hacer-la-ventana-pequena/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/puerta/cuanto-dura-el-pvc-expuesto-al-sol/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/piso/como-se-llama-el-taladro-para-hacer-hoyos/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/tipos-de-taladros-y-usos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/bricolaje/como-se-llaman-las-personas-que-hacen-bricolaje/",
+      "type": "post",
+      "expect": 301,
+      "target": "/bricolaje/cual-es-el-concepto-de-bricolaje/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-se-crean-las-ventanas/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/como-hacer-una-ventana-completa/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/puerta/cuanto-dura-una-puerta-de-pvc/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/piso/como-se-llama-el-taladro-para-romper-concreto/",
+      "type": "post",
+      "expect": 301,
+      "target": "/rotomartillos/como-se-llama-el-taladro-para-romper-concreto/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/ventana/cuales-son-los-tipos-de-ventanas/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/puerta/que-calibre-de-lamina-se-usa-para-una-puerta/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/bricolaje/cual-es-el-concepto-de-bricolaje/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/ventana/como-se-llama-el-material-para-hacer-una-ventana/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/piso/como-se-llama-el-taladro-que-rompe-el-piso/",
+      "type": "post",
+      "expect": 301,
+      "target": "/rotomartillos/como-se-llama-el-taladro-para-romper-concreto/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/ventana/cuanto-se-cobra-por-hacer-una-ventana-de-aluminio/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/puerta/que-dura-mas-pvc-o-madera/",
+      "type": "post",
+      "expect": 301,
+      "target": "/puerta/cuanto-dura-una-puerta-de-pvc/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/bricolaje/cual-es-la-herramienta-mas-usada/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/ventana/que-maquinas-se-necesita-para-hacer-ventanas-de-aluminio/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/puerta/que-es-lo-que-usan-los-carpinteros/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/piso/como-se-llama-la-maquina-que-perfora-el-suelo/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/tipos-de-taladros-y-usos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/ventana/que-tornillos-lleva-una-ventana-de-aluminio/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/bricolaje/cuales-son-las-herramientas-basicas/",
+      "type": "post",
+      "expect": 301,
+      "target": "/bricolaje/cual-es-la-herramienta-mas-usada/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/ventana/que-perfil-de-aluminio-se-usa-para-ventanas/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/puerta/que-es-mas-caro-una-puerta-de-pvc-o-aluminio/",
+      "type": "post",
+      "expect": 301,
+      "target": "/puerta/cuanto-dura-una-puerta-de-pvc/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/piso/cual-es-el-mejor-rotomartillo-para-concreto/",
+      "type": "post",
+      "expect": 301,
+      "target": "/rotomartillos/mejor-rotomartillo-para-concreto/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/ventana/como-se-llama-lo-que-sostiene-la-ventana/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/cuantos-tipos-de-bricolaje-existen/",
+      "type": "post",
+      "expect": 301,
+      "target": "/bricolaje/cual-es-el-concepto-de-bricolaje/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/ventana/que-piezas-lleva-una-ventana-de-aluminio/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/que-perfil-de-aluminio-se-usa-para-ventanas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/puerta/que-es-mas-grueso-calibre-16-o-18/",
+      "type": "post",
+      "expect": 301,
+      "target": "/puerta/que-calibre-de-lamina-se-usa-para-una-puerta/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/piso/cual-es-la-diferencia-entre-un-taladro-y-un-rotomartillo/",
+      "type": "post",
+      "expect": 301,
+      "target": "/rotomartillos/diferencia-entre-taladro-y-rotomartillo/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/ventana/como-se-llama-el-borde-de-las-ventanas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/puerta/que-es-mejor-puerta-de-acero-o-madera/",
+      "type": "post",
+      "expect": 301,
+      "target": "/puerta/cual-es-el-mejor-material-para-una-puerta-exterior/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/bricolaje/que-clase-de-palabra-es-albanil/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/que-dura-mas-el-aluminio-o-pvc/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/que-es-mejor-pvc-o-aluminio-para-ventanas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/puerta/que-es-perfilar-una-puerta/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cual-es-la-funcion-del-taladro-percutor/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/para-que-sirve-un-taladro-percutor/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/ventana/que-tipo-de-ventana-es-mas-barata/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/puerta/que-es-pvc-en-puertas/",
+      "type": "post",
+      "expect": 301,
+      "target": "/puerta/cuanto-dura-una-puerta-de-pvc/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/bricolaje/que-clase-de-palabra-es-bricolaje/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/que-es-mejor-pvc-o-aluminio-para-ventanas/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/piso/cual-es-la-mejor-broca-para-perforar-concreto/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/mejores-brocas-para-perforar-concreto/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/ventana/cuanto-tiempo-de-vida-tiene-una-ventana-de-pvc/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/puerta/que-herramientas-necesito-para-hacer-una-puerta-de-madera/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/que-debe-tener-un-kit-de-herramientas/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/ventana/como-saber-si-es-ventana-de-aluminio-o-pvc/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/que-es-mejor-pvc-o-aluminio-para-ventanas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/puerta/que-herramientas-se-usan-en-madera/",
+      "type": "post",
+      "expect": 301,
+      "target": "/puerta/que-es-lo-que-usan-los-carpinteros/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/piso/cuales-son-los-tipos-de-taladros/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/tipos-de-taladros-y-usos/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/ventana/cual-es-la-mejor-marca-de-ventanas-de-pvc/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/puerta/que-herramientas-utilizan-los-carpinteros/",
+      "type": "post",
+      "expect": 301,
+      "target": "/puerta/que-es-lo-que-usan-los-carpinteros/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/ventana/como-se-llama-el-material-para-hacer-ventanas/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/como-se-llama-el-material-para-hacer-una-ventana/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/puerta/que-madera-aguanta-mas-en-exterior/",
+      "type": "post",
+      "expect": 301,
+      "target": "/puerta/que-madera-no-se-pudre/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/piso/cuando-usar-rotomartillo/",
+      "type": "post",
+      "expect": 301,
+      "target": "/rotomartillos/diferencia-entre-taladro-y-rotomartillo/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/ventana/que-material-es-mejor-para-hacer-ventanas/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/como-se-llama-el-material-para-hacer-una-ventana/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/puerta/que-madera-es-recomendable-para-puerta-exterior/",
+      "type": "post",
+      "expect": 301,
+      "target": "/puerta/que-tipo-de-madera-se-usa-para-hacer-una-puerta/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/piso/cuantas-perforaciones-hace-una-broca-de-concreto/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/mejores-brocas-para-perforar-concreto/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/ventana/como-se-llaman-los-perfiles-de-aluminio-para-hacer-una-ventana/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/que-perfil-de-aluminio-se-usa-para-ventanas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/puerta/que-madera-no-se-pudre/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/ventana/que-es-mas-caro-ventanas-de-pvc-o-aluminio/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/que-es-mejor-pvc-o-aluminio-para-ventanas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/puerta/que-material-es-mejor-para-una-puerta/",
+      "type": "post",
+      "expect": 301,
+      "target": "/puerta/cual-es-el-mejor-material-para-una-puerta-exterior/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/piso/que-calibre-de-cable-se-usa-para-un-taladro/",
+      "type": "post",
+      "expect": 301,
+      "target": "/voltaje/que-calibre-de-cable-y-extension-usar-para-un-taladro/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/ventana/que-es-mas-sostenible-el-aluminio-o-el-pvc/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/que-es-mejor-pvc-o-aluminio-para-ventanas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/puerta/que-material-se-usa-para-hacer-una-puerta/",
+      "type": "post",
+      "expect": 301,
+      "target": "/puerta/cual-es-el-mejor-material-para-una-puerta-exterior/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/piso/que-diferencia-hay-entre-un-rotomartillo-y-un-demoledor/",
+      "type": "post",
+      "expect": 301,
+      "target": "/rotomartillos/diferencia-entre-rotomartillo-y-martillo-demoledor/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/ventana/por-que-elegir-ventanas-de-pvc/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/cuanto-tiempo-de-vida-tiene-una-ventana-de-pvc/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/puerta/que-materiales-se-usan-para-una-puerta-de-metal/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/piso/que-es-mejor-12v-o-18v/",
+      "type": "post",
+      "expect": 301,
+      "target": "/voltaje/diferencia-entre-taladro-de-12v-y-18v-lo-que-necesitas-saber/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/ventana/como-hacer-la-ventana-mas-pequena-2/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/como-hacer-la-ventana-pequena/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/puerta/que-materiales-se-utilizan-para-hacer-una-puerta/",
+      "type": "post",
+      "expect": 301,
+      "target": "/puerta/cual-es-el-mejor-material-para-una-puerta-exterior/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/piso/que-es-mejor-rotomartillo-y-taladro/",
+      "type": "post",
+      "expect": 301,
+      "target": "/rotomartillos/diferencia-entre-taladro-y-rotomartillo/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/ventana/como-poner-una-ventana-mas-chica/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/como-hacer-la-ventana-pequena/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/puerta/que-metal-se-usa-para-puertas/",
+      "type": "post",
+      "expect": 301,
+      "target": "/puerta/que-materiales-se-usan-para-una-puerta-de-metal/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/piso/que-es-mejor-un-taladro-con-cable-o-sin-cable/",
+      "type": "post",
+      "expect": 301,
+      "target": "/voltaje/cual-es-mejor-un-taladro-inalambrico-o-con-cable/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/ventana/como-crear-una-ventana-2/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/como-hacer-una-ventana-completa/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/puerta/que-necesito-para-instalar-una-puerta/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/ventana/como-se-colocan-las-medidas-de-una-ventana/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/como-sacar-las-medidas-para-una-ventana/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/puerta/que-perfiles-se-usan-para-hacer-una-puerta/",
+      "type": "post",
+      "expect": 301,
+      "target": "/puerta/como-se-llama-el-fierro-para-puertas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/piso/que-es-un-taladro-de-tierra/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/tipos-de-taladros-y-usos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/ventana/cuanto-hueco-hay-que-dejar-para-una-ventana/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/como-sacar-las-medidas-para-una-ventana/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/puerta/que-precio-tiene-la-lamina-galvanizada/",
+      "type": "post",
+      "expect": 301,
+      "target": "/puerta/que-calibre-de-lamina-se-usa-para-una-puerta/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/piso/que-herramienta-usar-para-perforar-concreto/",
+      "type": "post",
+      "expect": 301,
+      "target": "/mejor-marca/descubre-el-mejor-taladro-inalambrico-para-perforar-concreto/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/ventana/cual-es-la-medida-estandar-de-una-ventana/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/como-sacar-las-medidas-para-una-ventana/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/puerta/que-se-le-pone-a-la-madera-para-que-resista-el-agua/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/piso/que-medida-de-broca-se-usa-para-concreto/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/medidas-de-brocas-para-concreto-y-taquetes/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/puerta/que-tan-seguras-son-las-puertas-de-pvc/",
+      "type": "post",
+      "expect": 301,
+      "target": "/puerta/cuanto-dura-una-puerta-de-pvc/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/piso/que-potencia-debe-tener-un-taladro-para-concreto/",
+      "type": "post",
+      "expect": 301,
+      "target": "/voltaje/como-saber-si-tu-taladro-inalambrico-es-adecuado-para-concreto/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/bricolaje/que-es-un-kit-de-bricolaje/",
+      "type": "post",
+      "expect": 301,
+      "target": "/bricolaje/que-debe-tener-un-kit-de-herramientas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/puerta/que-tecnologia-usan-los-carpinteros/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/que-potencia-debe-tener-un-taladro-para-perforar-concreto/",
+      "type": "post",
+      "expect": 301,
+      "target": "/voltaje/como-saber-si-tu-taladro-inalambrico-es-adecuado-para-concreto/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/puerta/que-tipo-de-aluminio-se-utiliza-para-puertas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/que-es-un-taller-de-bricolaje/",
+      "type": "post",
+      "expect": 301,
+      "target": "/bricolaje/que-es-un-taller-domestico/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/piso/que-punta-de-taladro-es-para-concreto/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/como-saber-si-una-broca-es-para-concreto/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/puerta/que-tipo-de-madera-es-resistente-al-agua/",
+      "type": "post",
+      "expect": 301,
+      "target": "/puerta/que-madera-no-se-pudre/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/bricolaje/que-es-un-taller-domestico/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/puerta/que-tipo-de-madera-se-usa-para-hacer-una-puerta/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/piso/que-se-puede-perforar-con-un-taladro-percutor/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/para-que-sirve-un-taladro-percutor/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/bricolaje/que-es-un-trabajo-de-bricolaje/",
+      "type": "post",
+      "expect": 301,
+      "target": "/bricolaje/cual-es-el-concepto-de-bricolaje/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/puerta/que-tipo-de-puerta-es-mas-economica/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/que-significa-que-un-taladro-sea-rotomartillo/",
+      "type": "post",
+      "expect": 301,
+      "target": "/rotomartillos/diferencia-entre-taladro-y-rotomartillo/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/bricolaje/que-es-un-video-de-bricolaje/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/que-taladro-sirve-para-cemento/",
+      "type": "post",
+      "expect": 301,
+      "target": "/mejor-marca/descubre-el-mejor-taladro-inalambrico-para-perforar-concreto/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/bricolaje/que-es-una-decoracion-bricolaje/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/que-tipo-de-broca-se-usa-para-perforar-ceramica/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/que-broca-usar-para-perforar-ceramica-y-porcelanato/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/bricolaje/que-necesito-para-hacer-bricolaje/",
+      "type": "post",
+      "expect": 301,
+      "target": "/bricolaje/que-debe-tener-un-kit-de-herramientas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/piso/que-tipo-de-taladro-se-necesita-para-concreto/",
+      "type": "post",
+      "expect": 301,
+      "target": "/mejor-marca/descubre-el-mejor-taladro-inalambrico-para-perforar-concreto/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/bricolaje/que-se-hace-en-bricolaje/",
+      "type": "post",
+      "expect": 301,
+      "target": "/bricolaje/cual-es-el-concepto-de-bricolaje/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/bricolaje/que-se-necesita-para-hacer-bricolaje/",
+      "type": "post",
+      "expect": 301,
+      "target": "/bricolaje/que-debe-tener-un-kit-de-herramientas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/bricolaje/que-se-vende-en-una-tienda-de-bricolaje/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/que-significa-bricolaje-en-francia/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/que-significa-el-termino-bricolaje/",
+      "type": "post",
+      "expect": 301,
+      "target": "/bricolaje/cual-es-el-concepto-de-bricolaje/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/bricolaje/que-significa-la-palabra-bricolaje/",
+      "type": "post",
+      "expect": 301,
+      "target": "/bricolaje/cual-es-el-concepto-de-bricolaje/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/bricolaje/que-son-productos-de-bricolaje/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bateria/como-saber-si-la-bateria-de-mi-taladro-inalambrico-esta-completamente-cargada/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/casa/colocacion-de-pisos-flotantes-en-casas-de-campo-en-arequipa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-perforar-concreto-con-taladro-inalambrico-con-accesorios-multifuncion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/consejos-para-elegir-pisos-en-casas-pequenas-con-herramientas-basicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/cual-es-la-mejor-orientacion-para-colocar-ventanas-con-herramientas-basicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/bricolaje-con-tubos-de-metal-con-acabados-rusticos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/colocacion-de-pisos-flotantes-en-casas-de-campo-en-cusco/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/bricolaje-con-tubos-de-metal-con-materiales-reciclados/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/cual-es-la-mejor-orientacion-para-colocar-ventanas-de-forma-economica/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/colocacion-de-pisos-flotantes-en-casas-de-campo-en-lima/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-perforar-concreto-con-taladro-inalambrico-con-brocas-universales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/bricolaje-con-tubos-de-metal-con-resultados-profesionales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/colocacion-de-pisos-flotantes-en-casas-de-campo-en-barrios-residenciales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/bricolaje-con-tubos-de-metal-de-forma-economica/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/cual-es-la-mejor-orientacion-para-colocar-ventanas-en-casas-modernas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/colocacion-de-pisos-flotantes-en-casas-de-campo-en-casas-de-dos-pisos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/consejos-para-elegir-pisos-en-casas-pequenas-de-instalacion-rapida/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/bricolaje-con-tubos-de-metal-en-apartamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/colocacion-de-pisos-flotantes-en-casas-de-campo-en-casas-prefabricadas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-perforar-concreto-con-taladro-inalambrico-de-forma-segura/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/cual-es-la-mejor-orientacion-para-colocar-ventanas-en-climas-frios/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/bricolaje-con-tubos-de-metal-en-espacios-reducidos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/colocacion-de-pisos-flotantes-en-casas-de-campo-en-climas-extremos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/bricolaje-con-tubos-de-metal-en-menos-de-un-dia/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/colocacion-de-pisos-flotantes-en-casas-de-campo-en-departamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/cual-es-la-mejor-orientacion-para-colocar-ventanas-en-departamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/bricolaje-con-tubos-de-metal-ideal-para-espacios-multifuncionales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/colocacion-de-pisos-flotantes-en-casas-de-campo-en-la-sierra-peruana/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-perforar-concreto-con-taladro-inalambrico-en-casa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/bricolaje-con-tubos-de-metal-para-mejorar-la-decoracion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/colocacion-de-pisos-flotantes-en-casas-de-campo-en-regiones-andinas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bateria/mejores-practicas-para-extender-la-vida-util-de-la-bateria-de-un-taladro-inalambrico/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/piso/consejos-para-elegir-pisos-en-casas-pequenas-en-banos-y-cocinas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/cual-es-la-mejor-orientacion-para-colocar-ventanas-en-la-ciudad-de-arequipa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/bricolaje-con-tubos-de-metal-para-mejorar-tu-hogar/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/colocacion-de-pisos-flotantes-en-casas-de-campo-en-terrenos-inclinados/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/bricolaje-con-tubos-de-metal-para-oficinas-modernas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/colocacion-de-pisos-flotantes-en-casas-de-campo-en-viviendas-modernas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-perforar-concreto-con-taladro-inalambrico-en-climas-humedos/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/consejos-para-perforar-concreto-con-taladro-inalambrico/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/ventana/cual-es-la-mejor-orientacion-para-colocar-ventanas-en-proyectos-de-autoconstruccion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/bricolaje-con-tubos-de-metal-para-optimizar-almacenamiento/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/colocacion-de-pisos-flotantes-en-casas-de-campo-en-zonas-de-alta-humedad/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/bricolaje-con-tubos-de-metal-para-principiantes-en-bricolaje/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/colocacion-de-pisos-flotantes-en-casas-de-campo-en-zonas-rurales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/cual-es-la-mejor-orientacion-para-colocar-ventanas-en-viviendas-ecologicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/bricolaje-con-tubos-de-metal-paso-a-paso-para-novatos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/colocacion-de-pisos-flotantes-en-casas-de-campo-en-zonas-sismicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-perforar-concreto-con-taladro-inalambrico-en-concreto-armado/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/consejos-para-elegir-pisos-en-casas-pequenas-en-casas-de-campo/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/bricolaje-con-tubos-de-metal-que-puedes-hacer-en-familia/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/colocacion-de-pisos-flotantes-en-casas-de-campo-en-zonas-urbanas/",
+      "type": "post",
+      "expect": 301,
+      "target": "/piso/colocacion-de-pisos-flotantes-paso-a-paso/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/ventana/cual-es-la-mejor-orientacion-para-colocar-ventanas-en-viviendas-multifamiliares/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/bricolaje-con-tubos-de-metal-que-puedes-vender-luego/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/colocacion-de-pisos-flotantes-en-casas-de-campo-para-casas-de-playa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/bricolaje-con-tubos-de-metal-sin-experiencia-previa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/colocacion-de-pisos-flotantes-en-casas-de-campo-para-casas-ecologicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-perforar-concreto-con-taladro-inalambrico-en-departamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/cual-es-la-mejor-orientacion-para-colocar-ventanas-en-zonas-costeras/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/bricolaje-con-tubos-de-metal-sin-hacer-mucho-ruido/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/colocacion-de-pisos-flotantes-en-casas-de-campo-para-casas-familiares/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/bricolaje-con-tubos-de-metal-sin-taladro-industrial/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/colocacion-de-pisos-flotantes-en-casas-de-campo-para-viviendas-autosustentables/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bateria/diferencias-entre-baterias-de-litio-y-de-niquel-para-taladros-inalambricos/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/piso/consejos-para-elegir-pisos-en-casas-pequenas-en-casas-ecologicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/cual-es-la-mejor-orientacion-para-colocar-ventanas-en-zonas-rurales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/bricolaje-con-tubos-de-metal-usando-herramientas-basicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/consejos-para-elegir-ceramicas-segun-el-clima-en-arequipa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-perforar-concreto-con-taladro-inalambrico-en-exteriores/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/consejos-de-seguridad-con-herramientas-electricas-con-acabados-rusticos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/consejos-para-elegir-ceramicas-segun-el-clima-en-cusco/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/cual-es-la-mejor-orientacion-para-colocar-ventanas-para-ampliar-visualmente-los-espacios/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/consejos-de-seguridad-con-herramientas-electricas-con-materiales-reciclados/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/consejos-para-elegir-ceramicas-segun-el-clima-en-lima/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/consejos-de-seguridad-con-herramientas-electricas-con-resultados-profesionales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/consejos-para-elegir-ceramicas-segun-el-clima-en-barrios-residenciales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-perforar-concreto-con-taladro-inalambrico-en-madera-gruesa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/cual-es-la-mejor-orientacion-para-colocar-ventanas-para-casas-de-campo/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/consejos-de-seguridad-con-herramientas-electricas-de-forma-economica/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/consejos-para-elegir-ceramicas-segun-el-clima-en-casas-de-dos-pisos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/consejos-para-elegir-pisos-en-casas-pequenas-en-climas-humedos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/consejos-de-seguridad-con-herramientas-electricas-en-apartamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/consejos-para-elegir-ceramicas-segun-el-clima-en-casas-prefabricadas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/cual-es-la-mejor-orientacion-para-colocar-ventanas-para-evitar-el-calor/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/consejos-de-seguridad-con-herramientas-electricas-en-espacios-reducidos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/consejos-para-elegir-ceramicas-segun-el-clima-en-climas-extremos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-perforar-concreto-con-taladro-inalambrico-en-paredes-de-drywall/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/consejos-de-seguridad-con-herramientas-electricas-en-menos-de-un-dia/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/consejos-para-elegir-ceramicas-segun-el-clima-en-departamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/cual-es-la-mejor-orientacion-para-colocar-ventanas-para-evitar-el-ruido-exterior/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/consejos-de-seguridad-con-herramientas-electricas-ideal-para-espacios-multifuncionales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/consejos-para-elegir-ceramicas-segun-el-clima-en-la-sierra-peruana/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/consejos-de-seguridad-con-herramientas-electricas-para-mejorar-la-decoracion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/consejos-para-elegir-ceramicas-segun-el-clima-en-regiones-andinas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bateria/cuanto-tiempo-tarda-en-cargarse-una-bateria-de-taladro-inalambrico-promedio/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/piso/consejos-para-elegir-pisos-en-casas-pequenas-en-departamentos-modernos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-perforar-concreto-con-taladro-inalambrico-en-proyectos-de-bricolaje/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/cual-es-la-mejor-orientacion-para-colocar-ventanas-para-evitar-filtraciones-de-agua/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/consejos-de-seguridad-con-herramientas-electricas-para-mejorar-tu-hogar/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/consejos-para-elegir-ceramicas-segun-el-clima-en-terrenos-inclinados/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/consejos-de-seguridad-con-herramientas-electricas-para-oficinas-modernas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/consejos-para-elegir-ceramicas-segun-el-clima-en-viviendas-modernas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/cual-es-la-mejor-orientacion-para-colocar-ventanas-para-mejorar-la-iluminacion-natural/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/mejor-orientacion-para-colocar-ventanas/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/bricolaje/consejos-de-seguridad-con-herramientas-electricas-para-optimizar-almacenamiento/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/consejos-para-elegir-ceramicas-segun-el-clima-en-zonas-de-alta-humedad/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-perforar-concreto-con-taladro-inalambrico-en-zonas-con-poca-iluminacion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/consejos-de-seguridad-con-herramientas-electricas-para-principiantes-en-bricolaje/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/consejos-para-elegir-ceramicas-segun-el-clima-en-zonas-rurales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/cual-es-la-mejor-orientacion-para-colocar-ventanas-para-remodelaciones-rapidas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/consejos-de-seguridad-con-herramientas-electricas-paso-a-paso-para-novatos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/consejos-para-elegir-ceramicas-segun-el-clima-en-zonas-sismicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/consejos-para-elegir-pisos-en-casas-pequenas-en-espacios-reducidos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/consejos-de-seguridad-con-herramientas-electricas-que-puedes-hacer-en-familia/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/consejos-para-elegir-ceramicas-segun-el-clima-en-zonas-urbanas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-perforar-concreto-con-taladro-inalambrico-para-alargar-la-bateria/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/cual-es-la-mejor-orientacion-para-colocar-ventanas-sin-ayuda-profesional/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/consejos-de-seguridad-con-herramientas-electricas-que-puedes-vender-luego/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/consejos-para-elegir-ceramicas-segun-el-clima-para-casas-de-playa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/consejos-de-seguridad-con-herramientas-electricas-sin-experiencia-previa/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/consejos-de-seguridad-con-herramientas-electricas/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/casa/consejos-para-elegir-ceramicas-segun-el-clima-para-casas-ecologicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/cual-es-la-mejor-orientacion-para-colocar-ventanas-sin-hacer-mucho-polvo/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/consejos-de-seguridad-con-herramientas-electricas-sin-hacer-mucho-ruido/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/consejos-para-elegir-ceramicas-segun-el-clima-para-casas-familiares/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-perforar-concreto-con-taladro-inalambrico-para-evitar-accidentes/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/consejos-de-seguridad-con-herramientas-electricas-sin-taladro-industrial/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/consejos-para-elegir-ceramicas-segun-el-clima-para-viviendas-autosustentables/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bateria/cual-es-la-mejor-bateria-recargable-para-un-taladro-inalambrico-profesional/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/piso/consejos-para-elegir-pisos-en-casas-pequenas-en-la-ciudad-de-lima/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-ajustar-ventanas-que-no-cierran-bien-con-herramientas-basicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/consejos-de-seguridad-con-herramientas-electricas-usando-herramientas-basicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/cual-es-el-mejor-sellador-para-juntas-de-pisos-en-arequipa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-arreglar-puertas-desalineadas-con-acabados-rusticos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/cual-es-el-mejor-sellador-para-juntas-de-pisos-en-cusco/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-perforar-concreto-con-taladro-inalambrico-para-principiantes/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-ajustar-ventanas-que-no-cierran-bien-de-forma-economica/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-arreglar-puertas-desalineadas-con-materiales-reciclados/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/cual-es-el-mejor-sellador-para-juntas-de-pisos-en-lima/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-arreglar-puertas-desalineadas-con-resultados-profesionales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/cual-es-el-mejor-sellador-para-juntas-de-pisos-en-barrios-residenciales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-ajustar-ventanas-que-no-cierran-bien-en-casas-modernas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-arreglar-puertas-desalineadas-de-forma-economica/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/cual-es-el-mejor-sellador-para-juntas-de-pisos-en-casas-de-dos-pisos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/consejos-para-elegir-pisos-en-casas-pequenas-en-la-sierra-peruana/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-perforar-concreto-con-taladro-inalambrico-para-trabajos-ligeros/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-arreglar-puertas-desalineadas-en-apartamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/cual-es-el-mejor-sellador-para-juntas-de-pisos-en-casas-prefabricadas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-ajustar-ventanas-que-no-cierran-bien-en-climas-frios/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-arreglar-puertas-desalineadas-en-espacios-reducidos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/cual-es-el-mejor-sellador-para-juntas-de-pisos-en-climas-extremos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-arreglar-puertas-desalineadas-en-menos-de-un-dia/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/cual-es-el-mejor-sellador-para-juntas-de-pisos-en-departamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-perforar-concreto-con-taladro-inalambrico-sin-danar-superficies/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/consejos-para-perforar-concreto-con-taladro-inalambrico/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/ventana/como-ajustar-ventanas-que-no-cierran-bien-en-departamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-arreglar-puertas-desalineadas-ideal-para-espacios-multifuncionales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/cual-es-el-mejor-sellador-para-juntas-de-pisos-en-la-sierra-peruana/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-arreglar-puertas-desalineadas-para-mejorar-la-decoracion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/cual-es-el-mejor-sellador-para-juntas-de-pisos-en-regiones-andinas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bateria/guia-paso-a-paso-para-cambiar-la-bateria-de-un-taladro-inalambrico/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/piso/consejos-para-elegir-pisos-en-casas-pequenas-en-patios-exteriores/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-ajustar-ventanas-que-no-cierran-bien-en-la-ciudad-de-arequipa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-arreglar-puertas-desalineadas-para-mejorar-tu-hogar/",
+      "type": "post",
+      "expect": 301,
+      "target": "/puerta/como-arreglar-puertas-desalineadas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/casa/cual-es-el-mejor-sellador-para-juntas-de-pisos-en-terrenos-inclinados/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-perforar-concreto-con-taladro-inalambrico-sin-experiencia-previa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-arreglar-puertas-desalineadas-para-oficinas-modernas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/cual-es-el-mejor-sellador-para-juntas-de-pisos-en-viviendas-modernas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-ajustar-ventanas-que-no-cierran-bien-en-proyectos-de-autoconstruccion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-arreglar-puertas-desalineadas-para-optimizar-almacenamiento/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/cual-es-el-mejor-sellador-para-juntas-de-pisos-en-zonas-de-alta-humedad/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-arreglar-puertas-desalineadas-para-principiantes-en-bricolaje/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/cual-es-el-mejor-sellador-para-juntas-de-pisos-en-zonas-rurales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-perforar-concreto-con-taladro-inalambrico-sin-generar-polvo/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/consejos-para-perforar-concreto-con-taladro-inalambrico/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/ventana/como-ajustar-ventanas-que-no-cierran-bien-en-viviendas-ecologicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-arreglar-puertas-desalineadas-paso-a-paso-para-novatos/",
+      "type": "post",
+      "expect": 301,
+      "target": "/puerta/como-arreglar-puertas-desalineadas/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/casa/cual-es-el-mejor-sellador-para-juntas-de-pisos-en-zonas-sismicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/consejos-para-elegir-pisos-en-casas-pequenas-en-proyectos-de-autoconstruccion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-arreglar-puertas-desalineadas-que-puedes-hacer-en-familia/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/cual-es-el-mejor-sellador-para-juntas-de-pisos-en-zonas-urbanas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-ajustar-ventanas-que-no-cierran-bien-en-viviendas-multifamiliares/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-arreglar-puertas-desalineadas-que-puedes-vender-luego/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/cual-es-el-mejor-sellador-para-juntas-de-pisos-para-casas-de-playa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-perforar-concreto-con-taladro-inalambrico-sin-hacer-ruido/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-arreglar-puertas-desalineadas-sin-experiencia-previa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/cual-es-el-mejor-sellador-para-juntas-de-pisos-para-casas-ecologicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-ajustar-ventanas-que-no-cierran-bien-en-zonas-costeras/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-arreglar-puertas-desalineadas-sin-hacer-mucho-ruido/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/cual-es-el-mejor-sellador-para-juntas-de-pisos-para-casas-familiares/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-arreglar-puertas-desalineadas-sin-taladro-industrial/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/cual-es-el-mejor-sellador-para-juntas-de-pisos-para-viviendas-autosustentables/",
+      "type": "post",
+      "expect": 301,
+      "target": "/piso/mejor-sellador-para-juntas-de-pisos/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/bateria/como-almacenar-correctamente-las-baterias-de-un-taladro-inalambrico-sin-danarlas/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/piso/consejos-para-elegir-pisos-en-casas-pequenas-en-viviendas-minimalistas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-usar-el-taladro-sin-danar-la-pared-con-accesorios-multifuncion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-ajustar-ventanas-que-no-cierran-bien-en-zonas-rurales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-arreglar-puertas-desalineadas-usando-herramientas-basicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-aislar-una-casa-del-ruido-exterior-en-arequipa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-colocar-soportes-de-pared-con-acabados-rusticos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-aislar-una-casa-del-ruido-exterior-en-cusco/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-ajustar-ventanas-que-no-cierran-bien-para-ampliar-visualmente-los-espacios/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-colocar-soportes-de-pared-con-materiales-reciclados/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-aislar-una-casa-del-ruido-exterior-en-lima/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-usar-el-taladro-sin-danar-la-pared-con-brocas-universales/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/consejos-para-usar-el-taladro-sin-danar-la-pared/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/bricolaje/como-colocar-soportes-de-pared-con-resultados-profesionales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-aislar-una-casa-del-ruido-exterior-en-barrios-residenciales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-ajustar-ventanas-que-no-cierran-bien-para-casas-de-campo/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-colocar-soportes-de-pared-de-forma-economica/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-aislar-una-casa-del-ruido-exterior-en-casas-de-dos-pisos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/consejos-para-elegir-pisos-en-casas-pequenas-en-zonas-costeras/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-colocar-soportes-de-pared-en-apartamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-aislar-una-casa-del-ruido-exterior-en-casas-prefabricadas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-usar-el-taladro-sin-danar-la-pared-de-forma-segura/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-ajustar-ventanas-que-no-cierran-bien-para-evitar-el-calor/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-colocar-soportes-de-pared-en-espacios-reducidos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-aislar-una-casa-del-ruido-exterior-en-climas-extremos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-colocar-soportes-de-pared-en-menos-de-un-dia/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-aislar-una-casa-del-ruido-exterior-en-departamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-ajustar-ventanas-que-no-cierran-bien-para-evitar-el-ruido-exterior/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-colocar-soportes-de-pared-ideal-para-espacios-multifuncionales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-aislar-una-casa-del-ruido-exterior-en-la-sierra-peruana/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-usar-el-taladro-sin-danar-la-pared-en-casa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-colocar-soportes-de-pared-para-mejorar-la-decoracion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-aislar-una-casa-del-ruido-exterior-en-regiones-andinas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bateria/errores-comunes-que-danan-la-bateria-de-un-taladro-inalambrico-y-como-evitarlos/",
+      "type": "post",
+      "expect": 301,
+      "target": "/bateria/mejores-practicas-para-extender-la-vida-util-de-la-bateria-de-un-taladro-inalambrico/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/piso/consejos-para-elegir-pisos-en-casas-pequenas-para-evitar-resbalones/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-ajustar-ventanas-que-no-cierran-bien-para-evitar-filtraciones-de-agua/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/como-ajustar-ventanas-que-no-cierran-bien/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/bricolaje/como-colocar-soportes-de-pared-para-mejorar-tu-hogar/",
+      "type": "post",
+      "expect": 301,
+      "target": "/bricolaje/como-colocar-soportes-de-pared/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/casa/como-aislar-una-casa-del-ruido-exterior-en-terrenos-inclinados/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-colocar-soportes-de-pared-para-oficinas-modernas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-aislar-una-casa-del-ruido-exterior-en-viviendas-modernas/",
+      "type": "post",
+      "expect": 301,
+      "target": "/casa/como-aislar-una-casa-del-ruido-exterior/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/consejos/consejos-para-usar-el-taladro-sin-danar-la-pared-en-climas-humedos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-ajustar-ventanas-que-no-cierran-bien-para-mejorar-la-iluminacion-natural/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-colocar-soportes-de-pared-para-optimizar-almacenamiento/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-aislar-una-casa-del-ruido-exterior-en-zonas-de-alta-humedad/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-colocar-soportes-de-pared-para-principiantes-en-bricolaje/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-aislar-una-casa-del-ruido-exterior-en-zonas-rurales/",
+      "type": "post",
+      "expect": 301,
+      "target": "/casa/como-aislar-una-casa-del-ruido-exterior/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/ventana/como-ajustar-ventanas-que-no-cierran-bien-para-remodelaciones-rapidas/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/como-ajustar-ventanas-que-no-cierran-bien/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/bricolaje/como-colocar-soportes-de-pared-paso-a-paso-para-novatos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-aislar-una-casa-del-ruido-exterior-en-zonas-sismicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/consejos-para-elegir-pisos-en-casas-pequenas-para-hogares-con-adultos-mayores/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-usar-el-taladro-sin-danar-la-pared-en-concreto-armado/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-colocar-soportes-de-pared-que-puedes-hacer-en-familia/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-aislar-una-casa-del-ruido-exterior-en-zonas-urbanas/",
+      "type": "post",
+      "expect": 301,
+      "target": "/casa/como-aislar-una-casa-del-ruido-exterior/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/ventana/como-ajustar-ventanas-que-no-cierran-bien-sin-ayuda-profesional/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-colocar-soportes-de-pared-que-puedes-vender-luego/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-aislar-una-casa-del-ruido-exterior-para-casas-de-playa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-colocar-soportes-de-pared-sin-experiencia-previa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-aislar-una-casa-del-ruido-exterior-para-casas-ecologicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-usar-el-taladro-sin-danar-la-pared-en-departamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-ajustar-ventanas-que-no-cierran-bien-sin-hacer-mucho-polvo/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-colocar-soportes-de-pared-sin-hacer-mucho-ruido/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-aislar-una-casa-del-ruido-exterior-para-casas-familiares/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-colocar-soportes-de-pared-sin-taladro-industrial/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-aislar-una-casa-del-ruido-exterior-para-viviendas-autosustentables/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bateria/que-voltaje-debe-tener-una-bateria-de-taladro-inalambrico-para-trabajos-pesados/",
+      "type": "post",
+      "expect": 301,
+      "target": "/voltaje/cuantos-voltios-debe-tener-un-buen-taladro-inalambrico/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/piso/consejos-para-elegir-pisos-en-casas-pequenas-para-reducir-el-polvo-en-casa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-asegurar-ventanas-contra-robos-con-herramientas-basicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-colocar-soportes-de-pared-usando-herramientas-basicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-asegurar-ventanas-contra-robos-en-arequipa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-usar-el-taladro-sin-danar-la-pared-en-exteriores/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-construir-bancos-de-trabajo-con-acabados-rusticos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-asegurar-ventanas-contra-robos-en-cusco/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-asegurar-ventanas-contra-robos-de-forma-economica/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-construir-bancos-de-trabajo-con-materiales-reciclados/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-asegurar-ventanas-contra-robos-en-lima/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-construir-bancos-de-trabajo-con-resultados-profesionales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-asegurar-ventanas-contra-robos-en-barrios-residenciales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-usar-el-taladro-sin-danar-la-pared-en-madera-gruesa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-asegurar-ventanas-contra-robos-en-casas-modernas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-construir-bancos-de-trabajo-de-forma-economica/",
+      "type": "post",
+      "expect": 301,
+      "target": "/bricolaje/como-construir-un-banco-de-trabajo/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/casa/como-asegurar-ventanas-contra-robos-en-casas-de-dos-pisos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/consejos-para-elegir-pisos-en-casas-pequenas-para-renovar-sin-retirar-el-piso-anterior/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-construir-bancos-de-trabajo-en-apartamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-asegurar-ventanas-contra-robos-en-casas-prefabricadas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-asegurar-ventanas-contra-robos-en-climas-frios/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-construir-bancos-de-trabajo-en-espacios-reducidos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-asegurar-ventanas-contra-robos-en-climas-extremos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-usar-el-taladro-sin-danar-la-pared-en-paredes-de-drywall/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-construir-bancos-de-trabajo-en-menos-de-un-dia/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-asegurar-ventanas-contra-robos-en-departamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-asegurar-ventanas-contra-robos-en-la-ciudad-de-arequipa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-construir-bancos-de-trabajo-ideal-para-espacios-multifuncionales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-asegurar-ventanas-contra-robos-en-la-sierra-peruana/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-construir-bancos-de-trabajo-para-mejorar-la-decoracion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-asegurar-ventanas-contra-robos-en-regiones-andinas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bateria/como-identificar-si-una-bateria-de-taladro-inalambrico-ya-no-sirve/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/piso/consejos-para-elegir-pisos-en-casas-pequenas-que-duran-mas-de-10-anos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-usar-el-taladro-sin-danar-la-pared-en-proyectos-de-bricolaje/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-asegurar-ventanas-contra-robos-en-proyectos-de-autoconstruccion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-construir-bancos-de-trabajo-para-mejorar-tu-hogar/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-asegurar-ventanas-contra-robos-en-terrenos-inclinados/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/como-asegurar-ventanas-contra-robos/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/bricolaje/como-construir-bancos-de-trabajo-para-oficinas-modernas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-asegurar-ventanas-contra-robos-en-viviendas-modernas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-asegurar-ventanas-contra-robos-en-viviendas-ecologicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-construir-bancos-de-trabajo-para-optimizar-almacenamiento/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-asegurar-ventanas-contra-robos-en-zonas-de-alta-humedad/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-usar-el-taladro-sin-danar-la-pared-en-zonas-con-poca-iluminacion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-construir-bancos-de-trabajo-para-principiantes-en-bricolaje/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-asegurar-ventanas-contra-robos-en-zonas-rurales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-asegurar-ventanas-contra-robos-en-viviendas-multifamiliares/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-construir-bancos-de-trabajo-paso-a-paso-para-novatos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-asegurar-ventanas-contra-robos-en-zonas-sismicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/consejos-para-elegir-pisos-en-casas-pequenas-sin-necesidad-de-cemento/",
+      "type": "post",
+      "expect": 301,
+      "target": "/piso/consejos-para-elegir-pisos-en-casas-pequenas/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/bricolaje/como-construir-bancos-de-trabajo-que-puedes-hacer-en-familia/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-asegurar-ventanas-contra-robos-en-zonas-urbanas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/consejos-para-usar-el-taladro-sin-danar-la-pared-para-alargar-la-bateria/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-asegurar-ventanas-contra-robos-en-zonas-costeras/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-construir-bancos-de-trabajo-que-puedes-vender-luego/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-asegurar-ventanas-contra-robos-para-casas-de-playa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-construir-bancos-de-trabajo-sin-experiencia-previa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-asegurar-ventanas-contra-robos-para-casas-ecologicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-asegurar-ventanas-contra-robos-para-ampliar-visualmente-los-espacios/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-construir-una-mesa-de-trabajo-para-oficinas-modernas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-colocar-una-puerta-de-madera-correctamente-en-viviendas-modernas/",
+      "type": "post",
+      "expect": 301,
+      "target": "/puerta/como-colocar-una-puerta-de-madera-correctamente/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/consejos/cuando-usar-baja-o-alta-velocidad-en-el-taladro-en-climas-humedos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-colocar-mosquiteros-en-ventanas-facilmente-en-viviendas-multifamiliares/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-construir-una-mesa-de-trabajo-para-optimizar-almacenamiento/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-colocar-una-puerta-de-madera-correctamente-en-zonas-de-alta-humedad/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-construir-una-mesa-de-trabajo-para-principiantes-en-bricolaje/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-colocar-una-puerta-de-madera-correctamente-en-zonas-rurales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-colocar-mosquiteros-en-ventanas-facilmente-en-zonas-costeras/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cuales-son-los-pisos-mas-faciles-de-limpiar-en-espacios-reducidos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuando-usar-baja-o-alta-velocidad-en-el-taladro-en-concreto-armado/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-construir-una-mesa-de-trabajo-paso-a-paso-para-novatos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-colocar-una-puerta-de-madera-correctamente-en-zonas-sismicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-construir-una-mesa-de-trabajo-que-puedes-hacer-en-familia/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-colocar-una-puerta-de-madera-correctamente-en-zonas-urbanas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-colocar-mosquiteros-en-ventanas-facilmente-en-zonas-rurales/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/como-colocar-mosquiteros-en-ventanas/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/bricolaje/como-construir-una-mesa-de-trabajo-que-puedes-vender-luego/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-colocar-una-puerta-de-madera-correctamente-para-casas-de-playa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cuales-son-los-pisos-mas-faciles-de-limpiar-en-la-ciudad-de-lima/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-construir-una-mesa-de-trabajo-sin-taladro-industrial/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-colocar-una-puerta-de-madera-correctamente-para-viviendas-autosustentables/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-colocar-mosquiteros-en-ventanas-facilmente-para-casas-de-campo/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuando-usar-baja-o-alta-velocidad-en-el-taladro-en-exteriores/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-construir-una-mesa-de-trabajo-usando-herramientas-basicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-colocar-zocalos-de-forma-sencilla-en-arequipa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-cortar-metal-de-forma-segura-con-acabados-rusticos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-colocar-zocalos-de-forma-sencilla-en-cusco/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-colocar-mosquiteros-en-ventanas-facilmente-para-evitar-el-calor/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-cortar-metal-de-forma-segura-con-materiales-reciclados/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-colocar-zocalos-de-forma-sencilla-en-lima/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuando-usar-baja-o-alta-velocidad-en-el-taladro-en-madera-gruesa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-cortar-metal-de-forma-segura-con-resultados-profesionales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-colocar-zocalos-de-forma-sencilla-en-barrios-residenciales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-colocar-mosquiteros-en-ventanas-facilmente-para-evitar-el-ruido-exterior/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cuales-son-los-pisos-mas-faciles-de-limpiar-en-la-sierra-peruana/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-cortar-metal-de-forma-segura-de-forma-economica/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-colocar-zocalos-de-forma-sencilla-en-casas-de-dos-pisos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-cortar-metal-de-forma-segura-en-apartamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-colocar-zocalos-de-forma-sencilla-en-casas-prefabricadas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-colocar-mosquiteros-en-ventanas-facilmente-para-evitar-filtraciones-de-agua/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuando-usar-baja-o-alta-velocidad-en-el-taladro-en-paredes-de-drywall/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-cortar-metal-de-forma-segura-en-espacios-reducidos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-colocar-zocalos-de-forma-sencilla-en-climas-extremos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-cortar-metal-de-forma-segura-en-menos-de-un-dia/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-colocar-zocalos-de-forma-sencilla-en-departamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-colocar-mosquiteros-en-ventanas-facilmente-para-mejorar-la-iluminacion-natural/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-cortar-metal-de-forma-segura-ideal-para-espacios-multifuncionales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-colocar-zocalos-de-forma-sencilla-en-la-sierra-peruana/",
+      "type": "post",
+      "expect": 301,
+      "target": "/piso/como-colocar-zocalos-paso-a-paso/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/piso/cuales-son-los-pisos-mas-faciles-de-limpiar-en-patios-exteriores/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuando-usar-baja-o-alta-velocidad-en-el-taladro-en-proyectos-de-bricolaje/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/cuando-usar-baja-o-alta-velocidad-en-el-taladro/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/bricolaje/como-cortar-metal-de-forma-segura-para-mejorar-la-decoracion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-colocar-zocalos-de-forma-sencilla-en-regiones-andinas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-colocar-mosquiteros-en-ventanas-facilmente-para-remodelaciones-rapidas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-cortar-metal-de-forma-segura-para-mejorar-tu-hogar/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-colocar-zocalos-de-forma-sencilla-en-terrenos-inclinados/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-cortar-metal-de-forma-segura-para-oficinas-modernas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-colocar-zocalos-de-forma-sencilla-en-viviendas-modernas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-colocar-mosquiteros-en-ventanas-facilmente-sin-ayuda-profesional/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuando-usar-baja-o-alta-velocidad-en-el-taladro-en-zonas-con-poca-iluminacion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-cortar-metal-de-forma-segura-para-optimizar-almacenamiento/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-colocar-zocalos-de-forma-sencilla-en-zonas-de-alta-humedad/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-cortar-metal-de-forma-segura-para-principiantes-en-bricolaje/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-colocar-zocalos-de-forma-sencilla-en-zonas-rurales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-colocar-mosquiteros-en-ventanas-facilmente-sin-hacer-mucho-polvo/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cuales-son-los-pisos-mas-faciles-de-limpiar-en-proyectos-de-autoconstruccion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-cortar-metal-de-forma-segura-paso-a-paso-para-novatos/",
+      "type": "post",
+      "expect": 301,
+      "target": "/bricolaje/como-cortar-metal-de-forma-segura/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/casa/como-colocar-zocalos-de-forma-sencilla-en-zonas-sismicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuando-usar-baja-o-alta-velocidad-en-el-taladro-para-alargar-la-bateria/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-cortar-metal-de-forma-segura-que-puedes-hacer-en-familia/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-colocar-zocalos-de-forma-sencilla-en-zonas-urbanas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-seguras-para-ninos-pequenos-con-herramientas-basicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-cortar-metal-de-forma-segura-que-puedes-vender-luego/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-colocar-zocalos-de-forma-sencilla-para-casas-de-playa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-cortar-metal-de-forma-segura-sin-experiencia-previa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-colocar-zocalos-de-forma-sencilla-para-casas-ecologicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-seguras-para-ninos-pequenos-de-forma-economica/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuando-usar-baja-o-alta-velocidad-en-el-taladro-para-evitar-accidentes/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-cortar-metal-de-forma-segura-sin-hacer-mucho-ruido/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-colocar-zocalos-de-forma-sencilla-para-casas-familiares/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cuales-son-los-pisos-mas-faciles-de-limpiar-en-viviendas-minimalistas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-cortar-metal-de-forma-segura-sin-taladro-industrial/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-colocar-zocalos-de-forma-sencilla-para-viviendas-autosustentables/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-seguras-para-ninos-pequenos-en-casas-modernas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-cortar-metal-de-forma-segura-usando-herramientas-basicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-construir-un-pequeno-porche-en-casa-en-arequipa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuando-usar-baja-o-alta-velocidad-en-el-taladro-para-principiantes/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-fijar-cosas-en-paredes-de-concreto-con-acabados-rusticos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-construir-un-pequeno-porche-en-casa-en-cusco/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-seguras-para-ninos-pequenos-en-climas-frios/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-fijar-cosas-en-paredes-de-concreto-con-materiales-reciclados/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-construir-un-pequeno-porche-en-casa-en-lima/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-fijar-cosas-en-paredes-de-concreto-con-resultados-profesionales/",
+      "type": "post",
+      "expect": 301,
+      "target": "/bricolaje/como-fijar-objetos-en-paredes-de-concreto/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/casa/como-construir-un-pequeno-porche-en-casa-en-barrios-residenciales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-seguras-para-ninos-pequenos-en-departamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cuales-son-los-pisos-mas-faciles-de-limpiar-en-zonas-costeras/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuando-usar-baja-o-alta-velocidad-en-el-taladro-para-trabajos-ligeros/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-fijar-cosas-en-paredes-de-concreto-de-forma-economica/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-construir-un-pequeno-porche-en-casa-en-casas-de-dos-pisos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-fijar-cosas-en-paredes-de-concreto-en-apartamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-construir-un-pequeno-porche-en-casa-en-casas-prefabricadas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-seguras-para-ninos-pequenos-en-la-ciudad-de-arequipa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-fijar-cosas-en-paredes-de-concreto-en-espacios-reducidos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-construir-un-pequeno-porche-en-casa-en-climas-extremos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuando-usar-baja-o-alta-velocidad-en-el-taladro-sin-danar-superficies/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-fijar-cosas-en-paredes-de-concreto-en-menos-de-un-dia/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-construir-un-pequeno-porche-en-casa-en-departamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-seguras-para-ninos-pequenos-en-proyectos-de-autoconstruccion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-fijar-cosas-en-paredes-de-concreto-ideal-para-espacios-multifuncionales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-construir-un-pequeno-porche-en-casa-en-la-sierra-peruana/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cuales-son-los-pisos-mas-faciles-de-limpiar-para-evitar-resbalones/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-fijar-cosas-en-paredes-de-concreto-para-mejorar-la-decoracion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-construir-un-pequeno-porche-en-casa-en-regiones-andinas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-seguras-para-ninos-pequenos-en-viviendas-ecologicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuando-usar-baja-o-alta-velocidad-en-el-taladro-sin-experiencia-previa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-fijar-cosas-en-paredes-de-concreto-para-mejorar-tu-hogar/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-construir-un-pequeno-porche-en-casa-en-terrenos-inclinados/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-fijar-cosas-en-paredes-de-concreto-para-oficinas-modernas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-construir-un-pequeno-porche-en-casa-en-viviendas-modernas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-seguras-para-ninos-pequenos-en-viviendas-multifamiliares/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-fijar-cosas-en-paredes-de-concreto-para-optimizar-almacenamiento/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-construir-un-pequeno-porche-en-casa-en-zonas-de-alta-humedad/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuando-usar-baja-o-alta-velocidad-en-el-taladro-sin-generar-polvo/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/cuando-usar-baja-o-alta-velocidad-en-el-taladro/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/bricolaje/como-fijar-cosas-en-paredes-de-concreto-para-principiantes-en-bricolaje/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-construir-un-pequeno-porche-en-casa-en-zonas-rurales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-seguras-para-ninos-pequenos-en-zonas-costeras/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cuales-son-los-pisos-mas-faciles-de-limpiar-para-hogares-con-adultos-mayores/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-fijar-cosas-en-paredes-de-concreto-paso-a-paso-para-novatos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-construir-un-pequeno-porche-en-casa-en-zonas-sismicas/",
+      "type": "post",
+      "expect": 301,
+      "target": "/casa/como-construir-un-pequeno-porche-en-casa/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/bricolaje/como-fijar-cosas-en-paredes-de-concreto-que-puedes-hacer-en-familia/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-construir-un-pequeno-porche-en-casa-en-zonas-urbanas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-seguras-para-ninos-pequenos-en-zonas-rurales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuando-usar-baja-o-alta-velocidad-en-el-taladro-sin-hacer-ruido/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-fijar-cosas-en-paredes-de-concreto-que-puedes-vender-luego/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-construir-un-pequeno-porche-en-casa-para-casas-de-playa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-fijar-cosas-en-paredes-de-concreto-sin-experiencia-previa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-construir-un-pequeno-porche-en-casa-para-casas-ecologicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-seguras-para-ninos-pequenos-para-ampliar-visualmente-los-espacios/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-fijar-cosas-en-paredes-de-concreto-sin-hacer-mucho-ruido/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-construir-un-pequeno-porche-en-casa-para-casas-familiares/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cuales-son-los-pisos-mas-faciles-de-limpiar-para-reducir-el-polvo-en-casa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuanto-tiempo-cargar-un-taladro-inalambrico-nuevo-con-accesorios-multifuncion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-fijar-cosas-en-paredes-de-concreto-sin-taladro-industrial/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-construir-un-pequeno-porche-en-casa-para-viviendas-autosustentables/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-seguras-para-ninos-pequenos-para-casas-de-campo/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-fijar-cosas-en-paredes-de-concreto-usando-herramientas-basicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-elegir-materiales-de-construccion-en-ciudades-calurosas-en-arequipa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-estanterias-con-madera-reciclada-con-acabados-rusticos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-elegir-materiales-de-construccion-en-ciudades-calurosas-en-cusco/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-seguras-para-ninos-pequenos-para-evitar-el-calor/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuanto-tiempo-cargar-un-taladro-inalambrico-nuevo-con-brocas-universales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-estanterias-con-madera-reciclada-con-materiales-reciclados/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-elegir-materiales-de-construccion-en-ciudades-calurosas-en-lima/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-estanterias-con-madera-reciclada-con-resultados-profesionales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-elegir-materiales-de-construccion-en-ciudades-calurosas-en-barrios-residenciales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-seguras-para-ninos-pequenos-para-evitar-el-ruido-exterior/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cuales-son-los-pisos-mas-faciles-de-limpiar-para-renovar-sin-retirar-el-piso-anterior/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-estanterias-con-madera-reciclada-de-forma-economica/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-elegir-materiales-de-construccion-en-ciudades-calurosas-en-casas-de-dos-pisos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuanto-tiempo-cargar-un-taladro-inalambrico-nuevo-de-forma-segura/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-estanterias-con-madera-reciclada-en-apartamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-elegir-materiales-de-construccion-en-ciudades-calurosas-en-casas-prefabricadas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-seguras-para-ninos-pequenos-para-evitar-filtraciones-de-agua/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-estanterias-con-madera-reciclada-en-espacios-reducidos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-elegir-materiales-de-construccion-en-ciudades-calurosas-en-climas-extremos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-estanterias-con-madera-reciclada-en-menos-de-un-dia/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-elegir-materiales-de-construccion-en-ciudades-calurosas-en-departamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-seguras-para-ninos-pequenos-para-mejorar-la-iluminacion-natural/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuanto-tiempo-cargar-un-taladro-inalambrico-nuevo-en-casa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-estanterias-con-madera-reciclada-ideal-para-espacios-multifuncionales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-elegir-materiales-de-construccion-en-ciudades-calurosas-en-la-sierra-peruana/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cuales-son-los-pisos-mas-faciles-de-limpiar-que-duran-mas-de-10-anos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-estanterias-con-madera-reciclada-para-mejorar-la-decoracion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-elegir-materiales-de-construccion-en-ciudades-calurosas-en-regiones-andinas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-seguras-para-ninos-pequenos-para-remodelaciones-rapidas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-estanterias-con-madera-reciclada-para-mejorar-tu-hogar/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-elegir-materiales-de-construccion-en-ciudades-calurosas-en-terrenos-inclinados/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuanto-tiempo-cargar-un-taladro-inalambrico-nuevo-en-climas-humedos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-estanterias-con-madera-reciclada-para-oficinas-modernas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-elegir-materiales-de-construccion-en-ciudades-calurosas-en-viviendas-modernas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-seguras-para-ninos-pequenos-sin-ayuda-profesional/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-estanterias-con-madera-reciclada-para-optimizar-almacenamiento/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-elegir-materiales-de-construccion-en-ciudades-calurosas-en-zonas-de-alta-humedad/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-estanterias-con-madera-reciclada-para-principiantes-en-bricolaje/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-elegir-materiales-de-construccion-en-ciudades-calurosas-en-zonas-rurales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-seguras-para-ninos-pequenos-sin-hacer-mucho-polvo/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cuales-son-los-pisos-mas-faciles-de-limpiar-sin-necesidad-de-cemento/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuanto-tiempo-cargar-un-taladro-inalambrico-nuevo-en-concreto-armado/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-estanterias-con-madera-reciclada-paso-a-paso-para-novatos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-elegir-materiales-de-construccion-en-ciudades-calurosas-en-zonas-sismicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-estanterias-con-madera-reciclada-que-puedes-hacer-en-familia/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-elegir-materiales-de-construccion-en-ciudades-calurosas-en-zonas-urbanas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-termicas-para-ahorro-energetico-con-herramientas-basicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-estanterias-con-madera-reciclada-que-puedes-vender-luego/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-elegir-materiales-de-construccion-en-ciudades-calurosas-para-casas-de-playa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuanto-tiempo-cargar-un-taladro-inalambrico-nuevo-en-departamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-estanterias-con-madera-reciclada-sin-experiencia-previa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-elegir-materiales-de-construccion-en-ciudades-calurosas-para-casas-ecologicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-termicas-para-ahorro-energetico-de-forma-economica/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-estanterias-con-madera-reciclada-sin-hacer-mucho-ruido/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-elegir-materiales-de-construccion-en-ciudades-calurosas-para-casas-familiares/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cuando-usar-pegamento-en-instalacion-de-pisos-con-herramientas-basicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-estanterias-con-madera-reciclada-sin-taladro-industrial/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-elegir-materiales-de-construccion-en-ciudades-calurosas-para-viviendas-autosustentables/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-termicas-para-ahorro-energetico-en-casas-modernas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuanto-tiempo-cargar-un-taladro-inalambrico-nuevo-en-exteriores/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/cuanto-tiempo-cargar-un-taladro-inalambrico-nuevo-para-principiantes/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/bricolaje/como-hacer-estanterias-con-madera-reciclada-usando-herramientas-basicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-instalar-una-puerta-de-metal-en-exteriores-en-arequipa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-un-perchero-de-madera-con-acabados-rusticos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-instalar-una-puerta-de-metal-en-exteriores-en-cusco/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-termicas-para-ahorro-energetico-en-climas-frios/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-un-perchero-de-madera-con-materiales-reciclados/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-instalar-una-puerta-de-metal-en-exteriores-en-lima/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuanto-tiempo-cargar-un-taladro-inalambrico-nuevo-en-madera-gruesa/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/cuanto-tiempo-cargar-un-taladro-inalambrico-nuevo-para-principiantes/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/bricolaje/como-hacer-un-perchero-de-madera-con-resultados-profesionales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-instalar-una-puerta-de-metal-en-exteriores-en-barrios-residenciales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-termicas-para-ahorro-energetico-en-departamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cuando-usar-pegamento-en-instalacion-de-pisos-de-instalacion-rapida/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-un-perchero-de-madera-de-forma-economica/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-instalar-una-puerta-de-metal-en-exteriores-en-casas-de-dos-pisos/",
+      "type": "post",
+      "expect": 301,
+      "target": "/puerta/como-instalar-una-puerta-de-metal-exterior/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/bricolaje/como-hacer-un-perchero-de-madera-en-apartamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-instalar-una-puerta-de-metal-en-exteriores-en-casas-prefabricadas/",
+      "type": "post",
+      "expect": 301,
+      "target": "/puerta/como-instalar-una-puerta-de-metal-exterior/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-termicas-para-ahorro-energetico-en-la-ciudad-de-arequipa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuanto-tiempo-cargar-un-taladro-inalambrico-nuevo-en-paredes-de-drywall/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-un-perchero-de-madera-en-espacios-reducidos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-instalar-una-puerta-de-metal-en-exteriores-en-climas-extremos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-un-perchero-de-madera-en-menos-de-un-dia/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-instalar-una-puerta-de-metal-en-exteriores-en-departamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-termicas-para-ahorro-energetico-en-proyectos-de-autoconstruccion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-un-perchero-de-madera-ideal-para-espacios-multifuncionales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-instalar-una-puerta-de-metal-en-exteriores-en-la-sierra-peruana/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cuando-usar-pegamento-en-instalacion-de-pisos-en-banos-y-cocinas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuanto-tiempo-cargar-un-taladro-inalambrico-nuevo-en-proyectos-de-bricolaje/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-un-perchero-de-madera-para-mejorar-la-decoracion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-instalar-una-puerta-de-metal-en-exteriores-en-regiones-andinas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-termicas-para-ahorro-energetico-en-viviendas-ecologicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-un-perchero-de-madera-para-mejorar-tu-hogar/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-instalar-una-puerta-de-metal-en-exteriores-en-terrenos-inclinados/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-un-perchero-de-madera-para-oficinas-modernas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-instalar-una-puerta-de-metal-en-exteriores-en-viviendas-modernas/",
+      "type": "post",
+      "expect": 301,
+      "target": "/puerta/como-instalar-una-puerta-de-metal-exterior/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-termicas-para-ahorro-energetico-en-viviendas-multifamiliares/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuanto-tiempo-cargar-un-taladro-inalambrico-nuevo-en-zonas-con-poca-iluminacion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-un-perchero-de-madera-para-optimizar-almacenamiento/",
+      "type": "post",
+      "expect": 301,
+      "target": "/bricolaje/como-hacer-un-perchero-de-madera/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/casa/como-instalar-una-puerta-de-metal-en-exteriores-en-zonas-de-alta-humedad/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-un-perchero-de-madera-para-principiantes-en-bricolaje/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-instalar-una-puerta-de-metal-en-exteriores-en-zonas-rurales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-termicas-para-ahorro-energetico-en-zonas-costeras/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cuando-usar-pegamento-en-instalacion-de-pisos-en-casas-de-campo/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-un-perchero-de-madera-paso-a-paso-para-novatos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-instalar-una-puerta-de-metal-en-exteriores-en-zonas-sismicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuanto-tiempo-cargar-un-taladro-inalambrico-nuevo-para-alargar-la-bateria/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/cuanto-tiempo-cargar-un-taladro-inalambrico-nuevo-para-principiantes/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/bricolaje/como-hacer-un-perchero-de-madera-que-puedes-hacer-en-familia/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-instalar-una-puerta-de-metal-en-exteriores-en-zonas-urbanas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-termicas-para-ahorro-energetico-en-zonas-rurales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-un-perchero-de-madera-que-puedes-vender-luego/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-instalar-una-puerta-de-metal-en-exteriores-para-casas-de-playa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-un-perchero-de-madera-sin-experiencia-previa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-instalar-una-puerta-de-metal-en-exteriores-para-casas-ecologicas/",
+      "type": "post",
+      "expect": 301,
+      "target": "/puerta/como-instalar-una-puerta-de-metal-exterior/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-termicas-para-ahorro-energetico-para-ampliar-visualmente-los-espacios/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuanto-tiempo-cargar-un-taladro-inalambrico-nuevo-para-evitar-accidentes/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-un-perchero-de-madera-sin-hacer-mucho-ruido/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-instalar-una-puerta-de-metal-en-exteriores-para-casas-familiares/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cuando-usar-pegamento-en-instalacion-de-pisos-en-casas-ecologicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-un-perchero-de-madera-sin-taladro-industrial/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-instalar-una-puerta-de-metal-en-exteriores-para-viviendas-autosustentables/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-termicas-para-ahorro-energetico-para-casas-de-campo/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-hacer-un-perchero-de-madera-usando-herramientas-basicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-nivelar-un-piso-antes-de-colocar-ceramica-en-arequipa/",
+      "type": "post",
+      "expect": 301,
+      "target": "/piso/como-nivelar-un-piso-antes-de-colocar-ceramica/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/consejos/cuanto-tiempo-cargar-un-taladro-inalambrico-nuevo-para-principiantes/",
+      "type": "post",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/bricolaje/como-instalar-repisas-flotantes-con-acabados-rusticos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-nivelar-un-piso-antes-de-colocar-ceramica-en-cusco/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-termicas-para-ahorro-energetico-para-evitar-el-calor/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-instalar-repisas-flotantes-con-materiales-reciclados/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-nivelar-un-piso-antes-de-colocar-ceramica-en-lima/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-instalar-repisas-flotantes-con-resultados-profesionales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-nivelar-un-piso-antes-de-colocar-ceramica-en-barrios-residenciales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-termicas-para-ahorro-energetico-para-evitar-el-ruido-exterior/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cuando-usar-pegamento-en-instalacion-de-pisos-en-climas-humedos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuanto-tiempo-cargar-un-taladro-inalambrico-nuevo-para-trabajos-ligeros/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-instalar-repisas-flotantes-de-forma-economica/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-nivelar-un-piso-antes-de-colocar-ceramica-en-casas-de-dos-pisos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-instalar-repisas-flotantes-en-apartamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-nivelar-un-piso-antes-de-colocar-ceramica-en-casas-prefabricadas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-termicas-para-ahorro-energetico-para-evitar-filtraciones-de-agua/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/como-elegir-ventanas-termicas-ahorro-energetico/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/bricolaje/como-instalar-repisas-flotantes-en-espacios-reducidos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-nivelar-un-piso-antes-de-colocar-ceramica-en-climas-extremos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuanto-tiempo-cargar-un-taladro-inalambrico-nuevo-sin-danar-superficies/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-instalar-repisas-flotantes-en-menos-de-un-dia/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-nivelar-un-piso-antes-de-colocar-ceramica-en-departamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-termicas-para-ahorro-energetico-para-mejorar-la-iluminacion-natural/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-instalar-repisas-flotantes-ideal-para-espacios-multifuncionales/",
+      "type": "post",
+      "expect": 301,
+      "target": "/bricolaje/como-instalar-repisas-flotantes/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/casa/como-nivelar-un-piso-antes-de-colocar-ceramica-en-la-sierra-peruana/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cuando-usar-pegamento-en-instalacion-de-pisos-en-departamentos-modernos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-instalar-repisas-flotantes-para-mejorar-la-decoracion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-nivelar-un-piso-antes-de-colocar-ceramica-en-regiones-andinas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-termicas-para-ahorro-energetico-para-remodelaciones-rapidas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuanto-tiempo-cargar-un-taladro-inalambrico-nuevo-sin-experiencia-previa/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/cuanto-tiempo-cargar-un-taladro-inalambrico-nuevo-para-principiantes/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/bricolaje/como-instalar-repisas-flotantes-para-mejorar-tu-hogar/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-nivelar-un-piso-antes-de-colocar-ceramica-en-terrenos-inclinados/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-instalar-repisas-flotantes-para-oficinas-modernas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-nivelar-un-piso-antes-de-colocar-ceramica-en-viviendas-modernas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-termicas-para-ahorro-energetico-sin-ayuda-profesional/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-instalar-repisas-flotantes-para-optimizar-almacenamiento/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-nivelar-un-piso-antes-de-colocar-ceramica-en-zonas-de-alta-humedad/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuanto-tiempo-cargar-un-taladro-inalambrico-nuevo-sin-generar-polvo/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-instalar-repisas-flotantes-para-principiantes-en-bricolaje/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-nivelar-un-piso-antes-de-colocar-ceramica-en-zonas-rurales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-elegir-ventanas-termicas-para-ahorro-energetico-sin-hacer-mucho-polvo/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cuando-usar-pegamento-en-instalacion-de-pisos-en-espacios-reducidos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-instalar-repisas-flotantes-paso-a-paso-para-novatos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-nivelar-un-piso-antes-de-colocar-ceramica-en-zonas-sismicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-instalar-repisas-flotantes-que-puedes-hacer-en-familia/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-nivelar-un-piso-antes-de-colocar-ceramica-en-zonas-urbanas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-instalar-ventanas-corredizas-en-casa-con-herramientas-basicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/cuanto-tiempo-cargar-un-taladro-inalambrico-nuevo-sin-hacer-ruido/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-instalar-repisas-flotantes-que-puedes-vender-luego/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-nivelar-un-piso-antes-de-colocar-ceramica-para-casas-de-playa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-instalar-repisas-flotantes-sin-experiencia-previa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-nivelar-un-piso-antes-de-colocar-ceramica-para-casas-ecologicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-instalar-ventanas-corredizas-en-casa-de-forma-economica/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-instalar-repisas-flotantes-sin-hacer-mucho-ruido/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-nivelar-un-piso-antes-de-colocar-ceramica-para-casas-familiares/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cuando-usar-pegamento-en-instalacion-de-pisos-en-la-ciudad-de-lima/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/como-alargar-la-vida-util-de-tu-taladro-a-bateria-con-accesorios-multifuncion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-instalar-repisas-flotantes-sin-taladro-industrial/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-nivelar-un-piso-antes-de-colocar-ceramica-para-viviendas-autosustentables/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-instalar-ventanas-corredizas-en-casa-en-casas-modernas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-instalar-repisas-flotantes-usando-herramientas-basicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-sellar-ventanas-antiguas-para-evitar-filtraciones-en-arequipa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-restaurar-muebles-antiguos-con-acabados-rusticos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-sellar-ventanas-antiguas-para-evitar-filtraciones-en-cusco/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-instalar-ventanas-corredizas-en-casa-en-climas-frios/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/como-alargar-la-vida-util-de-tu-taladro-a-bateria-con-brocas-universales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-restaurar-muebles-antiguos-con-materiales-reciclados/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-sellar-ventanas-antiguas-para-evitar-filtraciones-en-lima/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-restaurar-muebles-antiguos-con-resultados-profesionales/",
+      "type": "post",
+      "expect": 301,
+      "target": "/bricolaje/como-restaurar-muebles-antiguos/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/casa/como-sellar-ventanas-antiguas-para-evitar-filtraciones-en-barrios-residenciales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-instalar-ventanas-corredizas-en-casa-en-departamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cuando-usar-pegamento-en-instalacion-de-pisos-en-la-sierra-peruana/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-restaurar-muebles-antiguos-de-forma-economica/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-sellar-ventanas-antiguas-para-evitar-filtraciones-en-casas-de-dos-pisos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/como-alargar-la-vida-util-de-tu-taladro-a-bateria-de-forma-segura/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-restaurar-muebles-antiguos-en-apartamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-sellar-ventanas-antiguas-para-evitar-filtraciones-en-casas-prefabricadas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-instalar-ventanas-corredizas-en-casa-en-la-ciudad-de-arequipa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-restaurar-muebles-antiguos-en-espacios-reducidos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-sellar-ventanas-antiguas-para-evitar-filtraciones-en-climas-extremos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-restaurar-muebles-antiguos-en-menos-de-un-dia/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-sellar-ventanas-antiguas-para-evitar-filtraciones-en-departamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-instalar-ventanas-corredizas-en-casa-en-proyectos-de-autoconstruccion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/como-alargar-la-vida-util-de-tu-taladro-a-bateria-en-casa/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/como-alargar-la-vida-util-de-tu-taladro-a-bateria/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/bricolaje/como-restaurar-muebles-antiguos-ideal-para-espacios-multifuncionales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-sellar-ventanas-antiguas-para-evitar-filtraciones-en-la-sierra-peruana/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cuando-usar-pegamento-en-instalacion-de-pisos-en-patios-exteriores/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-restaurar-muebles-antiguos-para-mejorar-la-decoracion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-sellar-ventanas-antiguas-para-evitar-filtraciones-en-regiones-andinas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-instalar-ventanas-corredizas-en-casa-en-viviendas-ecologicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-restaurar-muebles-antiguos-para-mejorar-tu-hogar/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-sellar-ventanas-antiguas-para-evitar-filtraciones-en-terrenos-inclinados/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/como-alargar-la-vida-util-de-tu-taladro-a-bateria-en-climas-humedos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-restaurar-muebles-antiguos-para-oficinas-modernas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-sellar-ventanas-antiguas-para-evitar-filtraciones-en-viviendas-modernas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-instalar-ventanas-corredizas-en-casa-en-viviendas-multifamiliares/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-restaurar-muebles-antiguos-para-optimizar-almacenamiento/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-sellar-ventanas-antiguas-para-evitar-filtraciones-en-zonas-de-alta-humedad/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-restaurar-muebles-antiguos-para-principiantes-en-bricolaje/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-sellar-ventanas-antiguas-para-evitar-filtraciones-en-zonas-rurales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-instalar-ventanas-corredizas-en-casa-en-zonas-costeras/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cuando-usar-pegamento-en-instalacion-de-pisos-en-proyectos-de-autoconstruccion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/como-alargar-la-vida-util-de-tu-taladro-a-bateria-en-concreto-armado/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-restaurar-muebles-antiguos-paso-a-paso-para-novatos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-sellar-ventanas-antiguas-para-evitar-filtraciones-en-zonas-sismicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-restaurar-muebles-antiguos-que-puedes-hacer-en-familia/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-sellar-ventanas-antiguas-para-evitar-filtraciones-en-zonas-urbanas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-instalar-ventanas-corredizas-en-casa-en-zonas-rurales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-restaurar-muebles-antiguos-que-puedes-vender-luego/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-sellar-ventanas-antiguas-para-evitar-filtraciones-para-casas-de-playa/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/como-sellar-ventanas-antiguas-contra-filtraciones/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/consejos/como-alargar-la-vida-util-de-tu-taladro-a-bateria-en-departamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-restaurar-muebles-antiguos-sin-experiencia-previa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-sellar-ventanas-antiguas-para-evitar-filtraciones-para-casas-ecologicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-instalar-ventanas-corredizas-en-casa-para-ampliar-visualmente-los-espacios/",
+      "type": "post",
+      "expect": 301,
+      "target": "/ventana/como-instalar-ventanas-corredizas/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/bricolaje/como-restaurar-muebles-antiguos-sin-hacer-mucho-ruido/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-sellar-ventanas-antiguas-para-evitar-filtraciones-para-casas-familiares/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cuando-usar-pegamento-en-instalacion-de-pisos-en-viviendas-minimalistas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-restaurar-muebles-antiguos-sin-taladro-industrial/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/como-sellar-ventanas-antiguas-para-evitar-filtraciones-para-viviendas-autosustentables/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-instalar-ventanas-corredizas-en-casa-para-casas-de-campo/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/como-alargar-la-vida-util-de-tu-taladro-a-bateria-en-exteriores/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-restaurar-muebles-antiguos-usando-herramientas-basicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/errores-comunes-al-instalar-puertas-interiores-en-arequipa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-usar-un-taladro-inalambrico-con-acabados-rusticos/",
+      "type": "post",
+      "expect": 301,
+      "target": "/consejos/como-usar-un-taladro-inalambrico-paso-a-paso/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/casa/errores-comunes-al-instalar-puertas-interiores-en-cusco/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-instalar-ventanas-corredizas-en-casa-para-evitar-el-calor/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-usar-un-taladro-inalambrico-con-materiales-reciclados/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/errores-comunes-al-instalar-puertas-interiores-en-lima/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/como-alargar-la-vida-util-de-tu-taladro-a-bateria-en-madera-gruesa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-usar-un-taladro-inalambrico-con-resultados-profesionales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/errores-comunes-al-instalar-puertas-interiores-en-barrios-residenciales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-instalar-ventanas-corredizas-en-casa-para-evitar-el-ruido-exterior/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cuando-usar-pegamento-en-instalacion-de-pisos-en-zonas-costeras/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-usar-un-taladro-inalambrico-de-forma-economica/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/errores-comunes-al-instalar-puertas-interiores-en-casas-de-dos-pisos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-usar-un-taladro-inalambrico-en-apartamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/errores-comunes-al-instalar-puertas-interiores-en-casas-prefabricadas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-instalar-ventanas-corredizas-en-casa-para-evitar-filtraciones-de-agua/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/como-alargar-la-vida-util-de-tu-taladro-a-bateria-en-paredes-de-drywall/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-usar-un-taladro-inalambrico-en-espacios-reducidos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/errores-comunes-al-instalar-puertas-interiores-en-climas-extremos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-usar-un-taladro-inalambrico-en-menos-de-un-dia/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/errores-comunes-al-instalar-puertas-interiores-en-departamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-instalar-ventanas-corredizas-en-casa-para-mejorar-la-iluminacion-natural/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-usar-un-taladro-inalambrico-ideal-para-espacios-multifuncionales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/errores-comunes-al-instalar-puertas-interiores-en-la-sierra-peruana/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cuando-usar-pegamento-en-instalacion-de-pisos-para-evitar-resbalones/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/como-alargar-la-vida-util-de-tu-taladro-a-bateria-en-proyectos-de-bricolaje/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-usar-un-taladro-inalambrico-para-mejorar-la-decoracion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/errores-comunes-al-instalar-puertas-interiores-en-regiones-andinas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-instalar-ventanas-corredizas-en-casa-para-remodelaciones-rapidas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-usar-un-taladro-inalambrico-para-mejorar-tu-hogar/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/errores-comunes-al-instalar-puertas-interiores-en-terrenos-inclinados/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-usar-un-taladro-inalambrico-para-oficinas-modernas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/errores-comunes-al-instalar-puertas-interiores-en-viviendas-modernas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-instalar-ventanas-corredizas-en-casa-sin-ayuda-profesional/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/como-alargar-la-vida-util-de-tu-taladro-a-bateria-en-zonas-con-poca-iluminacion/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-usar-un-taladro-inalambrico-para-optimizar-almacenamiento/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/errores-comunes-al-instalar-puertas-interiores-en-zonas-de-alta-humedad/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-usar-un-taladro-inalambrico-para-principiantes-en-bricolaje/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/errores-comunes-al-instalar-puertas-interiores-en-zonas-rurales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-instalar-ventanas-corredizas-en-casa-sin-hacer-mucho-polvo/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cuando-usar-pegamento-en-instalacion-de-pisos-para-hogares-con-adultos-mayores/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-usar-un-taladro-inalambrico-paso-a-paso-para-novatos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/errores-comunes-al-instalar-puertas-interiores-en-zonas-sismicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/como-alargar-la-vida-util-de-tu-taladro-a-bateria-para-alargar-la-bateria/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-usar-un-taladro-inalambrico-que-puedes-hacer-en-familia/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/errores-comunes-al-instalar-puertas-interiores-en-zonas-urbanas/",
+      "type": "post",
+      "expect": 301,
+      "target": "/puerta/errores-comunes-al-instalar-puertas-interiores/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/ventana/como-limpiar-ventanas-altas-de-forma-segura-con-herramientas-basicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-usar-un-taladro-inalambrico-que-puedes-vender-luego/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/errores-comunes-al-instalar-puertas-interiores-para-casas-de-playa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-usar-un-taladro-inalambrico-sin-experiencia-previa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/errores-comunes-al-instalar-puertas-interiores-para-casas-ecologicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-limpiar-ventanas-altas-de-forma-segura-de-forma-economica/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/como-alargar-la-vida-util-de-tu-taladro-a-bateria-para-evitar-accidentes/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-usar-un-taladro-inalambrico-sin-hacer-mucho-ruido/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/errores-comunes-al-instalar-puertas-interiores-para-casas-familiares/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cuando-usar-pegamento-en-instalacion-de-pisos-para-reducir-el-polvo-en-casa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-usar-un-taladro-inalambrico-sin-taladro-industrial/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/errores-comunes-al-instalar-puertas-interiores-para-viviendas-autosustentables/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-limpiar-ventanas-altas-de-forma-segura-en-casas-modernas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/como-usar-un-taladro-inalambrico-usando-herramientas-basicas/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/ideas-para-renovar-pisos-sin-levantar-el-existente-en-arequipa/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/como-alargar-la-vida-util-de-tu-taladro-a-bateria-para-principiantes/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/errores-comunes-en-bricolaje-casero-con-acabados-rusticos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/ideas-para-renovar-pisos-sin-levantar-el-existente-en-cusco/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-limpiar-ventanas-altas-de-forma-segura-en-climas-frios/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/errores-comunes-en-bricolaje-casero-con-materiales-reciclados/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/ideas-para-renovar-pisos-sin-levantar-el-existente-en-lima/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/errores-comunes-en-bricolaje-casero-con-resultados-profesionales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/ideas-para-renovar-pisos-sin-levantar-el-existente-en-barrios-residenciales/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/ventana/como-limpiar-ventanas-altas-de-forma-segura-en-departamentos-pequenos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/piso/cuando-usar-pegamento-en-instalacion-de-pisos-para-renovar-sin-retirar-el-piso-anterior/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/consejos/como-alargar-la-vida-util-de-tu-taladro-a-bateria-para-trabajos-ligeros/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/bricolaje/errores-comunes-en-bricolaje-casero-de-forma-economica/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/casa/ideas-para-renovar-pisos-sin-levantar-el-existente-en-casas-de-dos-pisos/",
+      "type": "post",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/author/construyefacil-net/",
+      "type": "author",
+      "expect": 301,
+      "target": "/sobre-nosotros/",
+      "action": "archive_redirect"
+    },
+    {
+      "path": "/tag/mejores-taladros/",
+      "type": "tag",
+      "expect": 301,
+      "target": "/category/mejor-marca/",
+      "action": "archive_redirect"
+    },
+    {
+      "path": "/category/blog/",
+      "type": "category",
+      "expect": 301,
+      "target": "/",
+      "action": "archive_redirect"
+    },
+    {
+      "path": "/category/casa/",
+      "type": "category",
+      "expect": 200,
+      "action": "keep_archive"
+    },
+    {
+      "path": "/category/consejos/",
+      "type": "category",
+      "expect": 200,
+      "action": "keep_archive"
+    },
+    {
+      "path": "/category/dewalt/",
+      "type": "category",
+      "expect": 200,
+      "action": "keep_archive"
+    },
+    {
+      "path": "/category/ventana/",
+      "type": "category",
+      "expect": 200,
+      "action": "keep_archive"
+    },
+    {
+      "path": "/category/mejor-marca/",
+      "type": "category",
+      "expect": 200,
+      "action": "keep_archive"
+    },
+    {
+      "path": "/category/bateria/",
+      "type": "category",
+      "expect": 200,
+      "action": "keep_archive"
+    },
+    {
+      "path": "/category/voltaje/",
+      "type": "category",
+      "expect": 200,
+      "action": "keep_archive"
+    }
+  ]
+}

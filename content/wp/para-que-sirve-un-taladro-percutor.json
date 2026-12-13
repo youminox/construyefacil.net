@@ -1,0 +1,126 @@
+{
+  "source": "wp",
+  "wpId": "790",
+  "wpAction": "change_url_301",
+  "oldPath": "/piso/cual-es-la-funcion-del-taladro-percutor/",
+  "mergedFrom": [
+    {
+      "oldPath": "/piso/que-se-puede-perforar-con-un-taladro-percutor/",
+      "title": "¿Qué Materiales se Pueden Perforar con un Taladro Percutor? - Guía Completa"
+    }
+  ],
+  "type": "informational",
+  "slug": "para-que-sirve-un-taladro-percutor",
+  "category": "consejos",
+  "path": "/consejos/para-que-sirve-un-taladro-percutor/",
+  "primaryKeyword": "para que sirve un taladro percutor",
+  "title": "Para Qué Sirve un Taladro Percutor: Usos, Materiales y Límites",
+  "seoTitle": "Para Qué Sirve un Taladro Percutor: Usos y Materiales",
+  "metaDescription": "Descubre para qué sirve un taladro percutor, cómo funciona su selector de impacto, qué materiales puedes perforar sin romperlos y cuándo usar rotomartillo.",
+  "quickAnswer": "Un taladro percutor sirve para perforar ladrillo, mampostería, piedra, mortero y concreto ligero combinando giro con pequeños golpes frontales rápidos. Además, al desactivar la percusión desde su selector, funciona como taladro convencional y atornillador para madera, metal, cerámica y plásticos. No sustituye a un rotomartillo SDS-Plus en hormigón armado grueso.",
+  "keyPoints": [
+    "Integra tres modos útiles mediante su collarín selector: atornillado con embrague, taladro puro y taladro con percusión.",
+    "La percusión solo se activa en materiales pétreos sólidos; debe apagarse en madera, acero, aluminio, vidrio y cerámica.",
+    "Diferencia mecánica frente al taladro atornillador clásico y al rotomartillo electroneumático SDS-Plus.",
+    "Tabla completa de materiales compatibles, tipo de broca requerida, modo adecuado y velocidad recomendada."
+  ],
+  "html": "<p>Si solo vas a tener una máquina eléctrica en casa o en el maletín de mantenimiento, el <strong>taladro percutor</strong> es la opción más polivalente. Su utilidad radica en un collarín selector que cambia en segundos el comportamiento del eje: gira suavemente con control de torque para meter tornillos, taladra en rotación pura metales y maderas, y suma miles de microgolpes axiales por minuto para abrir paso en paredes de ladrillo o mortero.</p>\n\n<h2 id=\"como-funciona-el-mecanismo-percutor\">Cómo Funciona un Taladro Percutor por Dentro</h2>\n\n<p>A diferencia de un taladro atornillador convencional —que únicamente gira—, el taladro percutor incorpora dos discos metálicos dentados detrás del portabrocas. Cuando colocas el selector en el icono del <strong>martillo</strong>, ambos discos entran en contacto y deslizan uno sobre los dientes del otro mientras el eje rota. Ese resalte transmite entre <strong>20,000 y 48,000 impactos por minuto (IPM)</strong> directamente hacia la punta de la broca, logrando fracturar el cemento y la piedra sin desgastar rápidamente la pastilla de carburo.</p>\n\n<p>Al desactivar el símbolo del martillo y elegir el icono de broca o tornillo, los discos se separan y la herramienta se comporta exactamente como un taladro convencional con embrague de par regulable y dos marchas mecánicas (velocidad baja de alto torque y velocidad alta para brocas finas). Eso es lo que le permite cubrir el 90% de las tareas de montaje, carpintería, herrería ligera y fijación doméstica con un único equipo.</p>\n\n<h2 id=\"que-materiales-se-pueden-perforar-con-taladro-percutor\">Qué Materiales se Pueden Perforar con un Taladro Percutor</h2>\n\n<p>Un error habitual al estrenar herramienta es dejar la percusión activada para todo. El impacto frontal pulveriza materiales minerales, pero astilla la madera, quema brocas de metal y parte baldosas al instante. Esta tabla detalla el ajuste exacto para cada superficie:</p>\n\n<table>\n<thead>\n<tr>\n<th>Material</th>\n<th>¿Activar Percusión?</th>\n<th>Tipo de Broca</th>\n<th>Velocidad / Marcha</th>\n<th>Observación Técnica</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Ladrillo macizo y mortero</td>\n<td>Sí (Martillo ON)</td>\n<td>Carburo de tungsteno (pared)</td>\n<td>Alta (Marcha 2, 1,500+ RPM)</td>\n<td>Avance rápido para taquetes de 5 a 10 mm</td>\n</tr>\n<tr>\n<td>Concreto / Hormigón ligero</td>\n<td>Sí (Martillo ON)</td>\n<td>Carburo de tungsteno afilada</td>\n<td>Alta (Marcha 2)</td>\n<td>Ideal hasta 8-10 mm; en viga armada cuesta más</td>\n</tr>\n<tr>\n<td>Ladrillo hueco / bloque ligero</td>\n<td>No (Solo rotación)</td>\n<td>Pared o multimaterial</td>\n<td>Media (sin golpear)</td>\n<td>La percusión rompe el tabique trasero del hueco</td>\n</tr>\n<tr>\n<td>Azulejo, gres y porcelánico</td>\n<td>No (Solo rotación)</td>\n<td>Punta de lanza o diamante</td>\n<td>Baja (400-600 RPM)</td>\n<td>Refrigerar con agua; activar percutor solo tras pasar el esmalte</td>\n</tr>\n<tr>\n<td>Madera blanda, dura y MDF</td>\n<td>No (Solo rotación)</td>\n<td>Tres puntas, pala o Forstner</td>\n<td>Alta en broca fina / baja en pala</td>\n<td>Usar marcha 1 para sierras copa grandes</td>\n</tr>\n<tr>\n<td>Acero, hierro y aluminio</td>\n<td>No (Solo rotación)</td>\n<td>HSS-G, cobalto (HSS-Co) o TiN</td>\n<td>Baja (400-800 RPM)</td>\n<td>Usar aceite de corte en acero para no destemplar el filo</td>\n</tr>\n<tr>\n<td>PVC, acrílico y plásticos</td>\n<td>No (Solo rotación)</td>\n<td>HSS estándar o escalonada</td>\n<td>Baja-media</td>\n<td>Evitar revoluciones altas para no derretir el plástico</td>\n</tr>\n</tbody>\n</table>\n\n<h2 id=\"aplicaciones-practicas-hogar-y-taller\">Aplicaciones Prácticas en Casa, Instalaciones y Obra</h2>\n\n<p>Con el accesorio adecuado y el modo correcto del collarín, un taladro percutor de calidad (cable de 650-850 W o batería brushless de 18V/20V) resuelve cinco bloques de trabajo habituales:</p>\n\n<ul>\n<li><strong>Fijaciones en paredes de carga y fachadas:</strong> colgar muebles altos de cocina, televisores articulados, termos, toldos, estanterías metálicas y barandillas mediante taquetes de 6, 8 o 10 mm.</li>\n<li><strong>Carpintería y montaje de muebles:</strong> avellanar tableros, abrir pasos de cables con sierra copa en tabiquería de yeso laminado (Pladur/Drywall) y atornillar tirafondos regulando el anillo de torque (posiciones 1 a 20) para no hundir la cabeza en la madera.</li>\n<li><strong>Metalistería ligera:</strong> perforar pletinas, ángulos de estantería, perfiles de aluminio o portones usando brocas HSS de cobalto en primera velocidad.</li>\n<li><strong>Mantenimiento de fontanería y electricidad:</strong> atravesar azulejos de baño con broca de diamante para fijar mamparas y accesorios sin fisurar la cerámica, o abrir pasos pequeños para tubo corrugado en tabiques de ladrillo.</li>\n<li><strong>Agitado y cepillado puntual:</strong> en primera marcha sirve para batir pequeñas cantidades de pintura o mortero cola ligero y pasar cepillos circulares de alambre para retirar óxido superficial.</li>\n</ul>\n\n<h2 id=\"diferencias-taladro-atornillador-percutor-y-rotomartillo\">Taladro Atornillador vs. Percutor vs. Rotomartillo: No los Confundas</h2>\n\n<p>Aunque por fuera se parecen, sus capacidades en obra son muy distintas y elegir mal el tipo de máquina provoca frustración o rotura de accesorios:</p>\n\n<h3 id=\"frente-al-taladro-atornillador-simple\">Frente al taladro atornillador sin percusión</h3>\n\n<p>El taladro atornillador básico carece de discos de impacto. Funciona perfecto en madera, pladur, aluminio y tornillería, pero se detiene por completo en cuanto intentas abrir un agujero en un muro de ladrillo o cemento: solo patina, calienta la punta de carburo y quema la broca sin avanzar.</p>\n\n<h3 id=\"frente-al-rotomartillo-sds-plus\">Frente al rotomartillo SDS-Plus</h3>\n\n<p>El rotomartillo utiliza un pistón electroneumático con fuerza medida en julios (2 a 3.5 J) y brocas SDS-Plus acanaladas. Si tienes que hacer 40 agujeros de 12 mm en una viga o losa de hormigón armado con grava dura, el taladro percutor convencional te obligará a empujar con fuerza y tardará minutos por agujero, mientras que un rotomartillo penetra casi sin presión en 10 segundos. Asimismo, el taladro percutor <strong>no sirve para cincelar ni picar azulejos</strong> porque no puede bloquear la rotación.</p>\n\n<h2 id=\"consejos-de-uso-y-seguridad-al-perforar\">Consejos de Uso y Seguridad Imprescindibles</h2>\n\n<p>Para lograr agujeros limpios, prolongar la vida del portabrocas y evitar accidentes con el par de giro de un taladro percutor, aplica estas pautas en cada sesión:</p>\n\n<ol>\n<li><strong>Inicia siempre sin percusión los primeros milímetros:</strong> apoyar la broca en rotación suave marca el centro exacto sobre pintura lisa, yeso o revoque sin que la punta baile y raye la pared. Después activa el modo martillo para penetrar el ladrillo u hormigón.</li>\n<li><strong>Sujeta bien la empuñadura lateral:</strong> en perforaciones con brocas superiores a 8 mm o sierras copa en madera, instala el mango auxiliar para controlar la máquina si la broca se engancha repentinamente en un nudo o piedra dura.</li>\n<li><strong>Verifica cables y tuberías ocultos:</strong> utiliza un detector de metales y tensión alterna antes de taladrar en vertical u horizontal respecto a enchufes, llaves de corte o radiadores.</li>\n<li><strong>Ajusta bien el portabrocas:</strong> en mandriles automáticos sin llave, gira el collar hasta escuchar los clics de bloqueo (trinquete) para que la broca no resbale ni marque el vástago al golpear contra el cemento.</li>\n<li><strong>Regula el embrague al atornillar:</strong> nunca dejes el collarín en el icono de broca o martillo cuando metas tornillos en melamina o madera blanda; empieza en un nivel medio del selector numérico para evitar trasroscar cabezas.</li>\n<li><strong>Protección personal:</strong> lleva gafas de seguridad en todo momento, mascarilla FFP2 al perforar paredes y techos (evita inhalar polvo de sílice y yeso) y retira pulseras o mangas sueltas que puedan atraparse en el eje giratorio.</li>\n</ol>",
+  "toc": [
+    {
+      "id": "como-funciona-el-mecanismo-percutor",
+      "text": "Cómo Funciona un Taladro Percutor por Dentro"
+    },
+    {
+      "id": "que-materiales-se-pueden-perforar-con-taladro-percutor",
+      "text": "Qué Materiales se Pueden Perforar con un Taladro Percutor"
+    },
+    {
+      "id": "aplicaciones-practicas-hogar-y-taller",
+      "text": "Aplicaciones Prácticas en Casa, Instalaciones y Obra"
+    },
+    {
+      "id": "diferencias-taladro-atornillador-percutor-y-rotomartillo",
+      "text": "Taladro Atornillador vs. Percutor vs. Rotomartillo: No los Confundas"
+    },
+    {
+      "id": "consejos-de-uso-y-seguridad-al-perforar",
+      "text": "Consejos de Uso y Seguridad Imprescindibles"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bosch GSB 18V-55 / GSB 18V-50 Brushless Taladro Percutor",
+      "query": "Bosch GSB 18V-55 GSB 18V-50 taladro percutor brushless",
+      "badge": "Todoterreno profesional",
+      "specs": {
+        "Voltaje": "18V Profesional",
+        "Torque máximo": "55 Nm",
+        "Mandril": "13 mm metálico Roehm",
+        "Motor": "Sin escobillas (Brushless)"
+      },
+      "idealFor": "Uso doméstico avanzado, carpintería y montaje en ladrillo, madera y acero",
+      "pros": [
+        "Portabrocas metálico robusto que sujeta firmemente brocas de mampostería y metal",
+        "Tamaño muy manejable con excelente relación potencia-autonomía"
+      ],
+      "cons": [
+        "Para perforaciones continuas de más de 10 mm en hormigón armado conviene pasar a SDS-Plus"
+      ],
+      "summary": "Uno de los taladros percutores inalámbricos más fiables y equilibrados para cubrir todo tipo de materiales en casa."
+    },
+    {
+      "name": "Bosch Professional CYL-9 MultiConstruction Juego de Brocas",
+      "query": "Bosch CYL-9 MultiConstruction juego brocas multimaterial",
+      "badge": "Multimaterial",
+      "specs": {
+        "Compatibilidad": "Azulejo, ladrillo, hormigón ligero, madera y metal",
+        "Punta": "Carburo afilado con diamante",
+        "Diámetros habituales": "4, 5, 6, 8, 10 mm",
+        "Encastre": "Cilíndrico estándar"
+      },
+      "idealFor": "Atraviesa cerámica y ladrillo con la misma broca sin cambiar de accesorio",
+      "pros": [
+        "Evita que el azulejo se raje al perforar en modo solo rotación",
+        "Centrado muy preciso en superficies lisas sin patinar"
+      ],
+      "cons": [
+        "En hormigón estructural muy duro dura menos que una broca exclusiva CYL-5 o SDS-Plus"
+      ],
+      "summary": "El juego de brocas más práctico para aprovechar la versatilidad del taladro percutor en múltiples materiales."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Para qué sirve el dibujo de un martillo en el taladro percutor?",
+      "a": "Activa el mecanismo de percusión axial para que la broca golpee hacia delante mientras gira. Debes seleccionarlo únicamente al perforar ladrillo, bloque sólido, piedra o concreto ligero, y apagarlo siempre en madera, metal o azulejos."
+    },
+    {
+      "q": "¿Se puede usar un taladro percutor para atornillar sin dañar los tornillos?",
+      "a": "Sí, colocando el selector en el icono del tornillo para desactivar la percusión y ajustando el collarín numérico del embrague de par. Empieza en un número bajo (5 a 8) en primera velocidad para que el mandril patine antes de pasar de rosca el tornillo."
+    },
+    {
+      "q": "¿Qué no puede hacer un taladro percutor frente a un rotomartillo?",
+      "a": "No puede cincelar ni picar azulejos porque carece de modo martillo sin giro, y sufre en perforaciones mayores de 10 mm sobre vigas o losas de hormigón armado curado, donde la percusión mecánica por discos resulta insuficiente frente a un pistón neumático."
+    },
+    {
+      "q": "¿Cuántos vatios o voltios necesita un buen taladro percutor para casa?",
+      "a": "Si lo compras con cable, busca al menos 650 a 800 W con dos velocidades mecánicas y control electrónico en el gatillo. Si prefieres inalámbrico, elige plataformas de 18V o 20V MAX sin escobillas con un par mínimo de 50 Nm."
+    }
+  ],
+  "image": {
+    "src": "/img/wp/para-que-sirve-un-taladro-percutor.webp",
+    "alt": "Todo Sobre el Taladro Percutor: Función y Aplicaciones",
+    "width": 1200,
+    "height": 675
+  },
+  "wpThumbUrl": "https://construyefacil.net/wp-content/uploads/2024/05/¿Cual-es-la-funcion-del-taladro-percutor.jpg",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-12",
+  "datePublished": "2024-05-28",
+  "dateModified": "2026-12-12",
+  "words": 1090,
+  "needsBoost": false,
+  "gscClicks": 0,
+  "gscImpressions": 0,
+  "status": "published"
+}

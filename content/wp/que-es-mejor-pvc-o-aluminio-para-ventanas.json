@@ -1,0 +1,186 @@
+{
+  "source": "wp",
+  "wpId": "798",
+  "wpAction": "keep_and_boost",
+  "oldPath": "/ventana/que-es-mejor-pvc-o-aluminio-para-ventanas/",
+  "mergedFrom": [
+    {
+      "oldPath": "/ventana/que-dura-mas-ventana-pvc-o-aluminio/",
+      "title": "Comparativa Definitiva: ¿Qué dura más, ventana de PVC o aluminio?"
+    },
+    {
+      "oldPath": "/ventana/que-es-mejor-para-una-ventana-pvc-o-aluminio/",
+      "title": "¿PVC o Aluminio?: Descubre Qué Material es Mejor para Tus Ventanas"
+    },
+    {
+      "oldPath": "/ventana/que-dura-mas-el-aluminio-o-pvc/",
+      "title": "¿Qué Dura Más, el Aluminio o PVC? - Análisis de Durabilidad"
+    },
+    {
+      "oldPath": "/ventana/como-saber-si-es-ventana-de-aluminio-o-pvc/",
+      "title": "¿Cómo Saber si es Ventana de Aluminio o PVC? Guía Completa para Identificarlas"
+    },
+    {
+      "oldPath": "/ventana/que-es-mas-caro-ventanas-de-pvc-o-aluminio/",
+      "title": "Comparativa: ¿Qué es más caro, ventanas de PVC o aluminio?"
+    },
+    {
+      "oldPath": "/ventana/que-es-mas-sostenible-el-aluminio-o-el-pvc/",
+      "title": "¿Qué es más sostenible: El Aluminio o el PVC? - Comparativa Completa"
+    }
+  ],
+  "type": "transactional",
+  "slug": "que-es-mejor-pvc-o-aluminio-para-ventanas",
+  "category": "ventana",
+  "path": "/ventana/que-es-mejor-pvc-o-aluminio-para-ventanas/",
+  "primaryKeyword": "que es mejor pvc o aluminio para ventanas",
+  "title": "Qué es mejor para ventanas: PVC o aluminio con rotura de puente térmico",
+  "seoTitle": "Qué es mejor para ventanas: comparativa PVC vs aluminio",
+  "metaDescription": "Comparativa técnica de ventanas de PVC o aluminio con RPT: aislamiento térmico Uw, durabilidad, cómo identificar el material, precio y sostenibilidad.",
+  "quickAnswer": "El PVC multicámara de 70–82 mm es mejor para maximizar el aislamiento térmico y acústico con menor precio (un 15–25 % más barato que el aluminio equivalente). El aluminio con Rotura de Puente Térmico (RPT ≥ 24 mm) supera al PVC en rigidez estructural para grandes ventanales, perfiles minimalistas y estabilidad cromática bajo radiación solar extrema.",
+  "keyPoints": [
+    "El PVC es un polímero no conductor (λ ≈ 0,17 W/m·K), mientras que el aluminio sin RPT conduce el calor (λ ≈ 160 W/m·K) y genera condensación.",
+    "A igualdad de prestación térmica (Uw ≤ 1,1 W/m²K), una ventana de aluminio con RPT cuesta entre un 15 % y un 30 % más que una de PVC.",
+    "Puedes identificar si una ventana existente es de PVC o aluminio revisando las uniones en inglete: soldadas por termofusión en PVC y con corte limpio o escuadras en aluminio.",
+    "La vida útil supera los 40 años en PVC Clase S y los 50 años en aluminio anodizado, mientras la sostenibilidad depende tanto del reciclado como del ahorro energético en uso."
+  ],
+  "html": "<article>\n<h2 id=\"aislamiento-termico-y-acustico-pvc-vs-aluminio\">Aislamiento térmico y acústico: PVC multicámara vs aluminio con RPT</h2>\n<p>La diferencia técnica decisiva al valorar <strong>qué es mejor para una ventana, PVC o aluminio</strong>, reside en la conductividad térmica del marco. El policloruro de vinilo (PVC) es un aislante natural con conductividad de 0,17 W/m·K: al fabricarse en perfiles de 70 a 82 mm con 5 a 7 cámaras de aire internas y refuerzo de acero galvanizado interior, alcanza valores de transmitancia del marco <strong>Uf entre 0,95 y 1,2 W/m²K</strong> sin necesidad de artificios.</p>\n<p>El aluminio, en cambio, es un metal altamente conductor (λ ≈ 160 W/m·K). Las ventanas de aluminio frío antiguas transmiten el frío exterior directamente hacia la cara interior y provocan goteo por condensación. Para competir con el PVC, el aluminio moderno incorpora <strong>Rotura de Puente Térmico (RPT)</strong>: dos semiperfiles metálicos unidos mecánicamente mediante varillas de poliamida PA66 reforzada con fibra de vidrio de 20 a 34 mm. Con RPT amplia y doble o triple junta EPDM, el aluminio alcanza prestaciones térmicas notables, aunque con un precio más elevado.</p>\n<p>En aislamiento acústico, ambos materiales dependen principalmente del vidrio (doble o laminado acústico 44.1/16/6 con gas argón) y de las juntas perimetrales. No obstante, las esquinas soldadas por termofusión del PVC reducen las microfugas de aire frente a un aluminio mal ensamblado, logrando atenuaciones de hasta 42–45 dB con acristalamiento adecuado.</p>\n\n<h2 id=\"comparativa-tecnica-pvc-frente-a-aluminio\">Comparativa técnica: PVC frente a aluminio frío y aluminio RPT</h2>\n<p>La tabla resume los parámetros reales de rendimiento para comparar perfiles comerciales equivalentes con doble vidrio bajo emisivo (4/16/4 argón):</p>\n<table>\n<thead>\n<tr>\n<th>Parámetro técnico</th>\n<th>PVC multicámara (70–82 mm)</th>\n<th>Aluminio sin RPT (frío)</th>\n<th>Aluminio con RPT (≥ 24 mm)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Transmitancia del marco (Uf)</td>\n<td>0,95 – 1,20 W/m²K</td>\n<td>5,0 – 5,8 W/m²K</td>\n<td>1,30 – 1,80 W/m²K</td>\n</tr>\n<tr>\n<td>Transmitancia ventana completa (Uw)</td>\n<td>0,85 – 1,10 W/m²K</td>\n<td>2,60 – 3,40 W/m²K</td>\n<td>1,15 – 1,45 W/m²K</td>\n</tr>\n<tr>\n<td>Riesgo de condensación en marco</td>\n<td>Muy bajo</td>\n<td>Muy alto en invierno</td>\n<td>Bajo (controlado por poliamida)</td>\n</tr>\n<tr>\n<td>Resistencia estructural y grandes luces</td>\n<td>Media (requiere refuerzo acero)</td>\n<td>Alta</td>\n<td>Muy alta (hojas &gt; 2,40 m)</td>\n</tr>\n<tr>\n<td>Vida útil media estimada</td>\n<td>40 – 50 años (perfil Clase S)</td>\n<td>45 – 55 años</td>\n<td>50 – 60 años (lacado Qualicoat)</td>\n</tr>\n<tr>\n<td>Precio relativo instalado</td>\n<td>Base (1,0×)</td>\n<td>0,80× – 0,95×</td>\n<td>1,20× – 1,35×</td>\n</tr>\n</tbody>\n</table>\n\n<h2 id=\"que-dura-mas-una-ventana-de-pvc-o-de-aluminio\">Qué dura más, una ventana de PVC o de aluminio, y cuánto cuesta cada una</h2>\n<p>Cuando se pregunta <strong>qué dura más, el aluminio o PVC</strong>, la respuesta depende del clima y de la clase de fabricación. Un aluminio anodizado o con lacado certificado Qualicoat Seaside resiste entre 50 y 60 años sin deformarse, incluso con hojas de gran tamaño pintadas en gris antracita o negro expuestas al sol del sur. Su punto débil aparece en primera línea de mar si el lacado sufre arañazos profundos y empieza la corrosión filiforme por salinidad.</p>\n<p>Por su parte, el PVC de calidad formulado para clima severo (<strong>Clasificación S según UNE-EN 12608</strong> y espesor de pared exterior Clase A ≥ 2,8 mm) supera los 40–50 años sin amarillear ni pudrirse y ofrece inmunidad total frente al salitre marino. Solo los perfiles de PVC antiguos de baja estabilización UV o acabados oscuros sin láminas reflectantes acaban perdiendo tono o dilatándose en exceso bajo veranos extremos.</p>\n<h3 id=\"comparativa-de-precio-y-retorno-energetico\">Comparativa de precio, herrajes y retorno energético</h3>\n<p>Respecto a <strong>qué es más caro, las ventanas de PVC o aluminio</strong>: en formato estándar oscilobatiente de dos hojas (120 × 120 cm) con vidrio bajo emisivo 4/16/4 argón, el aluminio sin RPT suele ser el más barato, pero resulta desaconsejable en viviendas climatizadas por sus pérdidas térmicas. Frente al aluminio con RPT de prestaciones térmicas comparables, el PVC resulta entre un <strong>15 % y un 30 % más económico</strong>, permitiendo amortizar el cambio de carpintería entre 5 y 8 años gracias al ahorro en calefacción y aire acondicionado.</p>\n<p>En cuanto a los herrajes de cierre, ambos sistemas emplean mayoritariamente canal europeo con puntos de cierre tipo champiñón antirrobo y apertura oscilobatiente que permite microventilación de 10 mm. La diferencia clave está en los refuerzos: el PVC debe incorporar acero galvanizado cerrado de al menos 1,5 mm de espesor en hojas altas o balconeras para soportar vidrios triples de más de 30 kg/m² sin descuadrarse, mientras que la propia extrusión tubular de aluminio soporta pesos mayores con menor sección vista de marco.</p>\n\n<h2 id=\"como-saber-si-una-ventana-es-de-aluminio-o-de-pvc\">Cómo saber si una ventana instalada es de aluminio o de PVC</h2>\n<p>Si estás reformando una vivienda y necesitas identificar el material existente antes de sustituir juntas, herrajes o persianas, realiza cuatro comprobaciones visuales y táctiles rápidas:</p>\n<ul>\n<li><strong>Observa las esquinas de la hoja a 45°:</strong> En el PVC, las cuatro esquinas del marco están fundidas mediante termosoldadura, mostrando un cordón continuo (liso o ligeramente rebajado) sin junta abierta. En el aluminio, el corte a inglete deja una línea de unión mecánica nítida ensamblada con escuadras internas.</li>\n<li><strong>Toca el perfil en un día frío o soleado:</strong> El aluminio transmite de inmediato la temperatura (se nota helado al tacto en invierno o muy caliente al sol); el PVC se mantiene a temperatura templada casi neutra.</li>\n<li><strong>Revisa el canal de herrajes o los orificios de drenaje:</strong> Al abrir la hoja, el fresado del canal europeo o los desagües inferiores muestran el espesor y color de la masa interna del perfil (blanco/gris continuo en PVC o brillo metálico plateado en el corte del aluminio).</li>\n<li><strong>Prueba acústica de golpeo suave:</strong> Al golpear ligeramente con los nudillos, el aluminio emite un sonido metálico seco y agudo, mientras que el PVC suena más sordo y amortiguado.</li>\n</ul>\n\n<h2 id=\"sostenibilidad-y-criterios-practicos-de-eleccion-e-instalacion\">Sostenibilidad y criterios prácticos de elección e instalación</h2>\n<p>Al evaluar <strong>qué es más sostenible, el aluminio o el PVC</strong>, conviene analizar el ciclo completo. El aluminio es 100 % reciclable infinitas veces sin perder propiedades mecánicas y su fundición secundaria consume apenas el 5 % de la energía del aluminio primario, aunque la extracción inicial de bauxita es muy intensiva en electricidad. El PVC moderno libre de plomo (estabilizado con calcio-zinc) admite hasta 7 u 8 ciclos de reciclado mecánico de sus recortes y aporta el mayor ahorro de CO₂ operativo durante 40 años al reducir la demanda de climatización del edificio.</p>\n<h3 id=\"consejos-de-instalacion-y-seguridad-en-obra\">Consejos de instalación y mantenimiento para evitar puentes térmicos</h3>\n<p>Ni el mejor perfil de PVC ni el aluminio más caro funcionan si el montaje falla. Exige que el premarco quede perfectamente aplomado con nivel láser, sellado perimetralmente con espuma de poliuretano de baja expansión y cinta expansiva o sellador neutro exterior (nunca silicona acética sobre aluminio o PVC porque ataca el lacado y las juntas). Revisa anualmente las gomas EPDM aplicando un poco de spray de silicona para evitar que se resequen y lubrica las cremonas y compases oscilobatientes con aceite ligero sin resina.</p>\n</article>",
+  "toc": [
+    {
+      "id": "aislamiento-termico-y-acustico-pvc-vs-aluminio",
+      "text": "Aislamiento térmico y acústico: PVC multicámara vs aluminio con RPT"
+    },
+    {
+      "id": "comparativa-tecnica-pvc-frente-a-aluminio",
+      "text": "Comparativa técnica: PVC frente a aluminio frío y aluminio RPT"
+    },
+    {
+      "id": "que-dura-mas-una-ventana-de-pvc-o-de-aluminio",
+      "text": "Qué dura más, una ventana de PVC o de aluminio, y cuánto cuesta cada una"
+    },
+    {
+      "id": "como-saber-si-una-ventana-es-de-aluminio-o-de-pvc",
+      "text": "Cómo saber si una ventana instalada es de aluminio o de PVC"
+    },
+    {
+      "id": "sostenibilidad-y-criterios-practicos-de-eleccion-e-instalacion",
+      "text": "Sostenibilidad y criterios prácticos de elección e instalación"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bosch Home and Garden PTD 1 Detector Térmico y de Puentes de Condensación",
+      "query": "Bosch PTD 1 detector termico puentes termicos ventanas",
+      "badge": "Diagnóstico térmico",
+      "specs": {
+        "Rango medición": "-20 °C a +200 °C",
+        "Sensores": "Temperatura superficial, ambiente y humedad relativa",
+        "Modos": "Puentes térmicos y riesgo de moho",
+        "Alimentación": "2x pilas AA 1,5V"
+      },
+      "idealFor": "Detectar fugas de frío en ventanas antiguas de aluminio sin RPT y juntas defectuosas",
+      "pros": [
+        "Señala mediante LED tricolor dónde hay puente térmico o riesgo real de condensación",
+        "Permite medir pérdidas alrededor de marcos y cajas de persiana antes de cambiar ventanas"
+      ],
+      "cons": [
+        "No genera imagen térmica de alta resolución como una cámara FLIR profesional"
+      ],
+      "summary": "Instrumento rápido para auditar si tus ventanas actuales pierden calor por el marco o el sellado."
+    },
+    {
+      "name": "Huepar 901CG Nivel Láser Autonivelante Verde 360°",
+      "query": "Huepar 901CG nivel laser verde 360 autonivelante",
+      "badge": "Montaje a plomo",
+      "specs": {
+        "Diodo láser": "Verde 510–520 nm alta visibilidad",
+        "Precisión": "±3 mm a 10 m",
+        "Alcance": "40 m (hasta 50 m con receptor)",
+        "Protección": "IP54 contra polvo y salpicaduras"
+      },
+      "idealFor": "Aplomar premarcos de PVC o aluminio y alinear varias ventanas en una misma fachada",
+      "pros": [
+        "Proyecta línea horizontal completa de 360° y vertical para escuadrar huecos",
+        "Incluye soporte magnético giratorio y función de bloqueo de péndulo"
+      ],
+      "cons": [
+        "En fachada soleada a mediodía requiere receptor láser adicional"
+      ],
+      "summary": "Asegura que el marco quede totalmente nivelado para que los herrajes oscilobatientes no rocen."
+    },
+    {
+      "name": "Wolfcraft MG 600 Pistola de Cartuchos Profesional + SikaHyflex Sellador Neutro",
+      "query": "Wolfcraft MG 600 pistola silicona profesional sellador ventanas",
+      "badge": "Sellado exterior",
+      "specs": {
+        "Presión de empuje": "280 kg",
+        "Compatibilidad": "Cartuchos estándar 310 ml (silicona neutra / PU)",
+        "Mecanismo": "Función antigoteo automática",
+        "Cuerpo": "Carcasa ergonómica giratoria 360°"
+      },
+      "idealFor": "Aplicar cordones continuos de silicona neutra o polímero MS en perímetros de PVC y aluminio",
+      "pros": [
+        "Multiplica la fuerza de empuje para extruir selladores densos sin fatiga",
+        "El giro de 360° facilita sellar esquinas altas y alféizares estrechos"
+      ],
+      "cons": [
+        "El sellador de polímero MS o silicona neutra se adquiere aparte según el color del perfil"
+      ],
+      "summary": "Herramienta clave para sellar encuentros de carpintería sin filtraciones de agua ni aire."
+    },
+    {
+      "name": "tesamoll Perfil P Burlete Autoadhesivo de Caucho EPDM (6 m × 9 mm)",
+      "query": "tesamoll perfil P burlete caucho EPDM ventanas",
+      "badge": "Mejora inmediata",
+      "specs": {
+        "Material": "Caucho EPDM celular resistente a UV y ozono",
+        "Holgura sellable": "De 2 a 5 mm",
+        "Durabilidad": "Hasta 8 años",
+        "Longitud": "Rollo de 6 metros (color blanco o marrón)"
+      },
+      "idealFor": "Mejorar la estanqueidad de ventanas de aluminio o madera antiguas con corrientes de aire",
+      "pros": [
+        "Instalación en minutos sin desmontar la hoja",
+        "Reduce infiltraciones de aire, polvo y ruido exterior de forma económica"
+      ],
+      "cons": [
+        "No corrige el puente térmico del metal en perfiles de aluminio frío ni sustituye una ventana nueva"
+      ],
+      "summary": "Solución económica de refuerzo mientras planificas la renovación a PVC o aluminio con RPT."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Qué material aísla mejor del ruido de la calle: PVC o aluminio?",
+      "a": "El PVC multicámara con esquinas termosoldadas suele lograr mejor hermeticidad al aire que un aluminio básico, aunque el factor que aporta el 70 % del aislamiento acústico es elegir un vidrio laminado acústico asimétrico con cámara de gas argón y junta triple EPDM."
+    },
+    {
+      "q": "¿Las ventanas de PVC se deforman o amarillean con el sol?",
+      "a": "Los perfiles actuales certificados con clase climática S (climas severos) incorporan dióxido de titanio y estabilizadores UV de calcio-zinc que evitan el amarilleamiento durante décadas. En colores oscuros muy expuestos al sol, los buenos fabricantes utilizan folios reflectantes térmicos y refuerzos de acero internos."
+    },
+    {
+      "q": "¿Cuándo es obligatorio elegir aluminio con RPT en lugar de PVC?",
+      "a": "El aluminio con rotura de puente térmico resulta preferible en ventanales de suelo a techo, correderas elevables de gran peso o cuando la comunidad de propietarios exige perfiles muy estrechos y acabados metálicos anodizados idénticos a la fachada."
+    },
+    {
+      "q": "¿Cuánto cuesta cambiar una ventana estándar a PVC frente a aluminio con RPT?",
+      "a": "Para una ventana oscilobatiente de dos hojas de 120 × 120 cm con vidrio bajo emisivo e instalación incluida, el PVC suele situarse entre 450 y 680 euros, mientras que una prestación térmica equivalente en aluminio con RPT parte de 600 a 900 euros según gama y color."
+    }
+  ],
+  "image": {
+    "src": "/img/wp/que-es-mejor-pvc-o-aluminio-para-ventanas.webp",
+    "alt": "¿PVC o Aluminio para Ventanas? - Guía Completa de Comparación",
+    "width": 1200,
+    "height": 675
+  },
+  "wpThumbUrl": "https://construyefacil.net/wp-content/uploads/2024/05/¿Que-es-mejor-PVC-o-aluminio-para-ventanas.jpg",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-12",
+  "datePublished": "2024-05-28",
+  "dateModified": "2026-12-12",
+  "words": 1140,
+  "needsBoost": false,
+  "gscClicks": 0,
+  "gscImpressions": 0,
+  "status": "published"
+}

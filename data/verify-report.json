@@ -1,0 +1,22 @@
+{
+  "summary": {
+    "checkedAt": "2026-12-13T00:46:30.104Z",
+    "base": "http://localhost:3124",
+    "totalChecked": 1059,
+    "ok200": 95,
+    "ok301": 195,
+    "ok410": 769,
+    "failed": 0,
+    "adsOk": true,
+    "sitemapUrls": 484,
+    "missingFromSitemap": 0,
+    "vaultLeakedInSitemap": 0,
+    "badStatusInSitemap": 0,
+    "vaultNoindexChecked": 5,
+    "vaultNoindexFailed": 0
+  },
+  "failed": [],
+  "missingFromSitemap": [],
+  "vaultLeakedInSitemap": [],
+  "badStatusInSitemap": []
+}

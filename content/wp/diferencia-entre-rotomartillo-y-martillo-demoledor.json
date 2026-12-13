@@ -1,0 +1,120 @@
+{
+  "source": "wp",
+  "wpId": "844",
+  "wpAction": "change_url_301",
+  "oldPath": "/piso/que-diferencia-hay-entre-un-rotomartillo-y-un-demoledor/",
+  "mergedFrom": [],
+  "type": "informational",
+  "slug": "diferencia-entre-rotomartillo-y-martillo-demoledor",
+  "category": "rotomartillos",
+  "path": "/rotomartillos/diferencia-entre-rotomartillo-y-martillo-demoledor/",
+  "primaryKeyword": "diferencia entre rotomartillo y martillo demoledor",
+  "title": "Diferencia entre Rotomartillo y Martillo Demoledor: Guía Técnica",
+  "seoTitle": "Rotomartillo vs. Martillo Demoledor: Diferencias Clave",
+  "metaDescription": "Conoce la diferencia entre rotomartillo y martillo demoledor: rotación vs. impacto puro, julios, encastres SDS-Plus o SDS-Max y cuándo usar cada equipo.",
+  "quickAnswer": "La diferencia principal está en el movimiento y la energía de impacto: un rotomartillo combina rotación y golpe neumático (1,8 a 10 julios con encastre SDS-Plus o SDS-Max) para perforar hormigón y cincelar azulejos; un martillo demoledor únicamente golpea sin girar (10 a 65 julios con SDS-Max o hexagonal) para romper losas, muros y cimentaciones.",
+  "keyPoints": [
+    "El rotomartillo perfora con brocas (rotación + percusión) y admite cincelado ligero en modelos de 3 modos.",
+    "El martillo demoledor no tiene giro: transforma toda su potencia en golpes axiales para fracturar concreto y asfalto.",
+    "La capacidad real se mide en julios (J) de energía por impacto y diámetro de encastre (SDS-Plus, SDS-Max o Hex 28/30 mm).",
+    "Usar un rotomartillo SDS-Plus para demoler una losa gruesa destruye los retenes y bielas internas en pocas horas."
+  ],
+  "html": "<p>Confundir un rotomartillo con un martillo demoledor es una de las causas más frecuentes de averías prematuras y pérdidas de tiempo en obra. Aunque ambos utilizan un pistón electroneumático para generar impactos sobre el hormigón, su mecánica interna, sus encastres y su función constructiva responden a necesidades totalmente distintas.</p>\n\n<h2 id=\"que-es-un-rotomartillo-y-como-funciona\">Qué es un rotomartillo y cómo funciona su mecanismo</h2>\n<p>El rotomartillo (también llamado martillo perforador) es una herramienta diseñada principalmente para <strong>abrir orificios en concreto, piedra y mampostería</strong> mediante brocas helicoidales. Su motor acciona simultáneamente un tren de engranajes que hace girar la broca y un pistón neumático que impulsa un golpeador contra el extremo del vástago.</p>\n<p>La mayoría de modelos profesionales incorporan un selector de tres modos:</p>\n<ul>\n<li><strong>Solo rotación:</strong> desactiva el martilleo para perforar madera, metal o cerámica sin fracturarla (usando adaptador o cabezal intercambiable).</li>\n<li><strong>Rotación con percusión (roto-percusión):</strong> modo principal para taladrar hormigón con brocas de carburo de tungsteno de 5 a 28 mm (SDS-Plus) o hasta 52 mm (SDS-Max).</li>\n<li><strong>Solo percusión (cincelado ligero):</strong> bloquea el giro para picar baldosas, levantar revoques o abrir rozas pequeñas en ladrillo con cinceles planos o punteados.</li>\n</ul>\n\n<h2 id=\"que-es-un-martillo-demoledor-y-para-que-sirve\">Qué es un martillo demoledor y para qué sirve</h2>\n<p>El martillo demoledor (o martillo picador / rompedor) elimina por completo el mecanismo de rotación. Toda la potencia de su motor eléctrico —habitualmente entre 1.100 W y 2.200 W— se concentra en mover una biela y un cilindro de mayor diámetro que generan impactos lineales de alta energía.</p>\n<p>Por ese motivo <strong>un martillo demoledor nunca acepta brocas ni puede perforar agujeros cilíndricos</strong>. Trabaja exclusivamente con punteros cónicos, cinceles planos, palas anchas o pisones compactadores. Su peso y su fuerza de impacto (de 8 a más de 65 julios) aprovechan la propia gravedad cuando se trabaja en suelo, o la masa frontal cuando se demuelen muros de mampostería y vigas.</p>\n\n<h2 id=\"comparativa-tecnica-rotomartillo-vs-demoledor\">Comparativa técnica: rotomartillo vs. martillo demoledor</h2>\n<p>La siguiente tabla reúne los parámetros reales que diferencian a un taladro percutor estándar, los dos formatos de rotomartillo y los martillos demoledores de obra:</p>\n\n<table>\n<thead>\n<tr>\n<th>Equipo</th>\n<th>Acción mecánica</th>\n<th>Energía de impacto</th>\n<th>Encastre habitual</th>\n<th>Peso aprox.</th>\n<th>Uso óptimo en obra</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Taladro percutor clásico</td>\n<td>Rotación + vibración por carraca</td>\n<td>&lt; 0,5 Julios (sin pistón)</td>\n<td>Mandril 13 mm</td>\n<td>1,8 – 2,5 kg</td>\n<td>Ladrillo, mortero blando y cemento puntual</td>\n</tr>\n<tr>\n<td>Rotomartillo SDS-Plus</td>\n<td>Rotación + golpe neumático</td>\n<td>1,8 – 3,5 Julios</td>\n<td>SDS-Plus (10 mm)</td>\n<td>2,5 – 4,2 kg</td>\n<td>Anclajes 5–26 mm y picado ligero de azulejo</td>\n</tr>\n<tr>\n<td>Rotomartillo combinado SDS-Max</td>\n<td>Rotación + golpe neumático</td>\n<td>6,0 – 19 Julios</td>\n<td>SDS-Max (18 mm)</td>\n<td>5,5 – 11 kg</td>\n<td>Pasamuros 20–52 mm, coronas y cincelado medio</td>\n</tr>\n<tr>\n<td>Martillo demoledor medio</td>\n<td>Solo percusión (sin giro)</td>\n<td>8,0 – 25 Julios</td>\n<td>SDS-Max / Hex 17 mm</td>\n<td>5,0 – 11 kg</td>\n<td>Levantado de suelos, rozas profundas y muros</td>\n</tr>\n<tr>\n<td>Demoledor pesado de piso</td>\n<td>Solo percusión vertical</td>\n<td>30 – 68 Julios</td>\n<td>Hexagonal 28 / 30 mm</td>\n<td>15 – 32 kg</td>\n<td>Romper losas armadas, aceras y cimentaciones</td>\n</tr>\n</tbody>\n</table>\n\n<h2 id=\"diferencias-en-encastres-julios-y-accesorios\">Diferencias clave en encastres, julios y accesorios</h2>\n\n<h3 id=\"sistemas-de-anclaje-sds-plus-sds-max-y-hexagonal\">Sistemas de anclaje: SDS-Plus, SDS-Max y Hexagonal</h3>\n<p>El vástago determina cuánta energía mecánica soporta el accesorio sin deformarse ni quedar atrapado en el portaútiles:</p>\n<ul>\n<li><strong>SDS-Plus (10 mm de diámetro):</strong> pensado para rotomartillos ligeros de 2 a 4 kg. Permite cambiar brocas con una mano y ofrece cierto juego longitudinal para recibir el golpe del pistón.</li>\n<li><strong>SDS-Max (18 mm de diámetro):</strong> presente tanto en rotomartillos combinados pesados como en demoledores de pared de 5 a 11 kg. Transmite golpes de hasta 25 julios sin partir el vástago.</li>\n<li><strong>Hexagonal de 28 o 30 mm (Hex):</strong> reservado para martillos demoledores verticales de piso (16 a 30 kg), donde el bloque de sujeción con pasador soporta más de 40 julios por impacto.</li>\n</ul>\n\n<h3 id=\"como-interpretar-los-julios-y-el-numero-de-golpes\">Cómo interpretar los julios y los golpes por minuto</h3>\n<p>Dos máquinas pueden consumir 1.200 W en la etiqueta y rendir distinto. Un rotomartillo SDS-Plus prioriza mayor frecuencia de golpes suaves (4.000 a 5.000 golpes por minuto de 2,5 J) para pulverizar el hormigón delante de la broca sin astillar en exceso la cara trasera del muro. Un demoledor aplica menos golpes por minuto (1.000 a 2.800 IPM) pero con 15 a 60 J de masa de impacto para propagar grietas profundas en la estructura.</p>\n\n<h2 id=\"cuando-elegir-cada-herramienta-en-obra\">Cuándo elegir rotomartillo y cuándo martillo demoledor</h2>\n<p>Antes de comprar o alquilar, ajusta la máquina a la geometría del trabajo:</p>\n<ul>\n<li><strong>Elige un rotomartillo SDS-Plus (2–3 J) si:</strong> necesitas instalar varillas roscadas, tacos químicos, canalizaciones eléctricas o fijar perfiles metálicos en hormigón, y solo vas a picar de forma ocasional algún azulejo o rebaba de mortero.</li>\n<li><strong>Elige un rotomartillo combinado SDS-Max (8–12 J) si:</strong> haces reformas frecuentes y necesitas tanto pasar tubos de climatización de 40 mm con corona de carburo como demoler tabiques de ladrillo o mortero sin cargar con dos máquinas.</li>\n<li><strong>Elige un martillo demoledor puro si:</strong> ya dispones de taladro para perforar y tu prioridad es levantar una solera de cemento, picar pilares, abrir zanjas en patio o demoler escaleras de concreto armado.</li>\n</ul>\n\n<h2 id=\"seguridad-mantenimiento-y-errores-frecuentes\">Seguridad, mantenimiento y errores frecuentes al cincelar</h2>\n<p>El error más destructivo consiste en usar un rotomartillo SDS-Plus de 2,7 J durante horas seguidas en modo cincelado sobre una losa de concreto estructural. Al carecer de la cámara neumática dimensionada para demolición continua, los sellos tóricos se sobrecalientan, la grasa se licúa y el equipo pierde fuerza de golpe.</p>\n<p>Para trabajar con seguridad y alargar la vida de los retenes:</p>\n<ul>\n<li><strong>Lubrica el vástago del útil:</strong> aplica una fina capa de grasa específica para martillos en la cola de la broca o cincel SDS antes de insertarlo; reduce el desgaste del portaútiles y evita que el encastre se gripe por polvo abrasivo.</li>\n<li><strong>No hagas palanca con el cincel:</strong> fractura trozos pequeños avanzando desde el borde libre hacia dentro, manteniendo el útil inclinado entre 60 y 75 grados respecto al plano. Apalancar lateralmente con la máquina encendida dobla el vástago y parte el collarín frontal.</li>\n<li><strong>Alterna y revisa los cinceles:</strong> un cincel romo multiplica la vibración transmitida a tus brazos y obliga al pistón a trabajar en vacío; afila o sustituye las puntas desgastadas y evita trabajar más de 15 minutos seguidos sin pausas cortas en equipos sin amortiguación activa.</li>\n<li><strong>Controla la exposición a vibraciones y polvo:</strong> el hormigón genera polvo de sílice cristalina y niveles sonoros superiores a 100 dB. Usa siempre protección auditiva doble si trabajas en interiores, gafas cerradas, mascarilla FFP2/N95, botas con puntera reforzada y guantes antivibración. Además, verifica siempre la ausencia de tuberías de agua, gas o conductos eléctricos antes de iniciar una roza o demolición.</li>\n</ul>",
+  "toc": [
+    {
+      "id": "que-es-un-rotomartillo-y-como-funciona",
+      "text": "Qué es un rotomartillo y cómo funciona su mecanismo"
+    },
+    {
+      "id": "que-es-un-martillo-demoledor-y-para-que-sirve",
+      "text": "Qué es un martillo demoledor y para qué sirve"
+    },
+    {
+      "id": "comparativa-tecnica-rotomartillo-vs-demoledor",
+      "text": "Comparativa técnica: rotomartillo vs. martillo demoledor"
+    },
+    {
+      "id": "diferencias-en-encastres-julios-y-accesorios",
+      "text": "Diferencias clave en encastres, julios y accesorios"
+    },
+    {
+      "id": "cuando-elegir-cada-herramienta-en-obra",
+      "text": "Cuándo elegir rotomartillo y cuándo martillo demoledor"
+    },
+    {
+      "id": "seguridad-mantenimiento-y-errores-frecuentes",
+      "text": "Seguridad, mantenimiento y errores frecuentes al cincelar"
+    }
+  ],
+  "products": [
+    {
+      "name": "Bosch Professional GBH 2-26 DFR Rotomartillo SDS-Plus",
+      "query": "Bosch GBH 2-26 DFR SDS Plus rotomartillo",
+      "badge": "Rotomartillo estándar de obra",
+      "specs": {
+        "Potencia": "800 W",
+        "Energía de impacto": "2,7 Julios",
+        "Encastre": "SDS-Plus + mandril rápido intercambiable",
+        "Peso": "2,9 kg"
+      },
+      "idealFor": "Perforación continua en hormigón armado y picado ligero de cerámica",
+      "pros": [
+        "Cabezal intercambiable rápido entre SDS-Plus y mandril cilíndrico",
+        "Embrague de seguridad y cable con rótula resistente a tirones"
+      ],
+      "cons": [
+        "No está pensado para demoler losas gruesas de piso"
+      ],
+      "summary": "Uno de los rotomartillos SDS-Plus con cable más fiables para anclajes y reforma general."
+    },
+    {
+      "name": "Makita HM0870C Martillo Demoledor SDS-Max",
+      "query": "Makita HM0870C martillo demoledor SDS Max",
+      "badge": "Demoledor compacto 5 kg",
+      "specs": {
+        "Potencia": "1.100 W",
+        "Energía de impacto": "7,6 Julios (EPTA)",
+        "Encastre": "SDS-Max con 12 posiciones de cincel",
+        "Peso": "5,1 kg"
+      },
+      "idealFor": "Demolición de tabiques, levantado de baldosas y rozas en pared",
+      "pros": [
+        "Control electrónico de velocidad constante bajo carga y arranque suave",
+        "Peso contenido de 5,1 kg que permite demoler en horizontal sin agotamiento"
+      ],
+      "cons": [
+        "No gira ni perfora con brocas (uso exclusivo de demolición)"
+      ],
+      "summary": "Equilibrio excelente entre ligereza para pared y pegada continua SDS-Max."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo usar brocas en un martillo demoledor para perforar concreto?",
+      "a": "No, un martillo demoledor carece de mecanismo de rotación y solo golpea hacia adelante y atrás. Si colocas una broca con un adaptador improvisado no perforarás el material y dañarás la herramienta o la punta."
+    },
+    {
+      "q": "¿Sirve un rotomartillo SDS-Plus para quitar baldosas del baño o cocina?",
+      "a": "Sí, siempre que el rotomartillo tenga selector de tres modos con bloqueo de giro y monte un cincel ancho SDS-Plus. Es la herramienta ideal para retirar azulejos y mortero de agarre sin dañar el ladrillo base."
+    },
+    {
+      "q": "¿Cuántos julios necesito para romper una losa o piso de concreto?",
+      "a": "Para soleras delgadas de 5 a 8 cm de espesor puede bastar un demoledor medio de 10 a 15 julios con encastre SDS-Max. Si se trata de concreto armado de más de 12 cm o cimentación, conviene un demoledor de piso de 30 a 60 julios."
+    },
+    {
+      "q": "¿Cuál es la diferencia práctica entre SDS-Plus y SDS-Max?",
+      "a": "El encastre SDS-Plus mide 10 mm y equipa rotomartillos ligeros de hasta 4 kg para brocas de 4 a 26 mm. El SDS-Max mide 18 mm, soporta mucha mayor torsión e impacto, y se emplea en rotomartillos pesados y demoledores de obra."
+    }
+  ],
+  "image": null,
+  "wpThumbUrl": null,
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-12",
+  "datePublished": "2024-05-28",
+  "dateModified": "2026-12-12",
+  "words": 1410,
+  "needsBoost": false,
+  "gscClicks": 0,
+  "gscImpressions": 0,
+  "status": "published"
+}

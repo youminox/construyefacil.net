@@ -43,6 +43,7 @@ export interface ArticleIndexEntry {
 }
 
 export interface ArticleDocument extends ArticleIndexEntry {
+  metaDescription?: string;
   quickAnswer: string;
   keyPoints: string[];
   html: string;

@@ -6,8 +6,23 @@ import ReadingProgress from "./ReadingProgress";
 import Breadcrumbs, { JsonLd } from "./Breadcrumbs";
 import AmazonAffiliateBox from "./AmazonAffiliateBox";
 import ArticleCard from "./ArticleCard";
+import AdSenseUnit from "./AdSenseUnit";
+import ComparisonTable from "./ComparisonTable";
 import type { ArticleDocument, ArticleIndexEntry, CategoryHub } from "@/lib/articles-server";
-import { OWNER_SHORT, SITE_NAME, SITE_URL } from "@/lib/site";
+import {
+  ADSENSE_SLOT_DISPLAY,
+  ADSENSE_SLOT_IN_ARTICLE,
+  OWNER_SHORT,
+  SITE_NAME,
+  SITE_URL,
+} from "@/lib/site";
+
+function splitHtmlBeforeThirdH2(html: string): [string, string] {
+  const matches = [...(html || "").matchAll(/<h2[\s>]/gi)];
+  if (matches.length < 3 || matches[2].index === undefined) return [html, ""];
+  const cut = matches[2].index;
+  return [html.slice(0, cut), html.slice(cut)];
+}
 
 function formatEsDate(iso: string) {
   try {
@@ -25,21 +40,25 @@ export default function ArticleLayout({
   doc,
   category,
   related,
+  isPublished = true,
 }: {
   doc: ArticleDocument;
   category: CategoryHub;
   related: ArticleIndexEntry[];
+  isPublished?: boolean;
 }) {
   const url = `${SITE_URL}${doc.path}`;
   const hasImage = Boolean(doc.image?.src);
   const displayDate = doc.seoStatus === "vault" ? doc.releaseAt : doc.dateModified || doc.datePublished;
+  const metaDesc = doc.metaDescription || doc.excerpt;
+  const [htmlBeforeAd, htmlAfterAd] = splitHtmlBeforeThirdH2(doc.html);
 
   const graph: Record<string, unknown>[] = [
     {
       "@type": "Article",
       "@id": `${url}#article`,
       headline: doc.title,
-      description: doc.excerpt,
+      description: metaDesc,
       inLanguage: "es",
       datePublished: doc.seoStatus === "vault" ? doc.releaseAt : doc.datePublished,
       dateModified: displayDate,
@@ -205,40 +224,9 @@ export default function ArticleLayout({
               </details>
             )}
 
-            {/* Tabla comparativa superior en artículos transaccionales */}
+            {/* Tabla comparativa superior con CTA directo geolocalizado Amazon ES/US */}
             {doc.comparison && doc.comparison.columns?.length > 0 && doc.comparison.rows?.length > 0 && (
-              <section aria-labelledby="tabla-comparativa" className="mb-8">
-                <h2 id="tabla-comparativa" className="font-display text-2xl font-extrabold text-slate-900 mb-3">
-                  Tabla comparativa técnica
-                </h2>
-                <div className="overflow-x-auto rounded-2xl border border-slate-200 shadow-2xs">
-                  <table className="w-full border-collapse text-left text-xs sm:text-sm">
-                    <thead className="bg-slate-900 text-white font-display">
-                      <tr>
-                        {doc.comparison.columns.map((col) => (
-                          <th key={col} className="px-4 py-3 font-bold whitespace-nowrap">
-                            {col}
-                          </th>
-                        ))}
-                      </tr>
-                    </thead>
-                    <tbody className="divide-y divide-slate-200 bg-white">
-                      {doc.comparison.rows.map((row, rIdx) => (
-                        <tr key={rIdx} className={rIdx % 2 === 1 ? "bg-slate-50/70" : ""}>
-                          {row.map((cell, cIdx) => (
-                            <td
-                              key={cIdx}
-                              className={`px-4 py-3 ${cIdx === 0 ? "font-bold text-slate-900" : "text-slate-700"}`}
-                            >
-                              {cell}
-                            </td>
-                          ))}
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-              </section>
+              <ComparisonTable comparison={doc.comparison} products={doc.products} />
             )}
 
             {/* Bloque inline contextual de Amazon en informativos o listado completo en transaccionales */}
@@ -250,11 +238,25 @@ export default function ArticleLayout({
               />
             )}
 
-            {/* Cuerpo editorial HTML */}
+            {/* Cuerpo editorial HTML + bloque AdSense In-Article de alta visibilidad móvil (solo en publicados) */}
             <div
               className="article-prose"
-              dangerouslySetInnerHTML={{ __html: doc.html }}
+              dangerouslySetInnerHTML={{ __html: htmlBeforeAd }}
             />
+            {htmlAfterAd && (
+              <>
+                <AdSenseUnit
+                  slot={ADSENSE_SLOT_IN_ARTICLE}
+                  variant="in-article"
+                  enabled={isPublished}
+                  className="my-8"
+                />
+                <div
+                  className="article-prose"
+                  dangerouslySetInnerHTML={{ __html: htmlAfterAd }}
+                />
+              </>
+            )}
 
             {/* Tarjeta contextual Amazon en artículos informativos */}
             {doc.type === "informational" && doc.products.length > 0 && (
@@ -285,6 +287,14 @@ export default function ArticleLayout({
                 </div>
               </section>
             )}
+
+            {/* Bloque Display Adaptable antes de E-E-A-T y relacionadas (solo en artículos publicados) */}
+            <AdSenseUnit
+              slot={ADSENSE_SLOT_DISPLAY}
+              variant="display"
+              enabled={isPublished}
+              className="mt-10"
+            />
 
             {/* Caja E-E-A-T de autoría y metodología */}
             <section className="mt-12 rounded-2xl border border-slate-200 bg-slate-50 p-5 sm:p-6">

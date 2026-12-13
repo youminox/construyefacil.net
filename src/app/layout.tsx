@@ -79,6 +79,16 @@ export default function RootLayout({
           src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`}
           crossOrigin="anonymous"
         />
+        <script
+          async
+          src="https://fundingchoicesmessages.google.com/i/pub-1070738569472471?ers=1"
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "(function(){function signalGooglefcPresent(){if(!window.frames['googlefcPresent']){if(document.body){const i=document.createElement('iframe');i.style.cssText='width:0;height:0;border:none;z-index:-1000;left:-1000px;top:-1000px;display:none;';i.name='googlefcPresent';document.body.appendChild(i);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();",
+          }}
+        />
       </head>
       <body className="antialiased selection:bg-amber-200 selection:text-slate-950">
         <JsonLd
@@ -90,6 +100,7 @@ export default function RootLayout({
                 "@id": `${SITE_URL}/#website`,
                 url: `${SITE_URL}/`,
                 name: SITE_NAME,
+                alternateName: ["Construye Facil", "ConstruyeFacil", "construyefacil.net"],
                 description: SITE_TAGLINE,
                 inLanguage: "es",
                 publisher: { "@id": `${SITE_URL}/#org` },

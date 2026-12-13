@@ -9,6 +9,23 @@ export const OWNER_LOCATION = "Lima, Perú";
 export const OWNER_EMAIL = "info@charlielingan.com";
 
 export const ADSENSE_CLIENT = "ca-pub-1070738569472471";
+export const ADSENSE_SLOT_IN_ARTICLE = "5970091293";
+export const ADSENSE_SLOT_DISPLAY = "5366266691";
+
+export const TOP_GSC_PATHS: string[] = [
+  "/ventana/como-sacar-las-medidas-para-una-ventana/",
+  "/mejor-marca/descubre-las-mejores-marcas-de-taladros-inalambricos/",
+  "/consejos/cuanto-tiempo-cargar-un-taladro-inalambrico-nuevo-para-principiantes/",
+  "/mejor-marca/dewalt-vs-makita-cual-es-la-mejor-marca-de-taladro-inalambrico/",
+  "/consejos/opiniones-sobre-el-taladro-inalambrico-dewalt-vs-milwaukee/",
+  "/mejor-marca/el-mejor-taladro-inalambrico-para-uso-domestico-comparativa-de-marcas/",
+  "/consejos/los-mejores-taladros-inalambricos-con-excelente-relacion-calidad-precio/",
+  "/black-and-decker/taladro-atornillador-black-decker-ldx120c-20-volt-max-lithium-ion-sin-cable/",
+  "/bateria/como-identificar-si-una-bateria-de-taladro-inalambrico-ya-no-sirve/",
+  "/bateria/cuanto-tiempo-tarda-en-cargarse-una-bateria-de-taladro-inalambrico-promedio/",
+  "/puerta/que-calibre-de-lamina-se-usa-para-una-puerta/",
+  "/dewalt/taladro-inalambrico-dewalt-20v-dcd771c2/",
+];
 
 export const AMAZON_TAG_US = "charlielingan-20";
 export const AMAZON_TAG_ES = "charlielingan-21";

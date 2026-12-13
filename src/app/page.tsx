@@ -12,7 +12,7 @@ import {
   getFeaturedVisualArticles,
   getPublishedArticles,
 } from "@/lib/articles-server";
-import { SITE_NAME, SITE_URL, TOOL_LINKS } from "@/lib/site";
+import { SITE_NAME, SITE_URL, TOOL_LINKS, TOP_GSC_PATHS } from "@/lib/site";
 
 export const revalidate = 86400;
 
@@ -54,8 +54,14 @@ export default function HomePage() {
   }
   const catNames = new Map(categories.map((c) => [c.slug, c.shortName]));
 
+  const byPath = new Map(published.map((a) => [a.path, a]));
+  const topConsulted = TOP_GSC_PATHS.map((p) => byPath.get(p)).filter(
+    (a): a is NonNullable<typeof a> => Boolean(a)
+  );
+  const topSet = new Set(topConsulted.map((a) => a.path));
+
   const latestGuides = published
-    .filter((a) => !featuredVisual.some((f) => f.path === a.path))
+    .filter((a) => !featuredVisual.some((f) => f.path === a.path) && !topSet.has(a.path))
     .slice(0, 12);
 
   return (
@@ -166,6 +172,33 @@ export default function HomePage() {
                   article={art}
                   categoryLabel={catNames.get(art.category) || art.category}
                   showImage={true}
+                />
+              ))}
+            </div>
+          </section>
+        )}
+
+        {/* Guías y comparativas más consultadas (tracción orgánica GSC directa desde portada) */}
+        {topConsulted.length > 0 && (
+          <section className="wrap py-12" aria-labelledby="guias-mas-consultadas">
+            <div className="mb-7 flex flex-wrap items-end justify-between gap-4">
+              <div>
+                <span className="eyebrow">Lo Más Buscado en Taller y Obra</span>
+                <h2 id="guias-mas-consultadas" className="mt-2 font-display text-2xl sm:text-3xl font-extrabold text-slate-950">
+                  Guías técnicas y comparativas más consultadas
+                </h2>
+              </div>
+              <Link href="/category/mejor-marca/" className="text-sm font-bold text-amber-700 hover:text-amber-800">
+                Ver todas las comparativas →
+              </Link>
+            </div>
+            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {topConsulted.map((a) => (
+                <ArticleCard
+                  key={a.path}
+                  article={a}
+                  categoryLabel={catNames.get(a.category) || a.category}
+                  showImage={false}
                 />
               ))}
             </div>

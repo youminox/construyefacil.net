@@ -3,7 +3,8 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import DrillSelectorClient from "@/components/DrillSelectorClient";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import AdSenseUnit from "@/components/AdSenseUnit";
+import { ADSENSE_SLOT_DISPLAY, SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: `Selector de taladro y broca ideal según material | ${SITE_NAME}`,
@@ -35,6 +36,7 @@ export default function SelectorTaladroPage() {
         </section>
         <section className="wrap py-10 max-w-4xl">
           <DrillSelectorClient />
+          <AdSenseUnit slot={ADSENSE_SLOT_DISPLAY} variant="display" className="mt-10" />
         </section>
       </main>
       <Footer />

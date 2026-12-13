@@ -5,8 +5,9 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import ArticleCard from "@/components/ArticleCard";
+import AdSenseUnit from "@/components/AdSenseUnit";
 import { getCategories, getCategory, getPublishedByCategory } from "@/lib/articles-server";
-import { PER_PAGE, SITE_NAME, SITE_URL } from "@/lib/site";
+import { ADSENSE_SLOT_DISPLAY, PER_PAGE, SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const revalidate = 86400;
 
@@ -109,6 +110,8 @@ export default async function CategoryPage({
               </Link>
             </nav>
           )}
+
+          <AdSenseUnit slot={ADSENSE_SLOT_DISPLAY} variant="display" className="mt-10" />
 
           {/* Enlaces cruzados a otros Hubs */}
           <div className="mt-14 border-t border-slate-200 pt-8">

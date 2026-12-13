@@ -34,10 +34,11 @@ export async function generateMetadata({
 
   const url = `${SITE_URL}${doc.path}`;
   const published = isArticlePublished(doc);
+  const metaDesc = doc.metaDescription || doc.excerpt;
 
   return {
     title: { absolute: doc.seoTitle || doc.title },
-    description: doc.excerpt,
+    description: metaDesc,
     alternates: { canonical: url },
     robots: published
       ? { index: true, follow: true }
@@ -48,7 +49,7 @@ export async function generateMetadata({
       siteName: SITE_NAME,
       locale: "es_ES",
       title: doc.seoTitle || doc.title,
-      description: doc.excerpt,
+      description: metaDesc,
       publishedTime: doc.seoStatus === "vault" ? doc.releaseAt : doc.datePublished,
       modifiedTime: doc.seoStatus === "vault" ? doc.releaseAt : doc.dateModified,
       ...(doc.image?.src
@@ -78,5 +79,6 @@ export default async function ArticlePage({
   if (!doc || !category) notFound();
 
   const related = getRelatedArticles(doc.path, 6);
-  return <ArticleLayout doc={doc} category={category} related={related} />;
+  const isPublished = isArticlePublished(doc);
+  return <ArticleLayout doc={doc} category={category} related={related} isPublished={isPublished} />;
 }

@@ -3,8 +3,8 @@ export const SITE_NAME = "ConstruyeFácil";
 export const SITE_TAGLINE =
   "Guías técnicas, comparativas reales de herramientas eléctricas, taladros y construcción fácil";
 
-export const OWNER_NAME = "CARLOS LINGAN BORJA";
-export const OWNER_SHORT = "Carlos Lingan Borja";
+export const OWNER_NAME = "CARLOS EDEN LINGAN BORJA";
+export const OWNER_SHORT = "Carlos Eden Lingan Borja";
 export const OWNER_LOCATION = "Lima, Perú";
 export const OWNER_EMAIL = "info@charlielingan.com";
 

@@ -96,7 +96,7 @@ export default function Footer() {
               ))}
             </ul>
             <p className="mt-4 text-xs text-slate-400">
-              Titular: <strong className="text-slate-200">{OWNER_NAME}</strong> · {OWNER_LOCATION} ·{" "}
+              Contacto oficial · {OWNER_LOCATION} ·{" "}
               <a href={`mailto:${OWNER_EMAIL}`} className="underline hover:text-amber-400">
                 {OWNER_EMAIL}
               </a>
@@ -104,11 +104,18 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 flex flex-col sm:flex-row items-center justify-between gap-3 border-t border-slate-800 pt-6 text-xs text-slate-500">
+        <div className="mt-10 flex flex-col sm:flex-row items-center justify-between gap-3 border-t border-slate-800 pt-6 text-xs text-slate-400">
           <p>
-            © {new Date().getFullYear()} {SITE_NAME} · Propiedad de {OWNER_NAME} ({OWNER_LOCATION}). Todos los derechos reservados.
+            © {new Date().getFullYear()} {SITE_NAME}. Esta web es Propiedad de{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-white underline underline-offset-4 hover:text-amber-400 transition-colors"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            . Todos los derechos reservados.
           </p>
-          <p>Afiliado Amazon USA (charlielingan-20) y España (charlielingan-21).</p>
+          <p className="text-slate-500">Afiliado Amazon USA (charlielingan-20) y España (charlielingan-21).</p>
         </div>
       </div>
     </footer>

@@ -12,6 +12,7 @@ import {
   SITE_TAGLINE,
   SITE_URL,
 } from "@/lib/site";
+import AmazonClickTracker from "./AmazonClickTracker";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -128,6 +129,7 @@ export default function RootLayout({
         {children}
         <ChatWidgetLoader />
         <ClientEffects />
+              <AmazonClickTracker />
       </body>
     </html>
   );

@@ -5,7 +5,9 @@ import Footer from "@/components/Footer";
 import ReadingProgress from "@/components/ReadingProgress";
 import HeroSearch from "@/components/HeroSearch";
 import ArticleCard from "@/components/ArticleCard";
+import AmazonAffiliateBox from "@/components/AmazonAffiliateBox";
 import { JsonLd } from "@/components/Breadcrumbs";
+import { HOME_STAR_PRODUCTS } from "@/lib/amazon";
 import {
   getActiveSearchCatalog,
   getCategories,
@@ -144,6 +146,18 @@ export default function HomePage() {
                 <dd className="font-display text-2xl font-extrabold text-sky-400">2 herramientas</dd>
               </div>
             </dl>
+          </div>
+        </section>
+
+        {/* Herramientas estrella de construcción y medición (Amazon Creators API ES + US) */}
+        <section className="border-b border-slate-200/80 bg-gradient-to-b from-slate-50/90 to-white py-12 sm:py-14">
+          <div className="wrap">
+            <AmazonAffiliateBox
+              variant="showcase"
+              products={HOME_STAR_PRODUCTS}
+              heading="Herramientas estrella de construcción y medición"
+              subheading="Selección técnica de taladro percutor, nivel láser verde y rotomartillo SDS-Plus con disponibilidad actualizada por tienda."
+            />
           </div>
         </section>
 

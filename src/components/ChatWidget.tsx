@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { detectUserAmazonRegion, type AmazonStoreRegion } from "@/lib/amazon";
 import { CHAT_FUNCTION_URL } from "@/lib/site";
 
 interface RecommendedArticle {
@@ -13,10 +14,26 @@ interface RecommendedArticle {
   excerpt: string;
 }
 
+interface RecommendedProduct {
+  asin?: string | null;
+  title: string;
+  badge?: string | null;
+  image_url?: string | null;
+  url: string;
+  price_display?: string | null;
+  list_price_display?: string | null;
+  savings_percentage?: number | null;
+  in_stock?: boolean | null;
+  is_out_of_stock?: boolean | null;
+  live?: boolean;
+  region?: AmazonStoreRegion;
+}
+
 interface ChatMsg {
   role: "user" | "assistant";
   content: string;
   articles?: RecommendedArticle[];
+  products?: RecommendedProduct[];
   options?: string[];
 }
 
@@ -26,12 +43,98 @@ const DEFAULT_WELCOME =
 const INITIAL_OPTIONS = [
   "¿Qué taladro inalámbrico me conviene para concreto?",
   "DeWalt vs Makita vs Milwaukee: ¿cuál elegir?",
-  "¿Qué broca necesito para porcelanato o pared?",
+  "¿Qué nivel láser me recomiendas para obra?",
 ];
+
+function ChatProductCard({
+  product,
+  region,
+  onClick,
+}: {
+  product: RecommendedProduct;
+  region: AmazonStoreRegion;
+  onClick: () => void;
+}) {
+  const [imgFailed, setImgFailed] = useState(false);
+  const showLivePrice =
+    region === "ES" &&
+    product.live === true &&
+    Boolean(product.price_display) &&
+    !product.is_out_of_stock;
+
+  const storeShort = region === "ES" ? "Amazon.es" : "Amazon.com";
+
+  return (
+    <a
+      href={product.url}
+      target="_blank"
+      rel="nofollow sponsored noopener noreferrer"
+      onClick={onClick}
+      className="flex items-center gap-2.5 rounded-xl border border-slate-200 bg-white p-2.5 shadow-2xs transition hover:border-amber-400 hover:bg-amber-50/30"
+    >
+      {product.image_url && !imgFailed && (
+        <div className="h-14 w-14 shrink-0 flex items-center justify-center rounded-lg border border-slate-200/80 bg-white p-1 overflow-hidden">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={product.image_url}
+            alt={product.title}
+            loading="lazy"
+            decoding="async"
+            onError={() => setImgFailed(true)}
+            className="max-h-full max-w-full object-contain"
+          />
+        </div>
+      )}
+      <div className="min-w-0 flex-1">
+        {product.badge && (
+          <span className="inline-block rounded-full bg-amber-100 px-2 py-0.5 text-[10px] font-extrabold text-amber-950 mb-0.5">
+            {product.badge}
+          </span>
+        )}
+        <p className="font-display text-xs font-extrabold text-slate-900 leading-snug line-clamp-2">
+          {product.title}
+        </p>
+
+        {showLivePrice && (
+          <div className="mt-1 flex flex-wrap items-center gap-1.5">
+            <span className="font-display text-xs font-extrabold text-slate-950">
+              {product.price_display}
+            </span>
+            {product.list_price_display &&
+              product.list_price_display !== product.price_display && (
+                <span className="text-[10px] text-slate-400 line-through">
+                  {product.list_price_display}
+                </span>
+              )}
+            {product.savings_percentage && product.savings_percentage > 0 && (
+              <span className="rounded-full bg-emerald-100 px-1.5 py-0.5 text-[10px] font-extrabold text-emerald-800">
+                -{product.savings_percentage}%
+              </span>
+            )}
+            {product.in_stock && (
+              <span className="text-[10px] font-bold text-emerald-700">✓ En stock</span>
+            )}
+          </div>
+        )}
+
+        {region === "ES" && product.live === true && product.is_out_of_stock && (
+          <p className="mt-1 text-[10px] font-extrabold text-amber-800">
+            ⚠ Temporalmente sin stock
+          </p>
+        )}
+
+        <span className="mt-1.5 inline-flex items-center gap-1 rounded-md bg-amber-500 px-2 py-0.5 text-[10px] font-extrabold text-slate-950">
+          Ver en {storeShort} ↗
+        </span>
+      </div>
+    </a>
+  );
+}
 
 export default function ChatWidget() {
   const [open, setOpen] = useState(false);
   const [enabled, setEnabled] = useState(true);
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
   const [sessionId, setSessionId] = useState<string | null>(null);
   const [visitorId, setVisitorId] = useState("anon");
   const [input, setInput] = useState("");
@@ -42,6 +145,8 @@ export default function ChatWidget() {
   const listRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
+    setRegion(detectUserAmazonRegion());
+
     try {
       let vid = window.localStorage.getItem("cf_visitor_id");
       if (!vid) {
@@ -89,9 +194,28 @@ export default function ChatWidget() {
     }).catch(() => {});
   };
 
+  const trackProductClick = (p: RecommendedProduct) => {
+    fetch(CHAT_FUNCTION_URL, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        mode: "track_click",
+        session_id: sessionId,
+        visitor_id: visitorId,
+        article_slug: p.asin || "amazon-product",
+        article_title: p.title,
+        category: "amazon_product",
+        target_url: p.url,
+        page_url: typeof window !== "undefined" ? window.location.href : "https://construyefacil.net/",
+      }),
+    }).catch(() => {});
+  };
+
   const sendMessage = async (text: string) => {
     const clean = text.trim();
     if (!clean || loading) return;
+    const activeRegion = detectUserAmazonRegion();
+    setRegion(activeRegion);
     setInput("");
     setMessages((prev) => [...prev, { role: "user", content: clean }]);
     setLoading(true);
@@ -101,6 +225,7 @@ export default function ChatWidget() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           message: clean,
+          region: activeRegion,
           session_id: sessionId,
           visitor_id: visitorId,
           page_url: typeof window !== "undefined" ? window.location.href : "https://construyefacil.net/",
@@ -114,6 +239,7 @@ export default function ChatWidget() {
           role: "assistant",
           content: data.reply || "No pude responder ahora mismo. Intenta reformular tu consulta técnica.",
           articles: Array.isArray(data.recommended_articles) ? data.recommended_articles : [],
+          products: Array.isArray(data.recommended_products) ? data.recommended_products : [],
           options: Array.isArray(data.suggested_options) ? data.suggested_options : [],
         },
       ]);
@@ -136,7 +262,7 @@ export default function ChatWidget() {
         <div
           role="dialog"
           aria-label="Asistente técnico de ConstruyeFácil"
-          className="mb-3 flex h-[500px] max-h-[80vh] w-[355px] max-w-[calc(100vw-2rem)] flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xl"
+          className="mb-3 flex h-[540px] max-h-[82vh] w-[365px] max-w-[calc(100vw-2rem)] flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xl"
         >
           <div className="flex items-center justify-between bg-slate-950 px-4 py-3 text-white">
             <div className="flex items-center gap-2.5">
@@ -145,7 +271,9 @@ export default function ChatWidget() {
               </span>
               <div>
                 <p className="font-display text-sm font-bold leading-tight">Asistente ConstruyeFácil</p>
-                <p className="text-[11px] text-amber-300">Herramientas, taladros y obra · ES</p>
+                <p className="text-[11px] text-amber-300">
+                  Herramientas, taladros y obra · {region}
+                </p>
               </div>
             </div>
             <button
@@ -170,6 +298,22 @@ export default function ChatWidget() {
                 >
                   {m.content}
                 </div>
+
+                {m.products && m.products.length > 0 && (
+                  <div className="mt-2 w-full space-y-2">
+                    <p className="text-[10px] font-extrabold uppercase tracking-wider text-slate-500 px-0.5">
+                      Herramientas recomendadas ({region === "ES" ? "Amazon.es" : "Amazon.com"})
+                    </p>
+                    {m.products.map((p, pIdx) => (
+                      <ChatProductCard
+                        key={`${p.asin || p.title}-${pIdx}`}
+                        product={p}
+                        region={p.region || region}
+                        onClick={() => trackProductClick(p)}
+                      />
+                    ))}
+                  </div>
+                )}
 
                 {m.articles && m.articles.length > 0 && (
                   <div className="mt-2 w-full space-y-1.5">

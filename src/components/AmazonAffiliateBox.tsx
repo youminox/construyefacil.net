@@ -96,7 +96,7 @@ export default function AmazonAffiliateBox({
   heading = "Modelos analizados y recomendados",
   subheading,
 }: AmazonAffiliateBoxProps) {
-  const [region, setRegion] = useState<AmazonStoreRegion>("US");
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
   const [viewMode, setViewMode] = useState<"cards" | "table">("cards");
   const [liveReady, setLiveReady] = useState(false);
   const [liveItemsByAsin, setLiveItemsByAsin] = useState<Record<string, AmazonLiveItem>>({});

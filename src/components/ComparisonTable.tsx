@@ -17,7 +17,7 @@ interface ComparisonTableProps {
 }
 
 export default function ComparisonTable({ comparison, products }: ComparisonTableProps) {
-  const [region, setRegion] = useState<AmazonStoreRegion>("US");
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
 
   useEffect(() => {
     setRegion(detectUserAmazonRegion());

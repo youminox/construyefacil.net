@@ -163,7 +163,7 @@ const REC: Record<
 export default function DrillSelectorClient() {
   const [material, setMaterial] = useState<MaterialKey>("hormigon_armado");
   const [freq, setFreq] = useState<FreqKey>("frecuente");
-  const [region, setRegion] = useState<AmazonStoreRegion>("US");
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
 
   useEffect(() => {
     setRegion(detectUserAmazonRegion());

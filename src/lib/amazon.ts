@@ -21,27 +21,19 @@ export interface ProductRecommendation {
 const EUROPE_PREFIXES = ["Europe/", "Atlantic/Canary", "Africa/Ceuta"];
 
 export function detectUserAmazonRegion(): AmazonStoreRegion {
-  if (typeof window === "undefined") return "US";
+  if (typeof window === "undefined") return "ES";
   try {
-    const saved = window.localStorage.getItem("cf_amazon_region");
+    const saved = window.localStorage.getItem("cf_amazon_region_v2");
     if (saved === "ES" || saved === "US") return saved;
   } catch {
     // ignore storage errors
   }
-  try {
-    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
-    if (EUROPE_PREFIXES.some((p) => tz.startsWith(p))) return "ES";
-    const lang = (navigator.language || "").toLowerCase();
-    if (lang === "es-es" || lang === "ca" || lang === "gl" || lang === "eu") return "ES";
-  } catch {
-    // fallback US
-  }
-  return "US";
+  return "ES";
 }
 
 export function saveUserAmazonRegion(region: AmazonStoreRegion) {
   try {
-    window.localStorage.setItem("cf_amazon_region", region);
+    window.localStorage.setItem("cf_amazon_region_v2", region);
   } catch {
     // ignore
   }
